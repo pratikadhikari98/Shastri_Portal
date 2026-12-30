@@ -3016,4 +3016,18 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 
 /* सम्पादक अनुमति — हरेक सम्पादकको कार्ड, अरू पङ्क्तिजस्तै गोलो */
 #adminEditorsModal .m-x { display: none; }
-#adminEditorsList [data-ed] { margin: 8px 10px 12px; padding: 12px 14px; border: 1px solid var(--divider); border-radius: 16px; background: var(--bg); box-shadow: 2px 2px 6px var(--shadow); }
+#adminEditorsList .ed-card { margin: 8px 10px 12px; padding: 4px 12px; border: 1px solid var(--divider); border-radius: 16px; background: var(--bg); box-shadow: 2px 2px 6px var(--shadow); }
+#adminEditorsList summary { display: flex; align-items: center; gap: 8px; padding: 11px 2px; cursor: pointer; list-style: none; font-weight: 700; color: var(--text-1); }
+#adminEditorsList summary::-webkit-details-marker { display: none; }
+#adminEditorsList summary::before { content: '›'; width: 12px; color: var(--text-3); transition: transform .2s; }
+#adminEditorsList details[open] > summary::before { transform: rotate(90deg); }
+#adminEditorsList .ed-state { font-size: .75rem; color: var(--text-3); }
+#adminEditorsList .ed-count { margin-left: auto; font-size: .75rem; color: var(--accent); }
+#adminEditorsList .ed-year { border-top: 1px solid var(--divider); }
+#adminEditorsList .ed-year > summary { font-size: .92rem; color: var(--accent); }
+#adminEditorsList .ed-subj { margin: 0 0 10px; }
+#adminEditorsList label { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+#adminEditorsList input[type=checkbox] { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--accent); }
+#adminEditorsList .ed-subj-h { justify-content: space-between; padding: 6px 10px; border-radius: 10px; background: var(--surface-b); font-size: .8rem; font-weight: 700; color: var(--text-2); }
+#adminEditorsList .ed-subj-h > span:last-child { display: flex; align-items: center; gap: 6px; }
+#adminEditorsList .ed-book { padding: 7px 10px; font-size: .88rem; color: var(--text-1); }

@@ -157,25 +157,55 @@ async function adminEditorsOpen() {
   el.innerHTML = '<div class="empty-s">लोड हुँदैछ...</div>';
   let j;
   try { j = await adminEditorsApi('editors'); } catch (e) { el.innerHTML = '<div class="empty-s">❌ ' + escapeHtml(e.message) + '</div>'; return; }
-  const books = [];
-  (App.data.years || []).forEach(y => Object.entries(y.subjects || {}).forEach(([k, list]) => (list || []).forEach(b =>
-    books.push({ id: b.id, label: `${y.title} · ${(SUBJ[k] && SUBJ[k].label) || k} · ${b.title}` }))));
-  const note = j.hasPin ? '' : '<div class="empty-s">⚠️ Cloudflare मा EDITOR_PIN राखिएको छैन</div>';
-  el.innerHTML = note + (j.editors.length ? j.editors.map(ed => `
-    <div class="form-panel" data-ed="${ed.id}" style="margin-bottom:12px">
-      <div class="sett-name">${escapeHtml(ed.name)} ${ed.books.length ? '✅' : '⏳ नयाँ अनुरोध'}</div>
-      <div style="max-height:200px;overflow-y:auto;margin:8px 0">${books.map(b => `
-        <label style="display:flex;gap:8px;align-items:center;padding:4px 0;font-size:.85rem">
-          <input type="checkbox" value="${escapeHtml(b.id)}" ${ed.books.includes(b.id) ? 'checked' : ''} style="width:16px;height:16px;flex-shrink:0">${escapeHtml(b.label)}</label>`).join('')}</div>
+  const years = (App.data.years || []).map(y => ({
+    title: y.title,
+    subjects: Object.entries(y.subjects || {}).filter(([, l]) => l && l.length)
+      .map(([k, list]) => ({ label: (SUBJ[k] && SUBJ[k].label) || k, books: list }))
+  })).filter(y => y.subjects.length);
+
+  const card = ed => `
+    <details class="ed-card" data-ed="${ed.id}" ${ed.books.length && j.editors.length > 1 ? '' : 'open'}>
+      <summary><span class="ed-name">${escapeHtml(ed.name)}</span><span class="ed-state">${ed.books.length ? '' : '⏳ नयाँ अनुरोध'}</span><span class="ed-count"></span></summary>
+      ${years.map(y => `
+        <details class="ed-year" ${y.subjects.some(s => s.books.some(b => ed.books.includes(b.id))) ? 'open' : ''}>
+          <summary><span>${escapeHtml(y.title)}</span><span class="ed-count"></span></summary>
+          ${y.subjects.map(s => `
+            <div class="ed-subj">
+              <label class="ed-subj-h"><span>${escapeHtml(s.label)}</span><span>सबै <input type="checkbox" class="ed-all"></span></label>
+              ${s.books.map(b => `<label class="ed-book"><input type="checkbox" data-book value="${escapeHtml(b.id)}" ${ed.books.includes(b.id) ? 'checked' : ''}><span>${escapeHtml(b.title)}</span></label>`).join('')}
+            </div>`).join('')}
+        </details>`).join('')}
       <div class="m-btns">
         <button class="btn-s" onclick="adminEditorRemove('${ed.id}')">हटाउनुस्</button>
         <button class="btn-p" onclick="adminEditorSave('${ed.id}')">✅ अनुमति सुरक्षित</button>
       </div>
-    </div>`).join('') : '<div class="empty-s">कुनै अनुरोध छैन</div>');
+    </details>`;
+
+  const note = j.hasPin ? '' : '<div class="empty-s">⚠️ Cloudflare मा EDITOR_PIN राखिएको छैन</div>';
+  el.innerHTML = note + (j.editors.length ? j.editors.map(card).join('') : '<div class="empty-s">कुनै अनुरोध छैन</div>');
+  el.onchange = e => {
+    const c = e.target;
+    if (c.classList.contains('ed-all')) c.closest('.ed-subj').querySelectorAll('[data-book]').forEach(x => { x.checked = c.checked; });
+    adminEditorCounts(el);
+  };
+  adminEditorCounts(el);
+}
+
+/* छानिएका संख्या र "सबै" को अवस्था मिलाउने */
+function adminEditorCounts(el) {
+  el.querySelectorAll('.ed-subj').forEach(s => {
+    const all = [...s.querySelectorAll('[data-book]')], n = all.filter(x => x.checked).length, top = s.querySelector('.ed-all');
+    top.checked = n === all.length;
+    top.indeterminate = n > 0 && n < all.length;
+  });
+  el.querySelectorAll('details').forEach(d => {
+    const n = d.querySelectorAll('[data-book]:checked').length;
+    d.querySelector(':scope > summary .ed-count').textContent = n ? n + ' किताब' : '';
+  });
 }
 
 async function adminEditorSave(id) {
-  const books = [...document.querySelectorAll(`[data-ed="${id}"] input:checked`)].map(i => i.value);
+  const books = [...document.querySelectorAll(`[data-ed="${id}"] [data-book]:checked`)].map(i => i.value);
   try { await adminEditorsApi('editor-set', { id, books }); toast(books.length ? '✅ अनुमति दिइयो' : 'सबै अनुमति हटाइयो'); }
   catch (e) { toast('❌ ' + e.message); }
 }
