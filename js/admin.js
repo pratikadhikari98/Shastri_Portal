@@ -111,8 +111,9 @@ async function adminPinLogin() {
   if (!pin) return bad('PIN लेख्नुस्');
   btn.disabled = true; btn.textContent = 'जाँच्दैछ…';
   try {
-    const res = await fetch('/api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pin }) });
+    const res = await fetch('/api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pin, device: editorDevice() }) });
     const j = await res.json().catch(() => ({}));
+    if (res.ok && j.editor) return await editorHandleLogin(j, pin);
     if (res.ok && j.token) return await adminProxyIn(j);
     if (j.error === 'wrong_pin') bad('PIN गलत छ — ' + j.left + ' प्रयास बाँकी');
     else if (res.status === 429) bad('धेरै गलत प्रयास — ' + adminWait(j.retry) + ' पछि फेरि प्रयास गर्नुस्');
@@ -229,6 +230,7 @@ window.adminLogout = adminLogout;
 
 async function activateAdmin(login) {
   App.isAdmin = true;
+  editorClear();
   App.adminUser = { login };
   toast('✅ Admin जोडियो — @' + login);
   renderAdminUI();
@@ -265,6 +267,8 @@ function renderAdminUI() {
     if (nameEl) nameEl.textContent = App.adminUser ? '@' + App.adminUser.login : '';
   }
   document.body.classList.toggle('is-admin', App.isAdmin);
+  const edRow = document.getElementById('adminEditorsRow');                   // सम्पादक अनुमति — PIN लगइनमा मात्र
+  if (edRow) edRow.style.display = (App.isAdmin && GH.proxy()) ? '' : 'none';
   const fpRow = document.getElementById('adminFpRow');                        // Fingerprint राख्ने/हटाउने पंक्ति
   if (fpRow) {
     fpRow.style.display = (App.isAdmin && GH.proxy() && window.PublicKeyCredential) ? '' : 'none';
@@ -845,6 +849,8 @@ async function adminChapterPdfUpload(file) {
 function adminChapterAddNew() {
   if (!App.isAdmin) return;
   _chapterFormToolbar();
+  App._editorEdit = null;
+  document.getElementById('chapterPdfBox').style.display = '';
   App.adminChapter.editingIdx = null;
   document.getElementById('chapterFormTitle').value   = '';
   document.getElementById('chapterFormContent').value = '';
@@ -860,6 +866,8 @@ function adminChapterEdit(idx) {
   const c = (App.chaptersCache[App.adminChapter.bookId] || [])[idx];
   if (!c) return;
   _chapterFormToolbar();
+  App._editorEdit = null;
+  document.getElementById('chapterPdfBox').style.display = '';
   App.adminChapter.editingIdx = idx;
   document.getElementById('chapterFormTitle').value   = c.title || '';
   document.getElementById('chapterFormContent').value = c.content || '';
@@ -879,6 +887,7 @@ function chapterPreviewHtml(c, num) {
 }
 
 async function adminChapterSave() {       // "👁 पूर्वावलोकन" बटन
+  if (App._editorEdit) return editorChapterSave();
   if (!App.isAdmin) { toast('⚠️ पहिले Admin Login गर्नुस्'); return; }
   const bookId = App.adminChapter.bookId;
   const title = document.getElementById('chapterFormTitle').value.trim();
@@ -949,7 +958,7 @@ window.adminChapterMove = adminChapterMove;
 
 /* किताबको आफ्नै "अध्यायहरू" ट्याबबाट सिधै (Admin Panel नखोली) */
 async function adminInlineChapterAdd(bookId) {
-  if (!App.isAdmin) return;
+  if (!App.isAdmin) { if (canEditBook(bookId)) await editorChapterAdd(bookId); return; }
   App.adminChapter.bookId = bookId;
   await adminSyncChapters(bookId);
   adminChapterAddNew();
@@ -957,7 +966,7 @@ async function adminInlineChapterAdd(bookId) {
 window.adminInlineChapterAdd = adminInlineChapterAdd;
 
 async function adminInlineChapterEdit(bookId, idx) {
-  if (!App.isAdmin) return;
+  if (!App.isAdmin) { if (canEditBook(bookId)) await editorChapterEdit(bookId, idx); return; }
   App.adminChapter.bookId = bookId;
   await adminSyncChapters(bookId);
   adminChapterEdit(idx);
@@ -965,7 +974,7 @@ async function adminInlineChapterEdit(bookId, idx) {
 window.adminInlineChapterEdit = adminInlineChapterEdit;
 
 async function adminInlineChapterDelete(bookId, idx) {
-  if (!App.isAdmin) return;
+  if (!App.isAdmin) { if (canEditBook(bookId)) await editorChapterDelete(bookId, idx); return; }
   App.adminChapter.bookId = bookId;
   await adminSyncChapters(bookId);
   adminChapterDelete(idx);

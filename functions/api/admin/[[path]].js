@@ -21,6 +21,7 @@
      POST /api/admin/fp-register       (सेसन चाहिन्छ) { id, publicKey } → { ok }
      POST /api/admin/fp-remove         (सेसन चाहिन्छ) { id | all:true }  → { ok }
      GET  /api/admin/session           (सेसन चाहिन्छ) → { ok, exp, repo }
+     सम्पादक: POST login (EDITOR_PIN) · GET editor-session, editor-chapters · POST editor-save · Admin: GET editors, POST editor-set
      ANY  /api/admin/gh/repos/<owner>/<repo>/…  (सेसन चाहिन्छ) → GitHub API (ADMIN_GH_TOKEN सहित)
    ================================================ */
 const DEFAULT_REPO = 'pratikadhikari98/Shastri_Portal';
@@ -72,6 +73,12 @@ async function tryPin(env, pin) {
   if (fails % 5 === 0) until = now + Math.min(15 * 60 * 1000 * Math.pow(2, Math.min(Math.floor(fails / 5) - 1, 7)), 24 * 3600 * 1000);
   await env.ADMIN_KV.put('lock', JSON.stringify({ fails, until }), { expirationTtl: 7 * 24 * 3600 });
   if (await safeEq(String(pin || ''), String(env.ADMIN_PIN))) { await env.ADMIN_KV.delete('lock'); return { ok: true }; }
+  if (env.EDITOR_PIN && await safeEq(String(pin || ''), String(env.EDITOR_PIN))) {
+    // सम्पादक PIN ले गलत-प्रयासको गन्ती मेटाउँदैन (नत्र Admin PIN अनुमान गरिरहन मिल्थ्यो) — अघिकै अवस्थामा फर्काउने
+    if (st.fails) await env.ADMIN_KV.put('lock', JSON.stringify(st), { expirationTtl: 7 * 24 * 3600 });
+    else await env.ADMIN_KV.delete('lock');
+    return { ok: true, editor: true };
+  }
   await sleep(800);
   return until ? { ok: false, locked: true, retry: Math.ceil((until - now) / 1000) } : { ok: false, left: 5 - (fails % 5) };
 }
@@ -116,6 +123,110 @@ async function verifyAssertion(env, url, b) {
   return crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, derToRaw(unb64u(b.signature)), signed);
 }
 
+/* ═══ सम्पादक (Editor) — Admin ले अनुमति दिएका किताबका अध्याय थप्न, सच्याउन, मेट्न ═══
+   सेसन token:  spe1.<exp>.<editorId>.<sig> — Admin को सेसन (spa1) भन्दा फरक, त्यसैले GitHub proxy चल्दैन।
+   KV:  ed:<editorId> = { name, books: [], at } — हरेक अनुरोधमा फेरि पढिन्छ, ताकि अनुमति हटाउन मिलोस् */
+const MAX_EDITORS = 30;
+const hex = buf => [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, '0')).join('');
+const getEditor = async (env, id) => { const raw = await env.ADMIN_KV.get('ed:' + id); return raw ? JSON.parse(raw) : null; };
+
+async function editorLogin(env, b) {
+  const device = String(b.device || '');
+  if (!/^[a-f0-9]{64}$/.test(device)) return json({ error: 'invalid' }, 400);
+  const id = hex(await sha256(enc.encode(device))).slice(0, 32);
+  const rec = await getEditor(env, id);
+  if (!rec) {
+    const name = String(b.name || '').replace(/[<>&"'`]/g, '').trim().slice(0, 40);
+    if (!name) return json({ ok: true, editor: 'need_name' });
+    if ((await env.ADMIN_KV.list({ prefix: 'ed:' })).keys.length >= MAX_EDITORS) return json({ error: 'too_many' }, 429);
+    await env.ADMIN_KV.put('ed:' + id, JSON.stringify({ name, books: [], at: Date.now() }));
+    return json({ ok: true, editor: 'pending' });
+  }
+  if (!rec.books.length) return json({ ok: true, editor: 'pending' });
+  const exp = Math.floor(Date.now() / 1000) + SESSION_TTL;
+  const body = 'spe1.' + exp + '.' + id;
+  return json({ ok: true, editor: 'approved', token: body + '.' + await sign(env.SESSION_SECRET, body), exp, name: rec.name, books: rec.books });
+}
+
+async function checkEditor(env, request) {
+  const m = /^Bearer\s+(spe1\.\d+\.[a-f0-9]{32}\.[\w-]+)$/.exec(request.headers.get('Authorization') || '');
+  if (!m || !env.EDITOR_PIN) return null;
+  const p = m[1].split('.'), exp = parseInt(p[1], 10);
+  if (!exp || exp * 1000 < Date.now()) return null;
+  if (!(await safeEq(p[3], await sign(env.SESSION_SECRET, p.slice(0, 3).join('.'))))) return null;
+  const rec = await getEditor(env, p[2]);
+  return rec && rec.books.length ? { id: p[2], exp, name: rec.name, books: rec.books } : null;
+}
+
+async function ghApi(env, path, init = {}) {
+  return fetch('https://api.github.com/' + path, {
+    ...init,
+    headers: {
+      'Authorization': 'Bearer ' + env.ADMIN_GH_TOKEN, 'Accept': 'application/vnd.github+json',
+      'User-Agent': 'shastri-portal-admin', 'X-GitHub-Api-Version': '2022-11-28',
+      ...(init.body ? { 'Content-Type': 'application/json' } : {})
+    }
+  });
+}
+const toB64 = text => { const u = enc.encode(text); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+const fromB64 = b64 => dec.decode(unb64u(String(b64).replace(/\s/g, '')));
+
+async function readChapters(env, repo, bookId) {
+  const res = await ghApi(env, `repos/${repo}/contents/data/chapters/${bookId}.json?ref=main`);
+  if (!res.ok) return { status: res.status };
+  const j = await res.json();
+  let b64 = j.content;
+  if (!b64) {                                                      // १MB भन्दा ठूलो फाइल
+    const blob = await ghApi(env, `repos/${repo}/git/blobs/${j.sha}`);
+    if (!blob.ok) return { status: blob.status };
+    b64 = (await blob.json()).content;
+  }
+  const list = JSON.parse(fromB64(b64));
+  return Array.isArray(list) ? { status: 200, list, sha: j.sha } : { status: 500 };
+}
+
+async function editorRoute(env, request, url, route, repo, ed) {
+  if (route === 'editor-session') return json({ ok: true, exp: ed.exp, name: ed.name, books: ed.books });
+  const post = request.method === 'POST';
+  let b = {};
+  if (post) { try { b = await request.json(); } catch (e) {} }
+  const bookId = String((post ? b.bookId : url.searchParams.get('bookId')) || '');
+  if (!/^[\w-]{1,80}$/.test(bookId) || !ed.books.includes(bookId)) return json({ error: 'no_access' }, 403);
+  const cur = await readChapters(env, repo, bookId);
+  // फाइल अझै नभए (अध्याय नभएको किताब) खाली सूचीबाट सुरु — पहिलो अध्याय थप्दा फाइल बन्छ
+  if (cur.status === 404) { cur.status = 200; cur.list = []; }
+  if (cur.status !== 200) return json({ error: 'github' }, 502);
+  if (route === 'editor-chapters') return json({ ok: true, chapters: cur.list });
+
+  const action = String(b.action || '');
+  if (route === 'editor-save' && post && ['add', 'edit', 'delete'].includes(action)) {
+    const i = b.index, old = action === 'add' ? {} : (Number.isInteger(i) ? cur.list[i] : null);
+    if (!old) return json({ error: 'changed' }, 409);
+    // सच्याउने/मेट्ने बेला अध्याय बीचमा बदलिएको छैन भन्ने पक्का गर्ने
+    if (action !== 'add' && ((old.title || '') !== String(b.oldTitle || '') || (old.content || '') !== String(b.oldContent || ''))) return json({ error: 'changed' }, 409);
+    let title = old.title || '';
+    if (action === 'delete') cur.list.splice(i, 1);
+    else {
+      title = String(b.title || '').trim();
+      const content = String(b.content || '');
+      if (!title || title.length > 300 || (title !== (old.title || '') && /[<>"]/.test(title))) return json({ error: 'bad_title' }, 400);
+      if (content.length > 500000) return json({ error: 'too_big' }, 413);
+      const font = /^[\w-]{1,60}$/.test(b.font || '') ? b.font : (old.font || 'eczar');
+      const item = { ...old, title, content, font };
+      if (action === 'add') cur.list.push(item); else cur.list[i] = item;
+    }
+    const verb = { add: 'add', edit: 'update', delete: 'delete' }[action];
+    const res = await ghApi(env, `repos/${repo}/contents/data/chapters/${bookId}.json`, {
+      method: 'PUT',
+      body: JSON.stringify({ message: `Editor (${ed.name}) ${verb}: ${title}`, content: toB64(JSON.stringify(cur.list, null, 2) + '\n'), ...(cur.sha ? { sha: cur.sha } : {}), branch: 'main' })
+    });
+    if (res.status === 409 || res.status === 422) return json({ error: 'changed' }, 409);
+    if (!res.ok) return json({ error: 'github' }, 502);
+    return json({ ok: true, chapters: cur.list });
+  }
+  return json({ error: 'not_found' }, 404);
+}
+
 /* ── GitHub proxy ── */
 async function proxyGitHub(env, request, url, repo) {
   const rest = url.pathname.replace(/^\/api\/admin\/gh\//, '');
@@ -153,9 +264,11 @@ export async function onRequest({ request, env }) {
     const body = async () => { try { return await request.json(); } catch (e) { return {}; } };
 
     if (route === 'login' && post) {
-      const r = await tryPin(env, (await body()).pin);
+      const loginBody = await body();
+      const r = await tryPin(env, loginBody.pin);
       if (r.locked && !r.ok) return json({ error: 'locked', retry: r.retry }, 429);
       if (!r.ok) return json({ error: 'wrong_pin', left: r.left }, 401);
+      if (r.editor) return editorLogin(env, loginBody);
       return json({ ok: true, ...(await makeSession(env, 'pin')), repo, owner });
     }
     if (route === 'challenge' && post) return json({ challenge: await makeChallenge(env) });
@@ -164,6 +277,12 @@ export async function onRequest({ request, env }) {
       let ok = false; try { ok = await verifyAssertion(env, url, b); } catch (e) { ok = false; }
       if (!ok) return json({ error: 'fp_failed' }, 401);
       return json({ ok: true, ...(await makeSession(env, 'fp')), repo, owner });
+    }
+
+    if (route.startsWith('editor-') && route !== 'editor-set') {
+      const ed = await checkEditor(env, request);
+      if (!ed) return json({ error: 'unauthorized' }, 401);
+      return editorRoute(env, request, url, route, repo, ed);
     }
 
     const sess = await checkSession(env, request);
@@ -185,6 +304,22 @@ export async function onRequest({ request, env }) {
       const b = await body(), raw = await env.ADMIN_KV.get('creds'), creds = raw ? JSON.parse(raw) : {};
       if (b.all) await env.ADMIN_KV.delete('creds');
       else { delete creds[String(b.id || '')]; await env.ADMIN_KV.put('creds', JSON.stringify(creds)); }
+      return json({ ok: true });
+    }
+    if (route === 'editors') {
+      const { keys } = await env.ADMIN_KV.list({ prefix: 'ed:' });
+      const editors = (await Promise.all(keys.map(async k => { const r = await getEditor(env, k.name.slice(3)); return r && { id: k.name.slice(3), ...r }; }))).filter(Boolean);
+      return json({ ok: true, editors, hasPin: !!env.EDITOR_PIN });
+    }
+    if (route === 'editor-set' && post) {
+      const b = await body(), id = String(b.id || '');
+      const rec = /^[a-f0-9]{32}$/.test(id) ? await getEditor(env, id) : null;
+      if (!rec) return json({ error: 'not_found' }, 404);
+      if (b.remove) await env.ADMIN_KV.delete('ed:' + id);
+      else {
+        const books = (Array.isArray(b.books) ? b.books : []).filter(x => /^[\w-]{1,80}$/.test(x)).slice(0, 300);
+        await env.ADMIN_KV.put('ed:' + id, JSON.stringify({ ...rec, books }));
+      }
       return json({ ok: true });
     }
     if (route.startsWith('gh/')) return proxyGitHub(env, request, url, repo);

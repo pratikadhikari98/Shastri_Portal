@@ -378,6 +378,12 @@
           <div><div class="sett-name">Zip बाट साइट अपडेट</div></div>
         </div><span style="color:var(--text-3)">→</span>
       </div>
+      <div class="sett-row" id="adminEditorsRow" onclick="adminEditorsOpen()" style="display:none">
+        <div class="sett-left">
+          <div class="sett-ico sett-ico-line">👥</div>
+          <div><div class="sett-name">सम्पादक अनुमति</div></div>
+        </div><span style="color:var(--text-3)">→</span>
+      </div>
       <div class="sett-row sett-row-exp" id="adminFpRow" onclick="adminFpToggle()" style="display:none">
         <div class="sett-left">
           <div class="sett-ico sett-ico-line"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg></div>
@@ -392,6 +398,15 @@
       </div>
     </div>
 
+
+    <div class="sett-group s4b" id="editorBox" style="display:none">
+      <div class="sett-row" onclick="editorLogout()">
+        <div class="sett-left">
+          <div class="sett-ico sett-ico-line">✏️</div>
+          <div><div class="sett-name">सम्पादक Logout</div><div class="sett-desc" id="editorBoxDesc"></div></div>
+        </div><span style="color:var(--text-3)">→</span>
+      </div>
+    </div>
 
     <div class="sett-group s4b" id="myFixBox">
       <div class="sett-grp-lbl"><svg viewBox="0 0 24 24" width="16" height="16" class="grp-ico" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="M13.5 7.5l3 3"/></svg> मेरा सुधार</div>
@@ -691,6 +706,16 @@
   </div>
 </div>
 
+<!-- Admin: सम्पादक अनुमति -->
+<div class="overlay" id="adminEditorsModal" onclick="if(event.target===this)closeOv('adminEditorsModal')">
+  <div class="modal-sheet">
+    <div class="m-handle"></div>
+    <div class="m-title">👥 सम्पादक अनुमति</div>
+    <div id="adminEditorsList" style="margin:12px 0;max-height:62vh;overflow-y:auto"></div>
+    <div class="m-btns"><button class="btn-s" style="width:100%" onclick="closeOv('adminEditorsModal')">बन्द</button></div>
+  </div>
+</div>
+
 <!-- Admin: विषय (Subject) list -->
 <div class="overlay" id="adminSubjectsModal" onclick="if(event.target===this)closeOv('adminSubjectsModal')">
   <div class="modal-sheet">
@@ -864,6 +889,7 @@
 <script src="js/translate.js"></script>
 <script src="js/suggest.js"></script>
 <script src="js/admin.js"></script>
+<script src="js/editors.js"></script>
 <script src="js/rich-editor.js"></script>
 <script src="js/editor-toolbar.js"></script>
 

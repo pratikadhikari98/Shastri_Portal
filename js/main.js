@@ -1195,6 +1195,10 @@ async function loadChaptersForBook(bookId) {
   if (App.isAdmin && window.GH) {
     try { const f = await GH.readJson(`data/chapters/${bookId}.json`); if (Array.isArray(f)) return f; } catch (e) {}
   }
+  // सम्पादक: अनुमति पाएको किताब सर्भरबाट ताजा (पुरानो सूचीको क्रमले गलत अध्याय नछोइयोस्)
+  if (!App.isAdmin && window.canEditBook && canEditBook(bookId)) {
+    try { return (await editorApi(`editor-chapters?bookId=${encodeURIComponent(bookId)}`)).chapters; } catch (e) {}
+  }
   // नयाँ ढाँचा: data/chapters/{bookId}.json
   const j = await fetchJson(`data/chapters/${bookId}.json`);
   if (Array.isArray(j)) return j;
@@ -1228,7 +1232,7 @@ function _renderChapterListHtmlRaw(bookId) {
   if (!el) return;
   const chs = App.chaptersCache[bookId] || [];
 
-  const canAdd = App.isAdmin;
+  const canAdd = !!App.isAdmin || !!(window.canEditBook && canEditBook(bookId));
   const adminAddBar = canAdd
     ? `<div style="display:flex;justify-content:flex-end;margin-bottom:10px">
          <button class="tb-btn" onclick="adminInlineChapterAdd('${bookId}')">➕ नयाँ अध्याय</button>
@@ -1249,7 +1253,7 @@ function _renderChapterListHtmlRaw(bookId) {
   el.innerHTML = `${adminAddBar}<div class="ch-list">${chs.map((ch,i)=>{
     const chBmKey = bookId+'::'+i;
     const chIsBm = App.chapterBookmarks.includes(chBmKey);
-    const canEdit = App.isAdmin;
+    const canEdit = !!App.isAdmin || !!(window.canEditBook && canEditBook(bookId));
     return `
     <div class="chapter-item" id="chi-${bookId}-${i}">
       <div class="ch-head" onclick="toggleCh('${bookId}',${i})">
@@ -1405,7 +1409,7 @@ function _chHeads(bookId, k) {
 function chShowMenu(bookId, idx, expK) {
   const menu = document.querySelector(`#chj-${bookId}-${idx} .ch-jump-menu`); if (!menu) return;
   const chs = App.chaptersCache[bookId] || [];
-  const adm = !!App.isAdmin;
+  const adm = !!App.isAdmin || !!(window.canEditBook && canEditBook(bookId));
   let html = `<div class="ch-jump-top"><span class="ch-jump-lbl">अध्यायहरू</span><button type="button" class="m-x" aria-label="बन्द" onclick="chCloseMenu('${bookId}',${idx})">✕</button></div>`;
   chs.forEach((ch, k) => {
     const bm = App.chapterBookmarks.includes(bookId + '::' + k);
@@ -1413,8 +1417,7 @@ function chShowMenu(bookId, idx, expK) {
       <button class="ch-jump-item ch-jump-c" onclick="chMenuTap('${bookId}',${idx},${k})"></button>
       <button class="ch-jm-act" title="Bookmark" onclick="chMenuBm('${bookId}',${k},this)">${bm ? '🔖' : '🏷️'}</button>
       <button class="ch-jm-act" title="Print" onclick="openPrintOptions('${bookId}',${k})">🖨️</button>
-      ${adm ? `<button class="ch-jm-act" title="Edit" onclick="adminInlineChapterEdit('${bookId}',${k})">✏️</button>
-      <button class="ch-jm-act" title="Delete" onclick="adminInlineChapterDelete('${bookId}',${k})">🗑️</button>` : ''}
+      ${adm ? `<button class="ch-jm-act" title="Edit" onclick="adminInlineChapterEdit('${bookId}',${k})">✏️</button>` + `<button class="ch-jm-act" title="Delete" onclick="adminInlineChapterDelete('${bookId}',${k})">🗑️</button>` : ''}
     </div>`;
     if (k === expK) {
       const hs = _chHeads(bookId, k);
@@ -1608,6 +1611,7 @@ function resolveHlColor(word) {
 
 /* ![|50|left](फोटो) → <img> — alt पछि | राखेर आकार (%) र स्थिति (left/right/center); बक्स/तालिका भित्र पनि चल्छ */
 function mdImgTag(alt, src) {
+  const safeAttr = s => String(s).replace(/["'`*_=~{}\[\]]/g, c => '&#' + c.charCodeAt(0) + ';');
   const parts = alt.split('|');
   let w = 0, al = 'center';
   parts.slice(1).forEach(tk => {
@@ -1620,7 +1624,7 @@ function mdImgTag(alt, src) {
   if (al === 'left') st.push('float:left;margin:4px 14px 8px 0');
   else if (al === 'right') st.push('float:right;margin:4px 0 8px 14px');
   else if (w) st.push('margin-left:auto;margin-right:auto');
-  return '<img src="' + src + '" alt="' + parts[0].trim() + '" loading="lazy" decoding="async"' + (st.length ? ' style="' + st.join(';') + '"' : '') + '>';
+  return '<img src="' + safeAttr(src) + '" alt="' + safeAttr(parts[0].trim()) + '" loading="lazy" decoding="async"' + (st.length ? ' style="' + st.join(';') + '"' : '') + '>';
 }
 
 /* {{रातो:शब्द}} रंगीन अक्षर; {{150%:शब्द}} अक्षरको आकार; {{रातो 150%:शब्द}} दुवै */
