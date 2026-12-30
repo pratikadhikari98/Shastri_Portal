@@ -2502,14 +2502,14 @@ window.importData=importData;
    OVERLAY HELPERS
    ════════════════════════════════════ */
 /* Admin Panel को पङ्क्ति थिच्दा तलबाट कार्ड नआई, किताबको अध्याय जस्तै त्यही पङ्क्तिको ठीक तल खुल्ने (inline) */
-const INLINE_OV = { adminNoticesModal: 'adminNoticesModal', adminBooksModal: 'adminBooksModal', adminSuggestModal: 'adminSuggestModal', adminSubjectsModal: 'adminSubjectsModal', zipUploadModal: 'zipUploadModal' };
+const INLINE_OV = { adminNoticesModal: 'adminNoticesModal', adminBooksModal: 'adminBooksModal', adminSuggestModal: 'adminSuggestModal', adminSubjectsModal: 'adminSubjectsModal', zipUploadModal: 'zipUploadModal', adminEditorsModal: 'adminEditorsModal' };
 function initAdminInline() {
   const box = document.getElementById('adminPanelBox'); if (!box || box.dataset.inl) return;
   box.dataset.inl = '1';
   box.querySelectorAll('.sett-row').forEach(row => {
-    const m = /(?:openOv\('(\w+)'\)|(adminBooksOpen|adminSuggestOpen|adminSubjectsOpen|zipUploadOpen)\(\))/.exec(row.getAttribute('onclick') || '');
+    const m = /(?:openOv\('(\w+)'\)|(adminBooksOpen|adminSuggestOpen|adminSubjectsOpen|zipUploadOpen|adminEditorsOpen)\(\))/.exec(row.getAttribute('onclick') || '');
     if (!m) return;
-    const ovId = m[1] || { adminBooksOpen: 'adminBooksModal', adminSuggestOpen: 'adminSuggestModal', adminSubjectsOpen: 'adminSubjectsModal', zipUploadOpen: 'zipUploadModal' }[m[2]];
+    const ovId = m[1] || { adminBooksOpen: 'adminBooksModal', adminSuggestOpen: 'adminSuggestModal', adminSubjectsOpen: 'adminSubjectsModal', zipUploadOpen: 'zipUploadModal', adminEditorsOpen: 'adminEditorsModal' }[m[2]];
     const ov = document.getElementById(ovId); if (!ov || !INLINE_OV[ovId]) return;
     const open = row.getAttribute('onclick'); row.removeAttribute('onclick');
     ov.classList.add('ov-inline'); ov.removeAttribute('onclick');
