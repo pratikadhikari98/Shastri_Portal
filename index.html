@@ -706,6 +706,17 @@
   </div>
 </div>
 
+<!-- पाठ्यक्रम -->
+<div class="overlay" id="syllabusModal" onclick="if(event.target===this)closeOv('syllabusModal')">
+  <div class="modal-sheet">
+    <div class="m-handle"></div>
+    <div class="m-title" id="sylTitle"></div>
+    <div id="sylSub"></div>
+    <div id="sylTabs"></div>
+    <div id="sylBody"></div>
+  </div>
+</div>
+
 <!-- Admin: सम्पादक अनुमति -->
 <div class="overlay" id="adminEditorsModal" onclick="if(event.target===this)closeOv('adminEditorsModal')">
   <div class="modal-sheet">
@@ -889,6 +900,7 @@
 <script src="js/translate.js"></script>
 <script src="js/suggest.js"></script>
 <script src="js/admin.js"></script>
+<script src="js/syllabus.js"></script>
 <script src="js/editors.js"></script>
 <script src="js/rich-editor.js"></script>
 <script src="js/editor-toolbar.js"></script>

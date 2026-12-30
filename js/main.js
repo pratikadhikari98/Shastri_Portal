@@ -960,11 +960,14 @@ function renderYearPage(yearId) {
       }).join('')}
     </div>
 
+    <div id="yearSyllabus"></div>
+
     <div class="books-list" id="yearBooksList">
       ${(yr.subjects[firstKey]||[]).map(b=>bookCardHtml(b,yr.id,firstKey)).join('') || '<div class="empty"><div class="empty-ico">📚</div><div class="empty-t">कुनै किताब छैन</div></div>'}
     </div>
   </div>`;
   setTimeout(prefetchVisibleBooks, 0);
+  if (window.renderSyllabusBox) renderSyllabusBox(yr.id, firstKey);
 }
 
 /* विषय ट्याबको पछाडि सर्ने उठेको पट्टी (Neuromorphic Navbar शैली) */
@@ -998,6 +1001,7 @@ function setYearSubjectTab(yearId, key, fromHistory=false) {
   void el.offsetWidth; // reflow — ताकि animation फेरि सुरुदेखि चल्छ
   el.innerHTML = books.map(b=>bookCardHtml(b,yearId,key)).join('') || '<div class="empty"><div class="empty-ico">📚</div><div class="empty-t">कुनै किताब छैन</div></div>';
   el.classList.add('subj-anim-in');
+  if (window.renderSyllabusBox) renderSyllabusBox(yearId, key);
   prefetchVisibleBooks();
   // विषय ट्याब बदलिँदा history मा थप्ने — ताकि back गर्दा एकैचोटि वर्षको default ट्याबमा नफर्किई यही ट्याबबाट क्रमशः फर्कियोस्
   if (!fromHistory) history.pushState({ subTab: { yearId, key } }, '');
