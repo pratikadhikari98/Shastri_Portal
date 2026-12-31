@@ -103,7 +103,7 @@ async function editorChapterEdit(bookId, idx) {
   const c = ((await editorFetch(bookId)) || [])[idx];
   if (!c) return;
   App._editorEdit = { bookId, action: 'edit', index: idx, oldTitle: c.title || '', oldContent: c.content || '' };
-  editorOpenForm(c, '✏️ अध्याय सम्पादन');
+  editorOpenForm(c, 'अध्याय सम्पादन');
 }
 
 async function editorChapterDelete(bookId, idx) {

@@ -379,7 +379,7 @@ function openNoticeForm(notice = null, target = 'notices', idx = null) {
     pickBtn.textContent = '📷 फोटो छान्नुस्';
   }
   document.getElementById('noticeFormImageFile').value = '';
-  document.getElementById('noticeFormHeading').textContent = notice ? '✏️ सम्पादन' : (target === 'feed' ? '➕ नयाँ पोस्ट' : '➕ नयाँ सूचना');
+  document.getElementById('noticeFormHeading').textContent = notice ? 'सम्पादन' : (target === 'feed' ? '➕ नयाँ पोस्ट' : '➕ नयाँ सूचना');
   openOv('noticeFormModal');
 }
 window.openNoticeForm = openNoticeForm;
@@ -492,7 +492,7 @@ function renderAdminNoticeList() {
         <div><div class="sett-name">${escapeHtml(n.title)}</div><div class="sett-desc">${escapeHtml(n.date || '')}${n.category ? ' · ' + escapeHtml(n.category) : ''}</div></div>
       </div>
       <div style="display:flex;gap:12px;flex-shrink:0">
-        <button onclick="editNoticeByIndex(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer">✏️</button>
+        <button onclick="editNoticeByIndex(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer">${PEN_SVG}</button>
         <button onclick="deleteNoticeAt(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer">🗑️</button>
       </div>
     </div>`).join('');
@@ -560,7 +560,7 @@ function renderAdminBooksList() {
         <button onclick="adminBookMove(${i},-1)" ${i===0?'disabled style="background:none;border:none;cursor:not-allowed;opacity:0.3"':'style="background:none;border:none;cursor:pointer"'} title="माथि सार्नुस्"><img src="images/icons/arrow-up.svg" style="width:18px;height:18px;display:block"></button>
         <button onclick="adminBookMove(${i},1)" ${i===arr.length-1?'disabled style="background:none;border:none;cursor:not-allowed;opacity:0.3"':'style="background:none;border:none;cursor:pointer"'} title="तल सार्नुस्"><img src="images/icons/arrow-down.svg" style="width:18px;height:18px;display:block"></button>
         <button onclick="adminChaptersOpen('${b.id}')" style="background:none;border:none;font-size:1.05rem;cursor:pointer" title="अध्याय व्यवस्थापन">📖</button>
-        <button onclick="adminBookEdit(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer" title="सम्पादन">✏️</button>
+        <button onclick="adminBookEdit(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer" title="सम्पादन">${PEN_SVG}</button>
         <button onclick="adminBookDelete(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer" title="मेटाउनुस्">🗑️</button>
       </div>
     </div>`).join('');
@@ -622,7 +622,7 @@ function adminBookEdit(idx) {
   document.getElementById('bookFormDesc').dataset.fontKey = b.font || 'eczar';
   document.getElementById('bookFormPdf').value    = b.pdf || '';
   _bookFormCoverReset(b.cover || '');
-  document.getElementById('bookFormHeading').textContent = '✏️ किताब सम्पादन';
+  document.getElementById('bookFormHeading').textContent = 'किताब सम्पादन';
   openOv('bookFormModal');
 }
 window.adminBookEdit = adminBookEdit;
@@ -778,7 +778,7 @@ function renderAdminChaptersList() {
       <div style="display:flex;gap:8px;flex-shrink:0">
         <button onclick="adminChapterMove(${i},-1)" style="background:none;border:none;cursor:pointer;opacity:${i === 0 ? '0.3' : '1'}" ${i === 0 ? 'disabled' : ''}><img src="images/icons/arrow-up.svg" style="width:16px;height:16px;display:block"></button>
         <button onclick="adminChapterMove(${i},1)" style="background:none;border:none;cursor:pointer;opacity:${i === chs.length - 1 ? '0.3' : '1'}" ${i === chs.length - 1 ? 'disabled' : ''}><img src="images/icons/arrow-down.svg" style="width:16px;height:16px;display:block"></button>
-        <button onclick="adminChapterEdit(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer">✏️</button>
+        <button onclick="adminChapterEdit(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer">${PEN_SVG}</button>
         <button onclick="adminChapterDelete(${i})" style="background:none;border:none;font-size:1.05rem;cursor:pointer">🗑️</button>
       </div>
     </div>`).join('');
@@ -872,7 +872,7 @@ function adminChapterEdit(idx) {
   document.getElementById('chapterFormTitle').value   = c.title || '';
   document.getElementById('chapterFormContent').value = c.content || '';
   document.getElementById('chapterFormContent').dataset.fontKey = c.font || 'eczar';
-  document.getElementById('chapterFormHeading').textContent = '✏️ अध्याय सम्पादन';
+  document.getElementById('chapterFormHeading').textContent = 'अध्याय सम्पादन';
   adminChapterPdfRefresh();
   openOv('chapterFormModal');
 }
@@ -1023,7 +1023,7 @@ function renderAdminSubjectsList() {
         <div><div class="sett-name">${escapeHtml(s.label || k)}</div><div class="sett-desc">key: ${escapeHtml(k)}</div></div>
       </div>
       <div style="display:flex;gap:10px;flex-shrink:0">
-        <button type="button" class="neu-btn" style="width:40px;height:40px" title="सम्पादन" onclick="adminSubjectEdit('${k}')">✏️</button>
+        <button type="button" class="neu-btn" style="width:40px;height:40px" title="सम्पादन" onclick="adminSubjectEdit('${k}')">${PEN_SVG}</button>
         <button type="button" class="neu-btn" style="width:40px;height:40px" title="मेटाउनुहोस्" onclick="adminSubjectDelete('${k}')">🗑️</button>
       </div>
     </div>`;
@@ -1074,7 +1074,7 @@ function adminSubjectEdit(key) {
   keyEl.value = key; keyEl.disabled = true; // किताब/अध्याय यही key सँग जोडिएका छन्
   document.getElementById('subjectFormLabel').value = s.label || '';
   document.getElementById('subjectFormShort').value = s.short || '';
-  document.getElementById('subjectFormHeading').textContent = '✏️ विषय सम्पादन';
+  document.getElementById('subjectFormHeading').textContent = 'विषय सम्पादन';
   openOv('subjectFormModal');
 }
 window.adminSubjectEdit = adminSubjectEdit;

@@ -131,7 +131,7 @@
     ov.addEventListener('click', e => { if (e.target === ov) closeOv('sgOv'); });
     ov.innerHTML =
       '<div class="modal-sheet sg-pop">' +
-        '<div class="sg-pop-t">✏️ त्रुटि सच्याउनुहोस्</div>' +
+        '<div class="sg-pop-t">' + PEN_SVG + ' त्रुटि सच्याउनुहोस्</div>' +
         '<input class="f-input sg-pop-in" id="sgNew" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="' + LIM_NEW + '" enterkeyhint="done">' +
         '<div class="sg-fmt" id="sgFmt"><button type="button" class="sg-b" id="sgB" aria-pressed="false" title="बोल्ड"><b>B</b></button>' +
           COLORS.map(c => '<button type="button" class="sg-sw" data-c="' + c + '" style="background:' + c + '" aria-label="रङ" aria-pressed="false"></button>').join('') + '</div>' +

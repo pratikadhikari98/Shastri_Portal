@@ -4,6 +4,9 @@
    ================================================ */
 'use strict';
 
+/* एपका अरू आइकनजस्तै रेखाचित्र कलम — सबै "सम्पादन" बटनमा यही */
+const PEN_SVG = '<svg class="ico-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>';
+
 /* ── State ── */
 const App = {
   page: 'home',
@@ -1266,7 +1269,7 @@ function _renderChapterListHtmlRaw(bookId) {
         <div class="ch-title-txt">${ch.title||('अध्याय '+(i+1))}</div>
         <button id="chbm-${bookId}-${i}" onclick="event.stopPropagation();toggleChapterBm('${bookId}',${i})" title="Bookmark" style="background:none;border:none;font-size:1rem;cursor:pointer;padding:2px 6px;flex-shrink:0">${chIsBm?'🔖':'🏷️'}</button>
         <button onclick="event.stopPropagation();openPrintOptions('${bookId}',${i})" title="Print" style="background:none;border:none;font-size:1rem;cursor:pointer;padding:2px 6px;flex-shrink:0">🖨️</button>
-        ${canEdit ? `<button onclick="event.stopPropagation();adminInlineChapterEdit('${bookId}',${i})" style="background:none;border:none;font-size:1rem;cursor:pointer;padding:2px 6px;flex-shrink:0">✏️</button>` : ''}
+        ${canEdit ? `<button onclick="event.stopPropagation();adminInlineChapterEdit('${bookId}',${i})" style="background:none;border:none;font-size:1rem;cursor:pointer;padding:2px 6px;flex-shrink:0">${PEN_SVG}</button>` : ''}
         ${canEdit ? `<button onclick="event.stopPropagation();adminInlineChapterDelete('${bookId}',${i})" style="background:none;border:none;font-size:1rem;cursor:pointer;padding:2px 6px;flex-shrink:0">🗑️</button>` : ''}
         <span class="ch-chevron">›</span>
       </div>
@@ -1422,7 +1425,7 @@ function chShowMenu(bookId, idx, expK) {
       <button class="ch-jump-item ch-jump-c" onclick="chMenuTap('${bookId}',${idx},${k})"></button>
       <button class="ch-jm-act" title="Bookmark" onclick="chMenuBm('${bookId}',${k},this)">${bm ? '🔖' : '🏷️'}</button>
       <button class="ch-jm-act" title="Print" onclick="openPrintOptions('${bookId}',${k})">🖨️</button>
-      ${adm ? `<button class="ch-jm-act" title="Edit" onclick="adminInlineChapterEdit('${bookId}',${k})">✏️</button>` + `<button class="ch-jm-act" title="Delete" onclick="adminInlineChapterDelete('${bookId}',${k})">🗑️</button>` : ''}
+      ${adm ? `<button class="ch-jm-act" title="Edit" onclick="adminInlineChapterEdit('${bookId}',${k})">${PEN_SVG}</button>` + `<button class="ch-jm-act" title="Delete" onclick="adminInlineChapterDelete('${bookId}',${k})">🗑️</button>` : ''}
     </div>`;
     if (k === expK) {
       const hs = _chHeads(bookId, k);
@@ -2217,7 +2220,7 @@ function renderNotes() {
       <div class="nc2-head">
         <div class="nc2-title">${n.title}</div>
         <div class="nc2-actions">
-          <button class="nc2-btn" onclick="editNote('${n.id}')">✏️</button>
+          <button class="nc2-btn" onclick="editNote('${n.id}')">${PEN_SVG}</button>
           <button class="nc2-btn del" onclick="delNote('${n.id}')">🗑️</button>
         </div>
       </div>
@@ -2293,7 +2296,7 @@ function feedCardHtml(n, i, preview) {
           <div style="font-size:0.68rem;color:var(--text-3)">${n.date||''}${n.category?' · '+n.category:''}</div>
         </div>
         ${App.isAdmin && !preview ? `<div style="display:flex;gap:8px;flex-shrink:0">
-          <button onclick="event.stopPropagation();editFeedPostByIdx(${i})" style="background:none;border:none;font-size:1rem;cursor:pointer">✏️</button>
+          <button onclick="event.stopPropagation();editFeedPostByIdx(${i})" style="background:none;border:none;font-size:1rem;cursor:pointer">${PEN_SVG}</button>
           <button onclick="event.stopPropagation();deleteFeedPostAt(${i})" style="background:none;border:none;font-size:1rem;cursor:pointer">🗑️</button>
         </div>` : ''}
       </div>

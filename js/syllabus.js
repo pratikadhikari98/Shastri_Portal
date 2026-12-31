@@ -136,7 +136,9 @@ function sylRender() {
   document.getElementById('sylTabs').innerHTML = tabs.map(([k, [label, icon]]) => `<button class="syl-row ${k === sylView.tab ? 'active' : ''}" onclick="sylTab('${k}')">${sylIcon(icon)}<span class="syl-row-t">${label}</span>${k === sylView.tab ? sylIcon('check', 'end purple') : ''}</button>`).join('');
   document.getElementById('sylTabs').style.display = tabs.length > 1 ? '' : 'none';   // एउटै मात्र भए ट्याब चाहिँदैन
   const body = document.getElementById('sylBody');
-  body.innerHTML = (App.isAdmin && p.full ? `<div class="syl-menu syl-edit-head">पत्रको शीर्षक ${sylPen('sylEdit(-1)', 'शीर्षक सम्पादन')}</div>` : '') + SYL_TABS[sylView.tab][2](p);
+  body.innerHTML = SYL_TABS[sylView.tab][2](p);
+  const pen = document.getElementById('sylHeadPen');
+  if (pen) pen.innerHTML = p.full ? sylPen('sylEdit(-1)', 'शीर्षक सम्पादन') : '';
   document.getElementById('sylPage').scrollTop = 0;
   body.onchange = e => {
     const done = sylDone(p.id);
@@ -186,7 +188,7 @@ function sylFromText(text) {
   return out;
 }
 
-const sylPen = (call, label) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}">✏️</button>` : '';
+const sylPen = (call, label) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}">${PEN_SVG}</button>` : '';
 
 const SYL_TOOLS = [['undo', '↶ पछाडि'], ['bold', '<b>B</b> बोल्ड'], ['italic', '<i>I</i> ढल्के'], ['under', '<u>U</u> धर्को'], ['mark', '<mark>हाइलाइट</mark>'],
   ['head', '§ उपशीर्षक'], ['bullet', '• बुँदा'], ['number', '१. क्रमाङ्क'], ['center', '≡ बीचमा'], ['line', '― रेखा'], ['box', '▢ बक्स'], ['table', '▦ तालिका'], ['clear', '✖ सजावट हटाउने'], ['view', '👁 हेर्ने']];

@@ -87,7 +87,7 @@
     const title = label || meta.label;
     const body = (innerLines.length ? innerLines : ['']).map(lineHtml).join('');
     return `<div class="content-box rte-box" data-type="${escAttr(type.toLowerCase())}" data-label="${escAttr(label || '')}" style="background:${meta.color}14;border-color:${meta.color}40;border-left-color:${meta.color}">` +
-      `<div class="content-box-head rte-box-head" contenteditable="false" style="color:${meta.color}"><span class="content-box-ico">${meta.icon}</span><span class="content-box-title">${esc(title)}</span><span class="rte-box-pen" title="शीर्षक बदल्नुस्">✎</span></div>` +
+      `<div class="content-box-head rte-box-head" contenteditable="false" style="color:${meta.color}"><span class="content-box-ico">${meta.icon}</span><span class="content-box-title">${esc(title)}</span><span class="rte-box-pen" title="शीर्षक बदल्नुस्">${PEN_SVG}</span></div>` +
       `<div class="content-box-body rte-box-body">${body}</div></div>`;
   }
 
