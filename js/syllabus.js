@@ -134,4 +134,13 @@ document.addEventListener('click', e => {
   closeOv('syllabusModal');
 }, true);
 
+let sylResume = false;
+document.addEventListener('click', e => {
+  const m = document.getElementById('syllabusModal'), it = e.target.closest('.nav-fab-item');
+  if (sylResume || !it || !m || !m.classList.contains('open')) return;
+  e.preventDefault(); e.stopPropagation();
+  window.addEventListener('popstate', () => setTimeout(() => { sylResume = true; it.click(); sylResume = false; }, 0), { once: true });
+  closeOv('syllabusModal');
+}, true);
+
 Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab });
