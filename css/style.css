@@ -3054,8 +3054,6 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 #sylWrap { max-width: 640px; margin: 0 auto; padding: 14px 14px calc(100px + env(safe-area-inset-bottom)); }
 .syl-head { display: flex; flex-direction: column; gap: 4px; padding: 10px 8px 6px; border-top: 1px solid var(--divider); }
 .syl-head h2 { font-size: 1.15rem; line-height: 1.5; }
-.syl-bar { height: 4px; margin-top: 6px; border-radius: 2px; background: var(--divider); overflow: hidden; }
-.syl-bar > span { display: block; height: 100%; background: #657cc4; transition: width .25s; }
 #sylTabs .syl-row.active { background: var(--bg); font-weight: 700; }
 #sylBody { font-size: .92rem; line-height: 1.7; }
 .syl-unit, .syl-sec { margin-bottom: 10px; }
@@ -3076,6 +3074,3 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-sec h4 { margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--divider); font-size: .92rem; }
 .syl-sec p { margin: 0 0 8px; }
 .syl-sec ul { margin: 0; padding-left: 18px; }
-.syl-scroll { overflow-x: auto; }
-.syl-table { border-collapse: collapse; width: 100%; font-size: .82rem; }
-.syl-table th, .syl-table td { border-bottom: 1px solid var(--divider); padding: 7px 8px; text-align: left; }
