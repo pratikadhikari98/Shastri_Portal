@@ -709,17 +709,21 @@
 <!-- पाठ्यक्रम (पूरा पेज) -->
 <div class="overlay" id="syllabusModal">
   <div id="sylPage">
-    <div id="sylHero">
-      <button id="sylBack" onclick="closeOv('syllabusModal')" aria-label="पछाडि">‹</button>
-      <div id="sylKicker"></div>
-      <h2 id="sylTitle"></h2>
-      <div id="sylSub"></div>
-      <div id="sylStats"></div>
-      <div class="syl-bar"><span id="sylBar"></span></div>
-      <div id="sylPctText"></div>
+    <div id="sylWrap">
+      <div class="syl-menu" id="sylHero">
+        <button class="syl-row" id="sylBack" onclick="closeOv('syllabusModal')"><svg class="syl-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><span class="syl-row-t">पछाडि</span></button>
+        <div class="syl-head">
+          <small id="sylKicker"></small>
+          <h2 id="sylTitle"></h2>
+          <small id="sylSub"></small>
+          <small id="sylStats"></small>
+          <div class="syl-bar"><span id="sylBar"></span></div>
+          <small id="sylPctText"></small>
+        </div>
+      </div>
+      <div class="syl-menu" id="sylTabs"></div>
+      <div id="sylBody"></div>
     </div>
-    <div id="sylTabs"></div>
-    <div id="sylBody"></div>
   </div>
 </div>
 

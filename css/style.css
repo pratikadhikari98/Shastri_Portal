@@ -3032,55 +3032,48 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 #adminEditorsList .ed-subj-h > span:last-child { display: flex; align-items: center; gap: 6px; }
 #adminEditorsList .ed-book { padding: 7px 10px; font-size: .88rem; color: var(--text-1); }
 
-/* ── पाठ्यक्रम ── */
-.syl-box { display: flex; flex-direction: column; gap: 12px; margin: 0 0 16px; }
-.syl-paper { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 16px 18px; border: 0; border-radius: 20px; background: linear-gradient(135deg, var(--sd), var(--sm)); color: #fff; text-align: left; font: inherit; cursor: pointer; box-shadow: 0 8px 18px -10px var(--sd); }
-.syl-paper::after { content: '›'; position: absolute; right: 18px; top: 30%; font-size: 2rem; opacity: .7; }
-.syl-paper:active { transform: scale(.985); }
-.syl-kicker { font-size: .7rem; font-weight: 700; opacity: .8; }
-.syl-paper-t { font-size: 1.1rem; font-weight: 800; line-height: 1.4; padding-right: 30px; }
-.syl-meta { font-size: .75rem; opacity: .8; }
-.syl-foot { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
-.syl-bar { flex: 1; height: 6px; border-radius: 3px; background: rgba(255,255,255,.25); overflow: hidden; }
-.syl-bar > span { display: block; height: 100%; background: #fff; transition: width .25s; }
-.syl-pct { font-size: .75rem; font-weight: 700; }
+/* ── पाठ्यक्रम ── (context menu शैली) */
+.syl-menu, .syl-unit, .syl-sec { background: var(--surface-b); border-radius: 12px; box-shadow: 0 10px 20px rgba(64,64,64,.12); color: var(--text-1); }
+.syl-menu { padding: 8px; margin-bottom: 14px; }
+.syl-menu-h { padding: 4px 8px 8px; margin-bottom: 6px; border-bottom: 1px solid var(--divider); font-size: .8rem; font-weight: 700; color: var(--text-3); }
+.syl-row, .syl-unit summary { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 8px; border: 0; border-radius: 8px; background: transparent; color: inherit; font: inherit; text-align: left; list-style: none; cursor: pointer; }
+.syl-row:hover, .syl-row:active, .syl-unit summary:active { background: var(--bg); }
+.syl-unit summary::-webkit-details-marker { display: none; }
+.syl-row-t { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.5; }
+.syl-row-t small, .syl-head small { color: var(--text-3); font-size: .75rem; font-weight: 400; }
+.syl-i { flex-shrink: 0; width: 20px; height: 20px; color: #898c94; }
+.syl-i.orange { color: #dc9960; }
+.syl-i.green { color: #1eb8b1; }
+.syl-i.purple { color: #657cc4; }
+.syl-i.black { color: var(--text-1); }
 
 #syllabusModal { padding: 0; align-items: stretch; justify-content: stretch; z-index: 1200; background: var(--bg); }
 #sylPage { width: 100%; height: 100%; height: 100dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--bg); color: var(--text-1); }
-#sylHero { padding: calc(14px + env(safe-area-inset-top)) 20px 20px; background: linear-gradient(150deg, var(--sd), var(--sm)); color: #fff; border-radius: 0 0 28px 28px; }
-#sylHero > * { max-width: 720px; margin-left: auto; margin-right: auto; }
-#sylBack { display: block; width: 40px; height: 40px; margin: 0 0 14px !important; border: 0; border-radius: 50%; background: rgba(255,255,255,.18); color: #fff; font-size: 1.7rem; line-height: 1; cursor: pointer; }
-#sylKicker { font-size: .75rem; font-weight: 700; opacity: .8; }
-#sylTitle { margin-top: 4px; margin-bottom: 6px; font-size: 1.5rem; line-height: 1.4; }
-#sylSub { font-size: .75rem; opacity: .8; line-height: 1.6; }
-#sylStats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; margin-bottom: 16px; }
-#sylStats > div { padding: 10px 4px; border-radius: 14px; background: rgba(255,255,255,.14); text-align: center; }
-#sylStats b { display: block; font-size: 1.15rem; }
-#sylStats span { font-size: .7rem; opacity: .8; }
-#sylHero .syl-bar { display: block; }
-#sylPctText { margin-top: 6px; font-size: .75rem; }
-#sylTabs { position: sticky; top: 0; z-index: 2; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 10px 14px; background: var(--bg); border-bottom: 1px solid var(--divider); justify-content: safe center; }
-#sylTabs button { flex-shrink: 0; padding: 8px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--text-2); font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
-#sylTabs button.active { background: var(--sp); color: #fff; }
-#sylBody { max-width: 720px; margin: 0 auto; padding: 14px 14px calc(40px + env(safe-area-inset-bottom)); min-height: 70%; font-size: .92rem; line-height: 1.7; }
-.syl-unit, .syl-sec { margin-bottom: 12px; border: 1px solid var(--divider); border-radius: 18px; background: var(--surface-b); box-shadow: 0 4px 14px -10px var(--shadow); }
+#sylWrap { max-width: 640px; margin: 0 auto; padding: calc(14px + env(safe-area-inset-top)) 14px calc(40px + env(safe-area-inset-bottom)); }
+.syl-head { display: flex; flex-direction: column; gap: 4px; padding: 10px 8px 6px; border-top: 1px solid var(--divider); }
+.syl-head h2 { font-size: 1.15rem; line-height: 1.5; }
+.syl-bar { height: 4px; margin-top: 6px; border-radius: 2px; background: var(--divider); overflow: hidden; }
+.syl-bar > span { display: block; height: 100%; background: #657cc4; transition: width .25s; }
+#sylTabs .syl-row.active { background: var(--bg); font-weight: 700; }
+#sylBody { font-size: .92rem; line-height: 1.7; }
+.syl-unit, .syl-sec { margin-bottom: 10px; }
+.syl-unit { padding: 8px; }
+.syl-unit summary { font-weight: 700; }
+.syl-unit summary .syl-i.end { transition: transform .2s; }
+.syl-unit[open] summary .syl-i.end { transform: rotate(90deg); }
+.syl-group { margin-top: 6px; padding: 10px 8px 4px; border-top: 1px solid var(--divider); font-size: .78rem; font-weight: 700; color: var(--text-3); }
+.syl-item { display: flex; gap: 10px; align-items: center; padding: 9px 8px; border-radius: 8px; cursor: pointer; }
+.syl-item:active { background: var(--bg); }
+.syl-item input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.syl-item span { flex: 1; }
+.syl-item .tick { visibility: hidden; color: #657cc4; }
+.syl-item input:checked ~ .tick { visibility: visible; }
+.syl-item input:checked + span { color: var(--text-3); }
+.syl-item input:focus-visible + span { outline: 2px solid #657cc4; }
 .syl-sec { padding: 14px 16px; }
-.syl-unit summary { display: flex; align-items: center; gap: 12px; padding: 14px; list-style: none; cursor: pointer; font-weight: 700; }
-.syl-unit summary::-webkit-details-marker { display: none; }
-.syl-unit summary::after { content: '⌄'; margin-left: auto; color: var(--text-3); transition: transform .2s; }
-.syl-unit[open] summary::after { transform: rotate(180deg); }
-.syl-unit[open] { padding-bottom: 8px; }
-.syl-num { flex-shrink: 0; width: 38px; height: 38px; border-radius: 12px; background: var(--sp); color: #fff; display: flex; align-items: center; justify-content: center; }
-.syl-unit-t { display: flex; flex-direction: column; min-width: 0; line-height: 1.5; }
-.syl-unit small { color: var(--text-3); font-size: .75rem; font-weight: 400; }
-.syl-group { margin: 6px 14px 2px; padding: 6px 0; border-top: 1px solid var(--divider); font-size: .8rem; font-weight: 700; color: var(--sm); }
-.syl-item { display: flex; gap: 12px; align-items: flex-start; padding: 9px 14px; cursor: pointer; }
-.syl-item input { width: 20px; height: 20px; margin-top: 3px; flex-shrink: 0; accent-color: var(--sp); }
-.syl-item input:checked + span { color: var(--text-3); text-decoration: line-through; }
-.syl-sec h4 { margin: 0 0 8px; font-size: .95rem; color: var(--sm); }
+.syl-sec h4 { margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--divider); font-size: .92rem; }
 .syl-sec p { margin: 0 0 8px; }
 .syl-sec ul { margin: 0; padding-left: 18px; }
 .syl-scroll { overflow-x: auto; }
 .syl-table { border-collapse: collapse; width: 100%; font-size: .82rem; }
-.syl-table th { background: var(--bg); }
-.syl-table th, .syl-table td { border: 1px solid var(--divider); padding: 6px 8px; text-align: left; }
+.syl-table th, .syl-table td { border-bottom: 1px solid var(--divider); padding: 7px 8px; text-align: left; }
