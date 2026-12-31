@@ -190,14 +190,32 @@ function sylFromText(text) {
 
 const sylPen = (call, label) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}">${PEN_SVG}</button>` : '';
 
-const SYL_TOOLS = [['undo', '↶ पछाडि'], ['bold', '<b>B</b> बोल्ड'], ['italic', '<i>I</i> ढल्के'], ['under', '<u>U</u> धर्को'], ['mark', '<mark>हाइलाइट</mark>'],
-  ['head', '§ उपशीर्षक'], ['bullet', '• बुँदा'], ['number', '१. क्रमाङ्क'], ['center', '≡ बीचमा'], ['line', '― रेखा'], ['box', '▢ बक्स'], ['table', '▦ तालिका'], ['clear', '✖ सजावट हटाउने'], ['view', '👁 हेर्ने']];
+/* टुलबार: [काम, नाम, आइकन]; null = समूह छुट्याउने धर्को */
+const SYL_TOOLS = [
+  ['undo', 'पछाडि', '<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>'], null,
+  ['bold', 'बोल्ड', '<path d="M6 4h8a4 4 0 0 1 0 8H6zM6 12h9a4 4 0 0 1 0 8H6z"/>'],
+  ['italic', 'ढल्के', '<path d="M19 4h-9M14 20H5M15 4 9 20"/>'],
+  ['under', 'धर्को', '<path d="M6 3v7a6 6 0 0 0 12 0V3M4 21h16"/>'],
+  ['mark', 'हाइलाइट', '<path d="m9 11-6 6v3h9l3-3M22 12l-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/>'], null,
+  ['head', 'उपशीर्षक', '<path d="M6 4v16M18 4v16M6 12h12"/>'],
+  ['bullet', 'बुँदा', '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'],
+  ['number', 'क्रमाङ्क', '<path d="M10 6h11M10 12h11M10 18h11M4 6h1v4M4 10h2M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/>'],
+  ['center', 'बीचमा', '<path d="M18 10H6M21 6H3M21 14H3M18 18H6"/>'], null,
+  ['line', 'रेखा', '<path d="M3 12h18"/>'],
+  ['box', 'बक्स', '<rect x="3" y="5" width="18" height="14" rx="2"/>'],
+  ['table', 'तालिका', '<path d="M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 9h18M3 15h18M12 3v18"/>'], null,
+  ['clear', 'सफा', '<path d="m7 21-4.3-4.3a1 1 0 0 1 0-1.4l10-10a1 1 0 0 1 1.4 0l6 6a1 1 0 0 1 0 1.4L12 21M22 21H7M5 11l9 9"/>'],
+  ['view', 'हेर्ने', '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>']
+];
+const sylToolbar = () => `<div class="syl-tools" role="toolbar" aria-label="सम्पादन औजार">${SYL_TOOLS.map(t => !t ? '<span class="syl-sep"></span>'
+  : `<button type="button" data-tool="${t[0]}" onmousedown="event.preventDefault()" onclick="sylTool('${t[0]}')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t[2]}</svg><small>${t[1]}</small></button>`).join('')}</div>`;
 function sylTool(kind) {
   const t = document.querySelector('#sylBody textarea');
   if (kind === 'view') {
     const v = document.getElementById('sylView');
-    if (!v.hidden) { v.hidden = true; return; }
-    try { v.innerHTML = sylLines(sylFromText(t.value)); v.hidden = false; } catch (e) { toast('⚠️ ' + e.message); }
+    const btn = document.querySelector('.syl-tools [data-tool="view"]');
+    if (!v.hidden) { v.hidden = true; btn.classList.remove('active'); return; }
+    try { v.innerHTML = sylLines(sylFromText(t.value)); v.hidden = false; btn.classList.add('active'); } catch (e) { toast('⚠️ ' + e.message); }
     return;
   }
   if (kind === 'undo') { if (sylUndo.length) t.value = sylUndo.pop(); t.focus(); return; }
@@ -245,7 +263,7 @@ function sylEdit(i) {
   body.onchange = null;
   body.innerHTML = `<div class="syl-sec">${field('title', before.title)}${head
       ? field('codeBadge', before.codeBadge) + field('subtitle', before.subtitle)
-      : `<div class="syl-tools">${SYL_TOOLS.map(([k, label]) => `<button type="button" onmousedown="event.preventDefault()" onclick="sylTool('${k}')">${label}</button>`).join('')}</div>
+      : `${sylToolbar()}
         <textarea class="syl-in" data-k="text" rows="18">${sylEsc(before.text)}</textarea><div class="syl-full syl-preview" id="sylView" hidden></div>`}
     <div class="syl-edit-btns"><button type="button" class="neu-btn" id="sylCancel">रद्द</button><button type="button" class="neu-btn" id="sylSave">सुरक्षित</button></div></div>`;
   document.getElementById('sylCancel').onclick = sylRender;

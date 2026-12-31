@@ -3080,8 +3080,13 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-top { display: flex; align-items: center; }
 .syl-top .syl-row { flex: 1; }
 .syl-in { width: 100%; box-sizing: border-box; margin-bottom: 8px; padding: 10px; border: 1px solid var(--divider); border-radius: 8px; background: var(--bg); color: var(--text-1); font: inherit; line-height: 1.7; }
-.syl-tools { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
-.syl-tools button { padding: 6px 10px; border: 1px solid var(--divider); border-radius: 8px; background: var(--bg); color: var(--text-1); font: inherit; font-size: .82rem; cursor: pointer; }
+.syl-tools { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; margin-bottom: 10px; padding: 6px; border-radius: 12px; background: var(--surface-b); box-shadow: 0 10px 20px rgba(64,64,64,.12); }
+.syl-tools::-webkit-scrollbar { display: none; }
+.syl-tools button { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 48px; padding: 7px 4px 5px; border: 0; border-radius: 8px; background: transparent; color: var(--text-1); font: inherit; cursor: pointer; }
+.syl-tools button:hover, .syl-tools button:active, .syl-tools button.active { background: var(--bg); color: #657cc4; }
+.syl-tools svg { width: 20px; height: 20px; }
+.syl-tools small { font-size: .62rem; line-height: 1.4; color: var(--text-3); }
+.syl-sep { flex: 0 0 1px; align-self: stretch; margin: 6px 3px; background: var(--divider); }
 .syl-preview { margin-bottom: 8px; border: 1px dashed var(--divider); border-radius: 8px; }
 .syl-box { margin: 10px 0; padding: 6px 12px; border: 1px solid var(--divider); border-radius: 10px; background: var(--bg); }
 .syl-center { text-align: center; }
