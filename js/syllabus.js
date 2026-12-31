@@ -52,8 +52,8 @@ const SYL_ICONS = {
 };
 const sylIcon = (n, cls = '') => `<svg class="syl-i ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SYL_ICONS[n]}</svg>`;
 const SYL_MARKS = [['square', 'orange'], ['octagon', 'purple'], ['triangle', 'green'], ['circle', 'black'],
-  ['diamond', 'red'], ['pentagon', 'blue'], ['hexagon', 'orange'], ['star', 'purple'], ['heart', 'red'], ['drop', 'blue'], ['moon', 'green'], ['cross', 'black'],
-  ['shield', 'orange'], ['bookmark', 'purple'], ['bolt', 'green']];
+  ['diamond', 'red'], ['pentagon', 'blue'], ['hexagon', 'teal'], ['star', 'gold'], ['heart', 'pink'], ['drop', 'sky'], ['moon', 'indigo'], ['cross', 'lime'],
+  ['shield', 'brown'], ['bookmark', 'magenta'], ['bolt', 'amber']];
 const sylMark = i => { const [n, c] = SYL_MARKS[i % SYL_MARKS.length]; return sylIcon(n, c); };
 
 /* विषयको किताबमाथि देखिने कार्ड */

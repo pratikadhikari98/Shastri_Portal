@@ -3050,6 +3050,15 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-i.black { color: var(--text-1); }
 .syl-i.red { color: #d9646e; }
 .syl-i.blue { color: #3d96d6; }
+.syl-i.teal { color: #0f8f7e; }
+.syl-i.gold { color: #c9a100; }
+.syl-i.pink { color: #e0559a; }
+.syl-i.sky { color: #19b5d8; }
+.syl-i.indigo { color: #4b45b8; }
+.syl-i.lime { color: #6fae2a; }
+.syl-i.brown { color: #9a6240; }
+.syl-i.magenta { color: #a63fb5; }
+.syl-i.amber { color: #ee7411; }
 
 #syllabusModal { padding: 0; align-items: stretch; justify-content: stretch; z-index: 250; background: var(--bg); }
 #sylPage { width: 100%; height: 100%; overflow-y: auto; overscroll-behavior: contain; background: var(--bg); color: var(--text-1); }
