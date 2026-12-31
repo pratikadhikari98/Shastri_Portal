@@ -3074,3 +3074,5 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-sec h4 { margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--divider); font-size: .92rem; }
 .syl-sec p { margin: 0 0 8px; }
 .syl-sec ul { margin: 0; padding-left: 18px; }
+.syl-full { padding: 4px 10px 10px; }
+.syl-full p { margin: 8px 0; font-size: .86rem; line-height: 1.75; overflow-wrap: anywhere; }
