@@ -36,11 +36,20 @@ const SYL_ICONS = {
   octagon: '<polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/>',
   triangle: '<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>',
   circle: '<circle cx="12" cy="12" r="10"/>',
+  diamond: '<polygon points="12 2 22 12 12 22 2 12"/>',
+  pentagon: '<polygon points="12 2 22 9.3 18.2 21 5.8 21 2 9.3"/>',
+  hexagon: '<polygon points="7 3 17 3 22 12 17 21 7 21 2 12"/>',
+  star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+  heart: '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
+  drop: '<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>',
+  moon: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
+  cross: '<polygon points="9 3 15 3 15 9 21 9 21 15 15 15 15 21 9 21 9 15 3 15 3 9 9 9"/>',
   chevron: '<polyline points="9 18 15 12 9 6"/>',
   check: '<polyline points="20 6 9 17 4 12"/>'
 };
 const sylIcon = (n, cls = '') => `<svg class="syl-i ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SYL_ICONS[n]}</svg>`;
-const SYL_MARKS = [['square', 'orange'], ['octagon', 'purple'], ['triangle', 'green'], ['circle', 'black']];
+const SYL_MARKS = [['square', 'orange'], ['octagon', 'purple'], ['triangle', 'green'], ['circle', 'black'],
+  ['diamond', 'red'], ['pentagon', 'blue'], ['hexagon', 'orange'], ['star', 'purple'], ['heart', 'red'], ['drop', 'blue'], ['moon', 'green'], ['cross', 'black']];
 const sylMark = i => { const [n, c] = SYL_MARKS[i % SYL_MARKS.length]; return sylIcon(n, c); };
 
 /* विषयको किताबमाथि देखिने कार्ड */

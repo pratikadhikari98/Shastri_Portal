@@ -3048,6 +3048,8 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-i.green { color: #1eb8b1; }
 .syl-i.purple { color: #657cc4; }
 .syl-i.black { color: var(--text-1); }
+.syl-i.red { color: #d9646e; }
+.syl-i.blue { color: #3d96d6; }
 
 #syllabusModal { padding: 0; align-items: stretch; justify-content: stretch; z-index: 250; background: var(--bg); }
 #sylPage { width: 100%; height: 100%; overflow-y: auto; overscroll-behavior: contain; background: var(--bg); color: var(--text-1); }
