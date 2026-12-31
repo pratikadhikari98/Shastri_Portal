@@ -706,12 +706,18 @@
   </div>
 </div>
 
-<!-- पाठ्यक्रम -->
-<div class="overlay" id="syllabusModal" onclick="if(event.target===this)closeOv('syllabusModal')">
-  <div class="modal-sheet">
-    <div class="m-handle"></div>
-    <div class="m-title" id="sylTitle"></div>
-    <div id="sylSub"></div>
+<!-- पाठ्यक्रम (पूरा पेज) -->
+<div class="overlay" id="syllabusModal">
+  <div id="sylPage">
+    <div id="sylHero">
+      <button id="sylBack" onclick="closeOv('syllabusModal')" aria-label="पछाडि">‹</button>
+      <div id="sylKicker"></div>
+      <h2 id="sylTitle"></h2>
+      <div id="sylSub"></div>
+      <div id="sylStats"></div>
+      <div class="syl-bar"><span id="sylBar"></span></div>
+      <div id="sylPctText"></div>
+    </div>
     <div id="sylTabs"></div>
     <div id="sylBody"></div>
   </div>

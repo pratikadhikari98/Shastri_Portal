@@ -365,7 +365,12 @@
      "details": "People, Organization and Leadership. Kathmandu: Mandala Book Point.",
      "tag": "Political Science"
     }
-   ]
+   ],
+   "theme": {
+    "dark": "#881337",
+    "primary": "#be123c",
+    "mid": "#e11d48"
+   }
   }
  ],
  "vyakaran": [
@@ -792,7 +797,12 @@
      "details": "भाण्डारकर रिसर्च इन्स्टिच्युट, पूना।",
      "tag": "सन्दर्भग्रन्थः ९"
     }
-   ]
+   ],
+   "theme": {
+    "dark": "#052e16",
+    "primary": "#14532d",
+    "mid": "#15803d"
+   }
   },
   {
    "id": "navya-306",
@@ -1141,7 +1151,12 @@
      "details": "काष्ठमण्डपः, नेपाल-राजकीय-प्रज्ञा-प्रतिष्ठानम्, वि.सं. २०१५।",
      "tag": "सहायकग्रन्थः ३"
     }
-   ]
+   ],
+   "theme": {
+    "dark": "#2e1065",
+    "primary": "#4c1d95",
+    "mid": "#6d28d9"
+   }
   }
  ],
  "english": [
@@ -1258,7 +1273,12 @@
       }
      ]
     }
-   ]
+   ],
+   "theme": {
+    "dark": "#0f172a",
+    "primary": "#1e3a5f",
+    "mid": "#2563eb"
+   }
   },
   {
    "id": "paper-415",
@@ -1584,7 +1604,12 @@
      "details": "Madras: Sri Ramakrishna Math.",
      "tag": "Upaniṣad"
     }
-   ]
+   ],
+   "theme": {
+    "dark": "#431407",
+    "primary": "#7c2d12",
+    "mid": "#9a3412"
+   }
   }
  ]
 }

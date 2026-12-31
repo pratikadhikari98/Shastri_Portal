@@ -22,6 +22,9 @@ function sylDone(id) { try { return new Set(JSON.parse(localStorage.getItem(sylK
 const sylIds = u => u.groups.flatMap((g, gi) => g.items.map((_, i) => `${u.id}-${gi}-${i}`));
 function sylPct(p, done) { const all = p.units.flatMap(sylIds); return all.length ? Math.round(all.filter(i => done.has(i)).length / all.length * 100) : 0; }
 
+const sylHex = c => /^#[0-9a-f]{6}$/i.test(c || '') ? c : '#1d4ed8';
+const sylTheme = p => `--sd:${sylHex(p.theme && p.theme.dark)};--sp:${sylHex(p.theme && p.theme.primary)};--sm:${sylHex(p.theme && p.theme.mid)}`;
+
 /* विषयको किताबमाथि देखिने कार्ड */
 async function renderSyllabusBox(yearId, key) {
   const box = document.getElementById('yearSyllabus');
@@ -30,12 +33,13 @@ async function renderSyllabusBox(yearId, key) {
   box.innerHTML = '';
   const papers = (await sylLoad(yearId))[key] || [];
   if (box.dataset.for !== yearId + ':' + key || !papers.length) return;
-  box.innerHTML = `<div class="syl-box"><div class="syl-box-h">📖 पाठ्यक्रम</div>${papers.map((p, i) => {
+  box.innerHTML = `<div class="syl-box">${papers.map((p, i) => {
     const pct = sylPct(p, sylDone(p.id));
-    return `<button class="syl-paper" onclick="openSyllabus(${yearId},'${key}',${i})">
-      <span class="syl-paper-t"><b>${sylEsc(p.title)}</b><small>${sylEsc(p.codeBadge)} · पूर्णाङ्क ${sylEsc(p.fullMarks)}</small>
-      <span class="syl-bar"><span style="width:${pct}%"></span></span></span>
-      <span class="syl-pct">${pct}%</span></button>`;
+    return `<button class="syl-paper" style="${sylTheme(p)}" onclick="openSyllabus(${yearId},'${key}',${i})">
+      <span class="syl-kicker">📖 पाठ्यक्रम</span>
+      <span class="syl-paper-t">${sylEsc(p.title)}</span>
+      <span class="syl-meta">${sylEsc(p.codeBadge)}</span>
+      <span class="syl-foot"><span class="syl-bar"><span style="width:${pct}%"></span></span><span class="syl-pct">${pct}%</span></span></button>`;
   }).join('')}</div>`;
 }
 
@@ -45,6 +49,12 @@ async function openSyllabus(yearId, key, i) {
   sylView = { paper: p, tab: 'units', yearId, key };
   document.getElementById('sylTitle').textContent = p.title;
   document.getElementById('sylSub').textContent = p.subtitle || '';
+  document.getElementById('sylKicker').textContent = p.codeBadge || '';
+  document.getElementById('syllabusModal').style.cssText = sylTheme(p);
+  const hours = p.units.reduce((n, u) => n + (+u.hours || 0), 0);
+  document.getElementById('sylStats').innerHTML = [[p.fullMarks, 'पूर्णाङ्क'], [hours || '—', 'घण्टा'], [p.units.length, 'एकाइ']]
+    .map(([v, l]) => `<div><b>${sylEsc(v)}</b><span>${l}</span></div>`).join('');
+  sylProgress();
   sylRender();
   openOv('syllabusModal');
 }
@@ -53,6 +63,12 @@ const sylTable = (head, rows) => `<div class="syl-scroll"><table class="syl-tabl
 const sylSec = (h, body) => body ? `<div class="syl-sec"><h4>${h}</h4>${body}</div>` : '';
 const sylList = a => a && a.length ? `<ul>${a.map(x => `<li>${sylEsc(x)}</li>`).join('')}</ul>` : '';
 const sylPara = s => s ? `<p>${sylEsc(s)}</p>` : '';
+
+function sylProgress() {
+  const pct = sylPct(sylView.paper, sylDone(sylView.paper.id));
+  document.getElementById('sylBar').style.width = pct + '%';
+  document.getElementById('sylPctText').textContent = pct + '% पढियो';
+}
 
 const SYL_TABS = {
   units: ['पाठ्यांश', p => {
@@ -84,13 +100,15 @@ function sylRender() {
   document.getElementById('sylTabs').innerHTML = tabs.map(([k, [label]]) => `<button class="${k === sylView.tab ? 'active' : ''}" onclick="sylTab('${k}')">${label}</button>`).join('');
   const body = document.getElementById('sylBody');
   body.innerHTML = SYL_TABS[sylView.tab][1](p);
-  body.scrollTop = 0;
+  const page = document.getElementById('sylPage'), top = document.getElementById('sylHero').offsetHeight;
+  if (page.scrollTop > top) page.scrollTop = top;
   body.onchange = e => {
     const done = sylDone(p.id);
     e.target.checked ? done.add(e.target.value) : done.delete(e.target.value);
     try { localStorage.setItem(sylKey(p.id), JSON.stringify([...done])); } catch (err) {}
     const unit = e.target.closest('.syl-unit'), all = [...unit.querySelectorAll('input')];
     unit.querySelector('.syl-count').textContent = all.filter(x => x.checked).length + '/' + all.length;
+    sylProgress();
     renderSyllabusBox(sylView.yearId, sylView.key);
   };
 }

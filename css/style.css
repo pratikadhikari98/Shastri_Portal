@@ -3033,33 +3033,54 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 #adminEditorsList .ed-book { padding: 7px 10px; font-size: .88rem; color: var(--text-1); }
 
 /* ── पाठ्यक्रम ── */
-.syl-box { margin: 0 0 14px; padding: 10px; border: 1px solid var(--divider); border-radius: 20px; background: var(--bg); box-shadow: 3px 3px 10px var(--shadow); }
-.syl-box-h { font-weight: 800; color: var(--text-1); padding: 2px 6px 8px; }
-.syl-paper { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 8px; padding: 12px; border: 1px solid var(--divider); border-radius: 14px; background: var(--surface-b); color: var(--text-1); text-align: left; font: inherit; cursor: pointer; }
+.syl-box { display: flex; flex-direction: column; gap: 12px; margin: 0 0 16px; }
+.syl-paper { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 16px 18px; border: 0; border-radius: 20px; background: linear-gradient(135deg, var(--sd), var(--sm)); color: #fff; text-align: left; font: inherit; cursor: pointer; box-shadow: 0 8px 18px -10px var(--sd); }
+.syl-paper::after { content: '›'; position: absolute; right: 18px; top: 30%; font-size: 2rem; opacity: .7; }
 .syl-paper:active { transform: scale(.985); }
-.syl-paper-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-.syl-paper small, .syl-unit small { color: var(--text-3); font-size: .75rem; font-weight: 400; }
-.syl-bar { height: 5px; border-radius: 3px; background: var(--divider); overflow: hidden; }
-.syl-bar > span { display: block; height: 100%; background: var(--accent); }
-.syl-pct { font-size: .8rem; font-weight: 700; color: var(--accent); }
-#syllabusModal .modal-sheet { height: 88vh; display: flex; flex-direction: column; }
-#sylSub { font-size: .75rem; color: var(--text-3); margin-bottom: 8px; }
-#sylTabs { display: flex; gap: 6px; overflow-x: auto; flex-shrink: 0; padding-bottom: 8px; }
-#sylTabs button { flex-shrink: 0; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--divider); background: var(--bg); color: var(--text-2); font: inherit; font-size: .85rem; cursor: pointer; }
-#sylTabs button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-#sylBody { flex: 1; min-height: 0; overflow-y: auto; color: var(--text-1); font-size: .9rem; line-height: 1.6; }
-.syl-unit, .syl-sec { margin-bottom: 10px; padding: 10px 12px; border: 1px solid var(--divider); border-radius: 14px; background: var(--bg); }
-.syl-unit summary { display: flex; align-items: center; gap: 10px; list-style: none; cursor: pointer; font-weight: 700; }
+.syl-kicker { font-size: .7rem; font-weight: 700; opacity: .8; }
+.syl-paper-t { font-size: 1.1rem; font-weight: 800; line-height: 1.4; padding-right: 30px; }
+.syl-meta { font-size: .75rem; opacity: .8; }
+.syl-foot { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.syl-bar { flex: 1; height: 6px; border-radius: 3px; background: rgba(255,255,255,.25); overflow: hidden; }
+.syl-bar > span { display: block; height: 100%; background: #fff; transition: width .25s; }
+.syl-pct { font-size: .75rem; font-weight: 700; }
+
+#syllabusModal { padding: 0; align-items: stretch; justify-content: stretch; z-index: 1200; background: var(--bg); }
+#sylPage { width: 100%; height: 100%; height: 100dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--bg); color: var(--text-1); }
+#sylHero { padding: calc(14px + env(safe-area-inset-top)) 20px 20px; background: linear-gradient(150deg, var(--sd), var(--sm)); color: #fff; border-radius: 0 0 28px 28px; }
+#sylHero > * { max-width: 720px; margin-left: auto; margin-right: auto; }
+#sylBack { display: block; width: 40px; height: 40px; margin: 0 0 14px !important; border: 0; border-radius: 50%; background: rgba(255,255,255,.18); color: #fff; font-size: 1.7rem; line-height: 1; cursor: pointer; }
+#sylKicker { font-size: .75rem; font-weight: 700; opacity: .8; }
+#sylTitle { margin-top: 4px; margin-bottom: 6px; font-size: 1.5rem; line-height: 1.4; }
+#sylSub { font-size: .75rem; opacity: .8; line-height: 1.6; }
+#sylStats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; margin-bottom: 16px; }
+#sylStats > div { padding: 10px 4px; border-radius: 14px; background: rgba(255,255,255,.14); text-align: center; }
+#sylStats b { display: block; font-size: 1.15rem; }
+#sylStats span { font-size: .7rem; opacity: .8; }
+#sylHero .syl-bar { display: block; }
+#sylPctText { margin-top: 6px; font-size: .75rem; }
+#sylTabs { position: sticky; top: 0; z-index: 2; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 10px 14px; background: var(--bg); border-bottom: 1px solid var(--divider); justify-content: safe center; }
+#sylTabs button { flex-shrink: 0; padding: 8px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--text-2); font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
+#sylTabs button.active { background: var(--sp); color: #fff; }
+#sylBody { max-width: 720px; margin: 0 auto; padding: 14px 14px calc(40px + env(safe-area-inset-bottom)); min-height: 70%; font-size: .92rem; line-height: 1.7; }
+.syl-unit, .syl-sec { margin-bottom: 12px; border: 1px solid var(--divider); border-radius: 18px; background: var(--surface-b); box-shadow: 0 4px 14px -10px var(--shadow); }
+.syl-sec { padding: 14px 16px; }
+.syl-unit summary { display: flex; align-items: center; gap: 12px; padding: 14px; list-style: none; cursor: pointer; font-weight: 700; }
 .syl-unit summary::-webkit-details-marker { display: none; }
-.syl-num { min-width: 32px; height: 32px; border-radius: 10px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; }
-.syl-unit-t { display: flex; flex-direction: column; }
-.syl-group { margin: 10px 0 2px; font-size: .8rem; font-weight: 700; color: var(--accent); }
-.syl-item { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; cursor: pointer; }
-.syl-item input { width: 17px; height: 17px; margin-top: 3px; flex-shrink: 0; accent-color: var(--accent); }
+.syl-unit summary::after { content: '⌄'; margin-left: auto; color: var(--text-3); transition: transform .2s; }
+.syl-unit[open] summary::after { transform: rotate(180deg); }
+.syl-unit[open] { padding-bottom: 8px; }
+.syl-num { flex-shrink: 0; width: 38px; height: 38px; border-radius: 12px; background: var(--sp); color: #fff; display: flex; align-items: center; justify-content: center; }
+.syl-unit-t { display: flex; flex-direction: column; min-width: 0; line-height: 1.5; }
+.syl-unit small { color: var(--text-3); font-size: .75rem; font-weight: 400; }
+.syl-group { margin: 6px 14px 2px; padding: 6px 0; border-top: 1px solid var(--divider); font-size: .8rem; font-weight: 700; color: var(--sm); }
+.syl-item { display: flex; gap: 12px; align-items: flex-start; padding: 9px 14px; cursor: pointer; }
+.syl-item input { width: 20px; height: 20px; margin-top: 3px; flex-shrink: 0; accent-color: var(--sp); }
 .syl-item input:checked + span { color: var(--text-3); text-decoration: line-through; }
-.syl-sec h4 { margin: 0 0 6px; font-size: .9rem; }
-.syl-sec p { margin: 0 0 6px; }
+.syl-sec h4 { margin: 0 0 8px; font-size: .95rem; color: var(--sm); }
+.syl-sec p { margin: 0 0 8px; }
 .syl-sec ul { margin: 0; padding-left: 18px; }
 .syl-scroll { overflow-x: auto; }
-.syl-table { border-collapse: collapse; width: 100%; font-size: .8rem; }
-.syl-table th, .syl-table td { border: 1px solid var(--divider); padding: 5px 7px; text-align: left; }
+.syl-table { border-collapse: collapse; width: 100%; font-size: .82rem; }
+.syl-table th { background: var(--bg); }
+.syl-table th, .syl-table td { border: 1px solid var(--divider); padding: 6px 8px; text-align: left; }
