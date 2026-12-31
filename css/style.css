@@ -3062,6 +3062,8 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-unit summary .syl-i.end { transition: transform .2s; }
 .syl-unit[open] summary .syl-i.end { transform: rotate(90deg); }
 .syl-group { margin-top: 6px; padding: 10px 8px 4px; border-top: 1px solid var(--divider); font-size: .78rem; font-weight: 700; color: var(--text-3); }
+.syl-group.syl-unit-h { margin-top: 22px; color: var(--text-1); }
+.syl-group.syl-unit-h:first-child { margin-top: 6px; }
 .syl-item { display: flex; gap: 10px; align-items: center; padding: 9px 8px; border-radius: 8px; cursor: pointer; }
 .syl-item:active { background: var(--bg); }
 .syl-item input { position: absolute; opacity: 0; width: 1px; height: 1px; }

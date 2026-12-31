@@ -77,7 +77,7 @@ const sylPara = s => s ? `<p>${sylEsc(s)}</p>` : '';
 /* एक पङ्क्ति: § = उपशीर्षक, • = बुँदा; {rows} = तालिका (मोबाइलमा पढ्न सजिलो हुने गरी कार्ड) */
 function sylLine(s) {
   if (s.rows) return s.rows.map(r => `<div class="syl-card">${r.h ? `<div class="syl-card-h">${sylEsc(r.label)} <b>${sylEsc(r.h)}</b></div>` : ''}${r.parts.map(([label, lines]) => `<div class="syl-card-l">${sylEsc(label)}</div>${lines.map(sylLine).join('')}`).join('')}</div>`).join('');
-  if (s[0] === '§') return `<div class="syl-group">${sylEsc(s.slice(1))}</div>`;
+  if (s[0] === '§') return `<div class="syl-group${s.startsWith('§एकाइ ') ? ' syl-unit-h' : ''}">${sylEsc(s.slice(1))}</div>`;
   if (/^[•➢✓*]/.test(s)) return `<p class="syl-li">${sylEsc(s.replace(/^[•➢✓*]\s*/, ''))}</p>`;
   return sylPara(s);
 }
