@@ -4,7 +4,7 @@
    ================================================ */
 'use strict';
 
-const SYLLABUS_YEARS = [1, 3];
+const SYLLABUS_YEARS = [1, 2, 3];
 const sylCache = {};
 let sylView = { paper: null, tab: 'units' };
 const sylEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -23,7 +23,7 @@ const sylIds = u => u.groups.flatMap((g, gi) => g.items.map((_, i) => `${u.id}-$
 
 /* घण्टा र अङ्कका सङ्ख्या देखाइँदैन — डाटा फाइलमा रहन्छ, पर्दामा मात्र हटाइन्छ */
 const sylClean = s => String(s ?? '').replace(/\s*\((?=[^()]*[0-9०-९])(?=[^()]*(?:घण्टा|अङ्काः|अङ्क |अङ्क\)| अङ्क|marks|hrs))[^()]*\)/gi, '').trim();
-const sylCleanSub = s => String(s ?? '').split('|').filter(x => !/घण्टा|hrs|hours|पूर्णाङ्क|उत्तीर्णाङ्क/i.test(x)).join('|').trim();
+const sylCleanSub = s => String(s ?? '').split('|').filter(x => !/घण्टा|hrs|hours|marks|पूर्णाङ्क|उत्तीर्णाङ्क/i.test(x)).join('|').trim();
 const sylHead = s => /^अङ्काः\s*[0-9०-९]+$/.test(s) ? '' : sylClean(s);
 
 /* Feather आइकन (MIT) */

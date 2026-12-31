@@ -1,7 +1,7 @@
 // शास्त्री पोर्टल — Service Worker v25
 // ⚡ Speed: app shell/फन्ट/फोटो = STALE-WHILE-REVALIDATE (cache बाट तुरुन्तै, पछाडि ताजा तान्ने)
 //    data/* = network-first तर ढिलो नेटवर्कमा २.५s पछि cache। कोड अपडेट गर्दा APP_CACHE को नम्बर बढाउनुस्।
-const APP_CACHE      = 'shastri-app-v258-20261231'; // App shell — नम्बर + मिति (YYYYMMDD)
+const APP_CACHE      = 'shastri-app-v259-20261231'; // App shell — नम्बर + मिति (YYYYMMDD)
 const OFFLINE_CACHE  = 'shastri-offline-v2';  // User-triggered "Save for offline" content
 const DATA_CACHE     = 'shastri-data-v2';     // data/* (अध्याय आदि) — app version बदलिँदा पनि मेटिँदैन
 
@@ -26,6 +26,7 @@ const APP_ASSETS = [
   './js/editors.js',
   './js/syllabus.js',
   './data/syllabus/1.json',
+  './data/syllabus/2.json',
   './data/syllabus/3.json',
   './js/github-api.js',
   './js/zip-upload.js',
