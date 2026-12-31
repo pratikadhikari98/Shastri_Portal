@@ -44,12 +44,16 @@ const SYL_ICONS = {
   drop: '<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>',
   moon: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
   cross: '<polygon points="9 3 15 3 15 9 21 9 21 15 15 15 15 21 9 21 9 15 3 15 3 9 9 9"/>',
+  shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+  bookmark: '<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>',
+  bolt: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
   chevron: '<polyline points="9 18 15 12 9 6"/>',
   check: '<polyline points="20 6 9 17 4 12"/>'
 };
 const sylIcon = (n, cls = '') => `<svg class="syl-i ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SYL_ICONS[n]}</svg>`;
 const SYL_MARKS = [['square', 'orange'], ['octagon', 'purple'], ['triangle', 'green'], ['circle', 'black'],
-  ['diamond', 'red'], ['pentagon', 'blue'], ['hexagon', 'orange'], ['star', 'purple'], ['heart', 'red'], ['drop', 'blue'], ['moon', 'green'], ['cross', 'black']];
+  ['diamond', 'red'], ['pentagon', 'blue'], ['hexagon', 'orange'], ['star', 'purple'], ['heart', 'red'], ['drop', 'blue'], ['moon', 'green'], ['cross', 'black'],
+  ['shield', 'orange'], ['bookmark', 'purple'], ['bolt', 'green']];
 const sylMark = i => { const [n, c] = SYL_MARKS[i % SYL_MARKS.length]; return sylIcon(n, c); };
 
 /* विषयको किताबमाथि देखिने कार्ड */
