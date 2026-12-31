@@ -60,7 +60,7 @@ async function renderSyllabusBox(yearId, key) {
 async function openSyllabus(yearId, key, i) {
   const p = ((await sylLoad(yearId))[key] || [])[i];
   if (!p) return;
-  sylView = { paper: p, tab: 'units', yearId, key };
+  sylView = { paper: p, tab: p.units ? 'units' : 'full', yearId, key };
   document.getElementById('sylTitle').textContent = p.title;
   document.getElementById('sylSub').textContent = sylCleanSub(p.subtitle);
   document.getElementById('sylKicker').textContent = p.codeBadge || '';
@@ -74,11 +74,12 @@ async function openSyllabus(yearId, key, i) {
 const sylSec = (h, body) => body ? `<div class="syl-sec"><h4>${h}</h4>${body}</div>` : '';
 const sylList = a => a && a.length ? `<ul>${a.map(x => `<li>${sylEsc(x)}</li>`).join('')}</ul>` : '';
 const sylPara = s => s ? `<p>${sylEsc(s)}</p>` : '';
+const sylLine = s => s[0] === '§' ? `<div class="syl-group">${sylEsc(s.slice(1))}</div>` : sylPara(s);   // § = उपशीर्षक
 
 const SYL_TABS = {
   units: ['पाठ्यांश', 'list', p => {
     const done = sylDone(p.id);
-    return p.units.map((u, ui) => {
+    return p.units && p.units.map((u, ui) => {
       const ids = sylIds(u);
       let n = 0;
       return `<details class="syl-unit" data-unit="${sylEsc(u.id)}"><summary>${sylMark(ui)}
@@ -88,9 +89,9 @@ const SYL_TABS = {
       </details>`;
     }).join('');
   }],
-  full: ['पूरा पाठ्यांश', 'file', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylIcon('chevron', 'end')}</summary><div class="syl-full">${s.paras.map(sylPara).join('')}</div></details>`).join('')],
+  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylIcon('chevron', 'end')}</summary><div class="syl-full">${s.paras.map(sylLine).join('')}</div></details>`).join('')],
   about: ['परिचय', 'info', p => sylSec('परिचय', sylPara(p.description)) + sylSec('उद्देश्य', sylList(p.objectives)) + sylSec('शिक्षण विधि', sylPara(p.teachingMethod))],
-  model: ['नमुना प्रश्न', 'file', p => p.modelText ? `<div class="syl-sec syl-full">${p.modelText.map(sylPara).join('')}</div>` : p.modelPaper && sylPara(sylCleanSub(p.modelPaper.meta)) + p.modelPaper.groups.map(g => sylSec(sylEsc(sylClean(g.title)), g.items.map(sylPara).join(''))).join('')],
+  model: ['नमुना प्रश्न', 'file', p => p.modelText ? `<div class="syl-sec syl-full">${p.modelText.map(sylLine).join('')}</div>` : p.modelPaper && sylPara(sylCleanSub(p.modelPaper.meta)) + p.modelPaper.groups.map(g => sylSec(sylEsc(sylClean(g.title)), g.items.map(sylPara).join(''))).join('')],
   books: ['पुस्तक', 'book', p => p.prescribedTexts && p.prescribedTexts.map(b => `<div class="syl-sec"><h4>${sylEsc(b.title)}</h4><p>${sylEsc(b.author)}<br>${sylEsc(b.details)}</p></div>`).join('')]
 };
 
@@ -98,6 +99,7 @@ function sylRender() {
   const p = sylView.paper;
   const tabs = Object.entries(SYL_TABS).filter(([, [, , fn]]) => fn(p));
   document.getElementById('sylTabs').innerHTML = tabs.map(([k, [label, icon]]) => `<button class="syl-row ${k === sylView.tab ? 'active' : ''}" onclick="sylTab('${k}')">${sylIcon(icon)}<span class="syl-row-t">${label}</span>${k === sylView.tab ? sylIcon('check', 'end purple') : ''}</button>`).join('');
+  document.getElementById('sylTabs').style.display = tabs.length > 1 ? '' : 'none';   // एउटै मात्र भए ट्याब चाहिँदैन
   const body = document.getElementById('sylBody');
   body.innerHTML = SYL_TABS[sylView.tab][2](p);
   document.getElementById('sylPage').scrollTop = 0;
