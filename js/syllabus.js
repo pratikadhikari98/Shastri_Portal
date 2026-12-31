@@ -4,7 +4,7 @@
    ================================================ */
 'use strict';
 
-const SYLLABUS_YEARS = [1, 2, 3];
+const SYLLABUS_YEARS = [];
 const sylCache = {};
 let sylView = { paper: null, tab: 'units' };
 const sylEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
