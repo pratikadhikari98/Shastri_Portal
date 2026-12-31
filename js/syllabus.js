@@ -88,7 +88,10 @@ const sylSec = (h, body) => body ? `<div class="syl-sec"><h4>${h}</h4>${body}</d
 const sylList = a => a && a.length ? `<ul>${a.map(x => `<li>${sylEsc(x)}</li>`).join('')}</ul>` : '';
 const sylPara = s => s ? `<p>${sylEsc(s)}</p>` : '';
 /* एक पङ्क्ति: § = उपशीर्षक, • = बुँदा; {rows} = तालिका (मोबाइलमा पढ्न सजिलो हुने गरी कार्ड) */
-const sylRich = s => sylEsc(s).replace(/\*\*(?!\*)([^*]+)\*\*/g, '<b>$1</b>');
+const sylRich = s => sylEsc(s).replace(/\*\*(?!\*)([^*]+)\*\*/g, '<b>$1</b>')
+  .replace(/__(?!_)([^_]+)__/g, '<u>$1</u>').replace(/~~(?!~)([^~]+)~~/g, '<i>$1</i>').replace(/==(?!=)([^=]+)==/g, '<mark>$1</mark>');
+const SYL_WRAP = { bold: '**', italic: '~~', under: '__', mark: '==' };
+let sylUndo = [];
 /* {बक्स} … {/बक्स} = बक्स; बन्द नगरिए आफैं बन्द हुन्छ */
 function sylLines(list) {
   let open = 0;
@@ -101,6 +104,7 @@ function sylLines(list) {
 }
 function sylLine(s) {
   if (s.rows) return s.rows.map(r => `<div class="syl-card">${r.h ? `<div class="syl-card-h">${sylEsc(r.label)} <b>${sylEsc(r.h)}</b></div>` : ''}${r.parts.map(([label, lines]) => `<div class="syl-card-l">${sylEsc(label)}</div>${sylLines(lines)}`).join('')}</div>`).join('');
+  if (s.startsWith('>>')) return `<p class="syl-center">${sylRich(s.slice(2).trim())}</p>`;
   if (s === '---') return '<hr class="syl-hr">';
   if (s[0] === '§') return `<div class="syl-group${s.startsWith('§एकाइ ') ? ' syl-unit-h' : ''}">${sylRich(s.slice(1))}</div>`;
   if (/^(?:[•➢✓]|\*(?!\*))/.test(s)) return `<p class="syl-li">${sylRich(s.replace(/^(?:[•➢✓]|\*(?!\*))\s*/, ''))}</p>`;
@@ -184,7 +188,8 @@ function sylFromText(text) {
 
 const sylPen = (call, label) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}">✏️</button>` : '';
 
-const SYL_TOOLS = [['bold', '<b>B</b> बोल्ड'], ['head', 'उपशीर्षक'], ['bullet', '• बुँदा'], ['line', '― रेखा'], ['box', '▢ बक्स'], ['view', '👁 हेर्ने']];
+const SYL_TOOLS = [['undo', '↶ पछाडि'], ['bold', '<b>B</b> बोल्ड'], ['italic', '<i>I</i> ढल्के'], ['under', '<u>U</u> धर्को'], ['mark', '<mark>हाइलाइट</mark>'],
+  ['head', '§ उपशीर्षक'], ['bullet', '• बुँदा'], ['number', '१. क्रमाङ्क'], ['center', '≡ बीचमा'], ['line', '― रेखा'], ['box', '▢ बक्स'], ['table', '▦ तालिका'], ['clear', '✖ सजावट हटाउने'], ['view', '👁 हेर्ने']];
 function sylTool(kind) {
   const t = document.querySelector('#sylBody textarea');
   if (kind === 'view') {
@@ -193,11 +198,18 @@ function sylTool(kind) {
     try { v.innerHTML = sylLines(sylFromText(t.value)); v.hidden = false; } catch (e) { toast('⚠️ ' + e.message); }
     return;
   }
+  if (kind === 'undo') { if (sylUndo.length) t.value = sylUndo.pop(); t.focus(); return; }
+  sylUndo.push(t.value);
   let a = t.selectionStart, b = t.selectionEnd, text;
   const v = t.value;
-  if (kind === 'bold') {
-    const sel = v.slice(a, b) || 'बोल्ड पाठ';
-    text = sel.split('\n').map(l => l.trim() ? `**${l}**` : l).join('\n');
+  const m = SYL_WRAP[kind];
+  if (m) {
+    const sel = v.slice(a, b) || 'पाठ';
+    text = sel.split('\n').map(l => l.trim() ? m + l + m : l).join('\n');
+  } else if (kind === 'table') {
+    // तालिका भित्र अर्को तालिका राख्न मिल्दैन
+    a = v.indexOf('\n', b); a = b = a < 0 ? v.length : a;
+    text = '\n{तालिका}\n## १ | एकाइ\n=== पाठ्यवस्तु\nयहाँ लेख्नुहोस्\n=== विवरण\nयहाँ लेख्नुहोस्\n{/तालिका}';
   } else {
     // पूरा पङ्क्तिमा लागू हुन्छ
     a = v.lastIndexOf('\n', a - 1) + 1;
@@ -206,6 +218,12 @@ function sylTool(kind) {
     const sel = v.slice(a, b);
     if (kind === 'head') text = '§' + sel.replace(/^[§•]\s*/, '');
     else if (kind === 'bullet') text = sel.split('\n').map(l => '• ' + l.replace(/^[§•]\s*/, '')).join('\n');
+    else if (kind === 'number') {
+      let n = 0;
+      text = sel.split('\n').map(l => l.trim() ? `${String(++n).replace(/\d/g, d => '०१२३४५६७८९'[d])}. ${l.replace(/^(?:[§•]|[०-९0-9]+\.)\s*/, '')}` : l).join('\n');
+    }
+    else if (kind === 'center') text = sel.split('\n').map(l => '>> ' + l.replace(/^>>\s*/, '')).join('\n');
+    else if (kind === 'clear') text = sel.replace(/\*\*|__|~~|==/g, '').split('\n').filter(l => !['---', '{बक्स}', '{/बक्स}'].includes(l.trim())).map(l => l.replace(/^(?:§|•|>>)\s*/, '')).join('\n');
     else if (kind === 'line') text = sel ? sel + '\n---' : '---';
     else text = `{बक्स}\n${sel || 'बक्सभित्रको पाठ'}\n{/बक्स}`;
   }
@@ -217,6 +235,7 @@ function sylTool(kind) {
 function sylEdit(i) {
   if (!App.isAdmin) return;
   const p = sylView.paper, head = i < 0;
+  sylUndo = [];
   const before = head ? { title: p.title, codeBadge: p.codeBadge, subtitle: p.subtitle }
                       : { title: p.full[i].title, text: sylToText(p.full[i].paras) };
   const field = (k, v) => `<input class="syl-in" data-k="${k}" value="${sylEsc(v)}">`;

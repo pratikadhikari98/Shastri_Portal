@@ -3082,6 +3082,7 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-tools button { padding: 6px 10px; border: 1px solid var(--divider); border-radius: 8px; background: var(--bg); color: var(--text-1); font: inherit; font-size: .82rem; cursor: pointer; }
 .syl-preview { margin-bottom: 8px; border: 1px dashed var(--divider); border-radius: 8px; }
 .syl-box { margin: 10px 0; padding: 6px 12px; border: 1px solid var(--divider); border-radius: 10px; background: var(--bg); }
+.syl-center { text-align: center; }
 .syl-hr { margin: 12px 0; border: 0; border-top: 1px solid var(--divider); }
 .syl-edit-btns { display: flex; justify-content: flex-end; gap: 10px; }
 .syl-edit-btns button { padding: 8px 18px; }
