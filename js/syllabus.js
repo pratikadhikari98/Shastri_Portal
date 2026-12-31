@@ -88,11 +88,23 @@ const sylSec = (h, body) => body ? `<div class="syl-sec"><h4>${h}</h4>${body}</d
 const sylList = a => a && a.length ? `<ul>${a.map(x => `<li>${sylEsc(x)}</li>`).join('')}</ul>` : '';
 const sylPara = s => s ? `<p>${sylEsc(s)}</p>` : '';
 /* एक पङ्क्ति: § = उपशीर्षक, • = बुँदा; {rows} = तालिका (मोबाइलमा पढ्न सजिलो हुने गरी कार्ड) */
+const sylRich = s => sylEsc(s).replace(/\*\*(?!\*)([^*]+)\*\*/g, '<b>$1</b>');
+/* {बक्स} … {/बक्स} = बक्स; बन्द नगरिए आफैं बन्द हुन्छ */
+function sylLines(list) {
+  let open = 0;
+  const html = list.map(s => {
+    if (s === '{बक्स}') { open++; return '<div class="syl-box">'; }
+    if (s === '{/बक्स}') return open ? (open--, '</div>') : '';
+    return sylLine(s);
+  }).join('');
+  return html + '</div>'.repeat(open);
+}
 function sylLine(s) {
-  if (s.rows) return s.rows.map(r => `<div class="syl-card">${r.h ? `<div class="syl-card-h">${sylEsc(r.label)} <b>${sylEsc(r.h)}</b></div>` : ''}${r.parts.map(([label, lines]) => `<div class="syl-card-l">${sylEsc(label)}</div>${lines.map(sylLine).join('')}`).join('')}</div>`).join('');
-  if (s[0] === '§') return `<div class="syl-group${s.startsWith('§एकाइ ') ? ' syl-unit-h' : ''}">${sylEsc(s.slice(1))}</div>`;
-  if (/^[•➢✓*]/.test(s)) return `<p class="syl-li">${sylEsc(s.replace(/^[•➢✓*]\s*/, ''))}</p>`;
-  return sylPara(s);
+  if (s.rows) return s.rows.map(r => `<div class="syl-card">${r.h ? `<div class="syl-card-h">${sylEsc(r.label)} <b>${sylEsc(r.h)}</b></div>` : ''}${r.parts.map(([label, lines]) => `<div class="syl-card-l">${sylEsc(label)}</div>${sylLines(lines)}`).join('')}</div>`).join('');
+  if (s === '---') return '<hr class="syl-hr">';
+  if (s[0] === '§') return `<div class="syl-group${s.startsWith('§एकाइ ') ? ' syl-unit-h' : ''}">${sylRich(s.slice(1))}</div>`;
+  if (/^(?:[•➢✓]|\*(?!\*))/.test(s)) return `<p class="syl-li">${sylRich(s.replace(/^(?:[•➢✓]|\*(?!\*))\s*/, ''))}</p>`;
+  return s ? `<p>${sylRich(s)}</p>` : '';
 }
 
 const SYL_TABS = {
@@ -108,9 +120,9 @@ const SYL_TABS = {
       </details>`;
     }).join('');
   }],
-  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylPen(`sylEdit(${i})`, 'सम्पादन')}${sylIcon('chevron', 'end')}</summary><div class="syl-full">${s.paras.map(sylLine).join('')}</div></details>`).join('')],
+  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylPen(`sylEdit(${i})`, 'सम्पादन')}${sylIcon('chevron', 'end')}</summary><div class="syl-full">${sylLines(s.paras)}</div></details>`).join('')],
   about: ['परिचय', 'info', p => sylSec('परिचय', sylPara(p.description)) + sylSec('उद्देश्य', sylList(p.objectives)) + sylSec('शिक्षण विधि', sylPara(p.teachingMethod))],
-  model: ['नमुना प्रश्न', 'file', p => p.modelText ? `<div class="syl-sec syl-full">${p.modelText.map(sylLine).join('')}</div>` : p.modelPaper && sylPara(sylCleanSub(p.modelPaper.meta)) + p.modelPaper.groups.map(g => sylSec(sylEsc(sylClean(g.title)), g.items.map(sylPara).join(''))).join('')],
+  model: ['नमुना प्रश्न', 'file', p => p.modelText ? `<div class="syl-sec syl-full">${sylLines(p.modelText)}</div>` : p.modelPaper && sylPara(sylCleanSub(p.modelPaper.meta)) + p.modelPaper.groups.map(g => sylSec(sylEsc(sylClean(g.title)), g.items.map(sylPara).join(''))).join('')],
   books: ['पुस्तक', 'book', p => p.prescribedTexts && p.prescribedTexts.map(b => `<div class="syl-sec"><h4>${sylEsc(b.title)}</h4><p>${sylEsc(b.author)}<br>${sylEsc(b.details)}</p></div>`).join('')]
 };
 
@@ -172,6 +184,35 @@ function sylFromText(text) {
 
 const sylPen = (call, label) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}">✏️</button>` : '';
 
+const SYL_TOOLS = [['bold', '<b>B</b> बोल्ड'], ['head', 'उपशीर्षक'], ['bullet', '• बुँदा'], ['line', '― रेखा'], ['box', '▢ बक्स'], ['view', '👁 हेर्ने']];
+function sylTool(kind) {
+  const t = document.querySelector('#sylBody textarea');
+  if (kind === 'view') {
+    const v = document.getElementById('sylView');
+    if (!v.hidden) { v.hidden = true; return; }
+    try { v.innerHTML = sylLines(sylFromText(t.value)); v.hidden = false; } catch (e) { toast('⚠️ ' + e.message); }
+    return;
+  }
+  let a = t.selectionStart, b = t.selectionEnd, text;
+  const v = t.value;
+  if (kind === 'bold') {
+    const sel = v.slice(a, b) || 'बोल्ड पाठ';
+    text = sel.split('\n').map(l => l.trim() ? `**${l}**` : l).join('\n');
+  } else {
+    // पूरा पङ्क्तिमा लागू हुन्छ
+    a = v.lastIndexOf('\n', a - 1) + 1;
+    const end = v.indexOf('\n', b > a && v[b - 1] === '\n' ? b - 1 : b);
+    b = end < 0 ? v.length : end;
+    const sel = v.slice(a, b);
+    if (kind === 'head') text = '§' + sel.replace(/^[§•]\s*/, '');
+    else if (kind === 'bullet') text = sel.split('\n').map(l => '• ' + l.replace(/^[§•]\s*/, '')).join('\n');
+    else if (kind === 'line') text = sel ? sel + '\n---' : '---';
+    else text = `{बक्स}\n${sel || 'बक्सभित्रको पाठ'}\n{/बक्स}`;
+  }
+  t.setRangeText(text, a, b, 'select');
+  t.focus();
+}
+
 /* i = खण्डको क्रम; i = -1 भए पत्रको शीर्षक */
 function sylEdit(i) {
   if (!App.isAdmin) return;
@@ -183,7 +224,8 @@ function sylEdit(i) {
   body.onchange = null;
   body.innerHTML = `<div class="syl-sec">${field('title', before.title)}${head
       ? field('codeBadge', before.codeBadge) + field('subtitle', before.subtitle)
-      : `<textarea class="syl-in" data-k="text" rows="18">${sylEsc(before.text)}</textarea>`}
+      : `<div class="syl-tools">${SYL_TOOLS.map(([k, label]) => `<button type="button" onmousedown="event.preventDefault()" onclick="sylTool('${k}')">${label}</button>`).join('')}</div>
+        <textarea class="syl-in" data-k="text" rows="18">${sylEsc(before.text)}</textarea><div class="syl-full syl-preview" id="sylView" hidden></div>`}
     <div class="syl-edit-btns"><button type="button" class="neu-btn" id="sylCancel">रद्द</button><button type="button" class="neu-btn" id="sylSave">सुरक्षित</button></div></div>`;
   document.getElementById('sylCancel').onclick = sylRender;
   document.getElementById('sylSave').onclick = async e => {
@@ -215,4 +257,4 @@ function sylEdit(i) {
   };
 }
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab, sylEdit });
+Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab, sylEdit, sylTool });
