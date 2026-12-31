@@ -66,6 +66,9 @@ async function openSyllabus(yearId, key, i) {
   document.getElementById('sylStats').textContent = `पूर्णाङ्क ${p.fullMarks} · ${hours ? hours + ' घण्टा · ' : ''}${p.units.length} एकाइ`;
   sylProgress();
   sylRender();
+  // साइटको हेडर (लोगो सहित) माथि नै देखिने — पेज त्यसको तलबाट खुल्छ
+  const head = document.querySelector('.site-header');
+  document.getElementById('syllabusModal').style.top = (head ? head.getBoundingClientRect().bottom : 0) + 'px';
   openOv('syllabusModal');
 }
 
@@ -122,5 +125,13 @@ function sylRender() {
   };
 }
 function sylTab(k) { sylView.tab = k; sylRender(); }
+
+/* पाठ्यक्रम खुला हुँदा हेडर थिचे पहिले पाठ्यक्रम बन्द हुने — पछाडिको पेज लुकेर नबदलियोस् */
+document.addEventListener('click', e => {
+  const m = document.getElementById('syllabusModal');
+  if (!m || !m.classList.contains('open') || !e.target.closest('.site-header')) return;
+  e.preventDefault(); e.stopPropagation();
+  closeOv('syllabusModal');
+}, true);
 
 Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab });
