@@ -108,7 +108,7 @@ const SYL_TABS = {
       </details>`;
     }).join('');
   }],
-  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylIcon('chevron', 'end')}</summary><div class="syl-full">${s.paras.map(sylLine).join('')}</div></details>`).join('')],
+  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylPen(`sylEdit(${i})`, 'सम्पादन')}${sylIcon('chevron', 'end')}</summary><div class="syl-full">${s.paras.map(sylLine).join('')}</div></details>`).join('')],
   about: ['परिचय', 'info', p => sylSec('परिचय', sylPara(p.description)) + sylSec('उद्देश्य', sylList(p.objectives)) + sylSec('शिक्षण विधि', sylPara(p.teachingMethod))],
   model: ['नमुना प्रश्न', 'file', p => p.modelText ? `<div class="syl-sec syl-full">${p.modelText.map(sylLine).join('')}</div>` : p.modelPaper && sylPara(sylCleanSub(p.modelPaper.meta)) + p.modelPaper.groups.map(g => sylSec(sylEsc(sylClean(g.title)), g.items.map(sylPara).join(''))).join('')],
   books: ['पुस्तक', 'book', p => p.prescribedTexts && p.prescribedTexts.map(b => `<div class="syl-sec"><h4>${sylEsc(b.title)}</h4><p>${sylEsc(b.author)}<br>${sylEsc(b.details)}</p></div>`).join('')]
@@ -120,7 +120,7 @@ function sylRender() {
   document.getElementById('sylTabs').innerHTML = tabs.map(([k, [label, icon]]) => `<button class="syl-row ${k === sylView.tab ? 'active' : ''}" onclick="sylTab('${k}')">${sylIcon(icon)}<span class="syl-row-t">${label}</span>${k === sylView.tab ? sylIcon('check', 'end purple') : ''}</button>`).join('');
   document.getElementById('sylTabs').style.display = tabs.length > 1 ? '' : 'none';   // एउटै मात्र भए ट्याब चाहिँदैन
   const body = document.getElementById('sylBody');
-  body.innerHTML = SYL_TABS[sylView.tab][2](p);
+  body.innerHTML = (App.isAdmin && p.full ? `<div class="syl-menu syl-edit-head">पत्रको शीर्षक ${sylPen('sylEdit(-1)', 'शीर्षक सम्पादन')}</div>` : '') + SYL_TABS[sylView.tab][2](p);
   document.getElementById('sylPage').scrollTop = 0;
   body.onchange = e => {
     const done = sylDone(p.id);
@@ -147,4 +147,72 @@ document.addEventListener('click', e => {
   closeOv('syllabusModal');
 }, true);
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab });
+/* ════ Admin: पाठ्यक्रम सम्पादन (✏️) ════
+   सम्पादकमा एक पङ्क्ति = एक अनुच्छेद। तालिका: {तालिका} … {/तालिका}, पङ्क्ति ## क्रम | नाम, महल === शीर्षक */
+function sylToText(paras) {
+  return paras.map(p => !p.rows ? p : ['{तालिका}', ...p.rows.flatMap(r =>
+    [`## ${r.h} | ${r.label}`, ...r.parts.flatMap(([label, lines]) => [`=== ${label}`, ...lines])]), '{/तालिका}'].join('\n')).join('\n');
+}
+function sylFromText(text) {
+  const out = []; let table = null, row = null, part = null;
+  for (const line of text.split('\n').map(x => x.trim()).filter(Boolean)) {
+    if (line === '{तालिका}' && !table) { table = { rows: [] }; row = part = null; }
+    else if (line === '{/तालिका}' && table) { out.push(table); table = null; }
+    else if (!table) out.push(line);
+    else if (line.startsWith('## ')) {
+      const [h, ...label] = line.slice(3).split('|');
+      table.rows.push(row = { h: h.trim(), label: label.join('|').trim(), parts: [] }); part = null;
+    } else if (row && /^===( |$)/.test(line)) row.parts.push(part = [line.slice(4), []]);
+    else if (part) part[1].push(line);
+    else throw new Error('तालिकाभित्र "## " र "=== " पङ्क्ति चाहिन्छ');
+  }
+  if (table) throw new Error('{/तालिका} छुट्यो');
+  return out;
+}
+
+const sylPen = (call, label) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}">✏️</button>` : '';
+
+/* i = खण्डको क्रम; i = -1 भए पत्रको शीर्षक */
+function sylEdit(i) {
+  if (!App.isAdmin) return;
+  const p = sylView.paper, head = i < 0;
+  const before = head ? { title: p.title, codeBadge: p.codeBadge, subtitle: p.subtitle }
+                      : { title: p.full[i].title, text: sylToText(p.full[i].paras) };
+  const field = (k, v) => `<input class="syl-in" data-k="${k}" value="${sylEsc(v)}">`;
+  const body = document.getElementById('sylBody');
+  body.onchange = null;
+  body.innerHTML = `<div class="syl-sec">${field('title', before.title)}${head
+      ? field('codeBadge', before.codeBadge) + field('subtitle', before.subtitle)
+      : `<textarea class="syl-in" data-k="text" rows="18">${sylEsc(before.text)}</textarea>`}
+    <div class="syl-edit-btns"><button type="button" class="neu-btn" id="sylCancel">रद्द</button><button type="button" class="neu-btn" id="sylSave">सुरक्षित</button></div></div>`;
+  document.getElementById('sylCancel').onclick = sylRender;
+  document.getElementById('sylSave').onclick = async e => {
+    const btn = e.currentTarget, now = {};
+    body.querySelectorAll('.syl-in').forEach(el => now[el.dataset.k] = el.value.trim());
+    if (!now.title) { toast('⚠️ शीर्षक खाली भयो'); return; }
+    let paras;
+    if (!head) { try { paras = sylFromText(now.text); } catch (err) { toast('⚠️ ' + err.message); return; } }
+    btn.disabled = true;
+    const path = `data/syllabus/${sylView.yearId}.json`, { yearId, key } = sylView;
+    const ok = await ghSave(async () => {
+      const data = await GH.readJson(path);
+      const q = data && (data[key] || []).find(x => x.id === p.id);
+      const sec = q && (head ? q : q.full[i]);
+      if (!sec || sec.title !== before.title || (!head && sylToText(sec.paras) !== before.text))
+        throw new Error('GitHub मा फाइल बदलिएको छ — पेज reload गरेर फेरि प्रयास गर्नुस्');
+      if (head) Object.assign(q, now); else { sec.title = now.title; sec.paras = paras; }
+      await GH.writeText(path, JSON.stringify(data, null, 1), `Syllabus edit: ${p.id}`);
+      if (head) Object.assign(p, now); else Object.assign(p.full[i], { title: now.title, paras });
+      sylCache[yearId] = Promise.resolve(data);
+    }, 'पाठ्यक्रम सुरक्षित भएन');
+    if (!ok) { btn.disabled = false; return; }
+    toast('✅ सुरक्षित भयो');
+    if (sylView.paper !== p) return;
+    document.getElementById('sylTitle').textContent = p.title;
+    document.getElementById('sylSub').textContent = sylCleanSub(p.subtitle);
+    document.getElementById('sylKicker').textContent = p.codeBadge || '';
+    sylRender();
+  };
+}
+
+Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab, sylEdit });
