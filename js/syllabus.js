@@ -4,7 +4,7 @@
    ================================================ */
 'use strict';
 
-const SYLLABUS_YEARS = [3];
+const SYLLABUS_YEARS = [1, 3];
 const sylCache = {};
 let sylView = { paper: null, tab: 'units' };
 const sylEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -101,7 +101,7 @@ const SYL_TABS = {
     sylSec('पूर्णाङ्क / उत्तीर्णाङ्क', sylPara(`${p.fullMarks} / ${p.passMarks || '—'}`) + sylPara(p.note)) +
     sylSec('अंक विभाजन', p.evaluation && sylTable(['खण्ड', 'प्रतिशत'], p.evaluation.map(r => [r.label, r.percent + '%']))) +
     sylSec('आन्तरिक मूल्याङ्कन', p.internalEval && sylTable(['शीर्षक', 'अङ्क'], p.internalEval.map(r => [r.item, r.marks]))) +
-    sylSec('बाह्य परीक्षा', p.externalEval && sylTable(['समूह', 'प्रकार', 'सोधिने/गर्ने', 'अङ्क'], p.externalEval.map(r => [r.group, r.type, `${r.asked ?? ''}/${r.attempt ?? ''}`, (r.formula ? r.formula + ' = ' : '') + r.marks]))) +
+    sylSec('बाह्य परीक्षा', p.externalEval && sylTable(['समूह', 'प्रकार', 'सोधिने/गर्ने', 'अङ्क'], p.externalEval.map(r => [r.group, r.type, r.asked == null && r.attempt == null ? '' : `${r.asked ?? ''}/${r.attempt ?? ''}`, (r.formula ? r.formula + ' = ' : '') + r.marks]))) +
     sylSec('विशिष्टीकरण तालिका', p.specGrid && sylTable(['प्रकरण', 'विवेचनात्मक', 'व्याख्यानात्मक', 'सङ्क्षिप्त', 'वस्तुगत', 'योग'], p.specGrid.map(r => [r.prakarana, r.viv, r.vya, r.sam, r.vas, r.total])))],
   model: ['नमुना प्रश्न', 'file', p => p.modelPaper && sylPara(p.modelPaper.meta) + p.modelPaper.groups.map(g => sylSec(`${sylEsc(g.title)} <small>${sylEsc(g.marks)}</small>`, g.items.map(sylPara).join(''))).join('')],
   books: ['पुस्तक', 'book', p => p.prescribedTexts && p.prescribedTexts.map(b => `<div class="syl-sec"><h4>${sylEsc(b.title)}</h4><p>${sylEsc(b.author)}<br>${sylEsc(b.details)}</p></div>`).join('')]

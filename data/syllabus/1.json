@@ -1,0 +1,2981 @@
+{
+ "nepali": [
+  {
+   "id": "y1-nep-301",
+   "title": "अनिवार्य नेपाली (नेपाली भाषा र रचना)",
+   "subtitle": "स्तर: शास्त्री | वर्ष: प्रथम | पत्र: अनिवार्य नेपाली | साप्ताहिक: ६ घण्टा",
+   "university": "नेपाल संस्कृत विश्वविद्यालय",
+   "codeBadge": "अनि.नेपा. ३०१",
+   "fullMarks": 100,
+   "passMarks": "35%",
+   "theme": {
+    "primary": "#be123c"
+   },
+   "description": "माध्यमिक तह (कक्षा १२) उत्तीर्ण गरी शास्त्री तहमा भर्ना भएका विद्यार्थीहरूलाई स्तरअनुरूप नेपाली भाषा प्रयोगमा सक्षम बनाउने उद्देश्यले यो पाठ्यक्रम निर्माण गरिएको छ। यसअन्तर्गत मानक उच्चारण र वर्णविन्यास, शब्दस्रोत र रचना, वाक्यगठन र सङ्कथन, पठनबोध, व्यावहारिक/कार्यालयीय/साञ्चारिक लेखन, निबन्ध तथा साहित्यिक कृतिको आस्वादन र विवेचना समावेश छन्।",
+   "objectives": [
+    "पढेका, सुनेका र बुझेका विषयहरू शुद्ध रूपमा स्तरीय नेपाली भाषामा पढ्न, लेख्न र बुझ्न।",
+    "प्रयोजन अनुरूपका स्तरीय सामग्री निर्माण तथा सम्पादन गर्न।",
+    "साहित्यिक पाठ आस्वादन गरी प्रतिक्रिया दिन।"
+   ],
+   "internalEval": [
+    {
+     "item": "उपस्थितिः",
+     "marks": "३"
+    },
+    {
+     "item": "शिक्षणसहभागिता",
+     "marks": "३"
+    },
+    {
+     "item": "कक्षाकार्य परियोजनाकार्य वा",
+     "marks": "६"
+    },
+    {
+     "item": "विषयवस्तुगतं मूल्याङ्कनम्",
+     "marks": "८"
+    },
+    {
+     "item": "योगः",
+     "marks": "२०",
+     "total": true
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "एकाइ १",
+     "type": "नेपाली वर्ण, अक्षर र वर्णविन्यास (संक्षिप्त)",
+     "asked": "२",
+     "attempt": "२",
+     "marks": "८"
+    },
+    {
+     "group": "एकाइ २",
+     "type": "नेपाली शब्दवर्ग र शब्दरचना (संक्षिप्त)",
+     "asked": "४",
+     "attempt": "३",
+     "marks": "१२"
+    },
+    {
+     "group": "एकाइ ३",
+     "type": "नेपाली वाक्यरचना र सङ्कथन",
+     "asked": "४",
+     "attempt": "३",
+     "marks": "१२"
+    },
+    {
+     "group": "एकाइ ४",
+     "type": "पठनबोध, बुँदाटिपोट र सङ्क्षेपीकरण",
+     "asked": "४",
+     "attempt": "३",
+     "marks": "१२"
+    },
+    {
+     "group": "एकाइ ५",
+     "type": "व्यावहारिक लेखन",
+     "asked": "२",
+     "attempt": "२",
+     "marks": "१०"
+    },
+    {
+     "group": "एकाइ ६",
+     "type": "कार्यालयीय लेखन",
+     "asked": "३",
+     "attempt": "३",
+     "marks": "१२"
+    },
+    {
+     "group": "एकाइ ७",
+     "type": "साञ्चारिक लेखन",
+     "asked": "४",
+     "attempt": "३",
+     "marks": "१२"
+    },
+    {
+     "group": "एकाइ ८",
+     "type": "निबन्ध लेखन (३०० शब्दसम्म)",
+     "asked": "३",
+     "attempt": "१",
+     "marks": "७"
+    },
+    {
+     "group": "एकाइ ९",
+     "type": "साहित्यिक कृतिको पठन र विवेचना",
+     "asked": "४",
+     "attempt": "३",
+     "marks": "१५"
+    },
+    {
+     "group": "योग",
+     "type": "कुल पूर्णाङ्क",
+     "asked": "३०",
+     "attempt": "२३",
+     "marks": "१००",
+     "total": true
+    }
+   ],
+   "units": [
+    {
+     "id": "n301-1",
+     "numeral": "१",
+     "title": "नेपाली वर्ण, अक्षर र वर्णविन्यास (अङ्क ८)",
+     "hours": 10,
+     "color": "#be123c",
+     "groups": [
+      {
+       "heading": "प्रकरण (क)",
+       "items": [
+        "नेपालीका लेख्य र उच्चार्य वर्ण",
+        "नेपाली अक्षर संरचना र लेख्यशब्दको अक्षरीकरण",
+        "नेपाली वर्णविन्यास : ह्रस्व/दीर्घ, अजन्त/हलन्त, पञ्चम वर्ण, शिरबिन्दु र चन्द्रबिन्दु, व/ब, श/ष/स, पदयोग र पदवियोग, नेपाली लेख्यचिह्न"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-2",
+     "numeral": "२",
+     "title": "नेपाली शब्दवर्ग र शब्दरचना (अङ्क १२)",
+     "hours": 20,
+     "color": "#9f1239",
+     "groups": [
+      {
+       "heading": "प्रकरण (क)",
+       "items": [
+        "नेपाली शब्दको स्रोत र वर्ग पहिचान",
+        "बहुप्रचलित उपसर्ग, प्रत्यय र समासद्वारा शब्दनिर्माण",
+        "सन्धिजनित शब्दको व्युत्पत्ति",
+        "विशिष्ट प्रकृतिका शब्दको प्रयोग अभ्यास"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-3",
+     "numeral": "३",
+     "title": "नेपाली वाक्यरचना र सङ्कथन (अङ्क १२)",
+     "hours": 20,
+     "color": "#881337",
+     "groups": [
+      {
+       "heading": "प्रकरण (क)",
+       "items": [
+        "स्वतन्त्र वाक्यरचना (लिङ्ग, वचन, पुरुष, आदर, काल, पक्ष, भाव, वाच्य)",
+        "वाक्यान्तरण अभ्यास",
+        "वाक्यसंश्लेषण (सरलबाट जटिल वाक्य रचना)",
+        "कोशीय र व्याकरणिक संसक्ति अनुकूल सङ्कथन रचना तथा पहिचान"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-4",
+     "numeral": "४",
+     "title": "पठनबोध, बुँदाटिपोट र सङ्क्षेपीकरण (अङ्क १२)",
+     "hours": 20,
+     "color": "#be185d",
+     "groups": [
+      {
+       "heading": "प्रकरण (ख)",
+       "items": [
+        "नेपाली वाङ्मयका सामान्य पाठको सामान्य बोध अभ्यास",
+        "प्रयोजनपरक र विशिष्ट पाठको बहुवैकल्पिक बोध अभ्यास",
+        "विविध प्रकृतिका पाठको बुँदाटिपोट र सङ्क्षेपीकरण अभ्यास"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-5",
+     "numeral": "५",
+     "title": "व्यावहारिक लेखन (अङ्क १०)",
+     "hours": 15,
+     "color": "#9d174d",
+     "groups": [
+      {
+       "heading": "प्रकरण (ख)",
+       "items": [
+        "शुभकामना, बधाई, श्रद्धाञ्जली तथा समवेदनापत्र लेखन",
+        "भर्पाइ, करार तथा सम्झौता पत्र लेखन",
+        "विज्ञापन र व्यक्तिवृत्त लेखन"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-6",
+     "numeral": "६",
+     "title": "कार्यालयीय लेखन (अङ्क १२)",
+     "hours": 20,
+     "color": "#831843",
+     "groups": [
+      {
+       "heading": "प्रकरण (ख)",
+       "items": [
+        "पत्रलेखन (आवेदन पत्र, स्पष्टीकरण पत्र, परिपत्र आदि)",
+        "मस्यौदा र कार्यालयीय टिप्पणी लेखन",
+        "प्रतिवेदन लेखन (घटना, समारोह, भ्रमण र निरीक्षणमा आधारित)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-7",
+     "numeral": "७",
+     "title": "साञ्चारिक लेखन (अङ्क १२)",
+     "hours": 20,
+     "color": "#a21caf",
+     "groups": [
+      {
+       "heading": "प्रकरण (ख)",
+       "items": [
+        "समाचार लेखन तथा सम्पादन",
+        "साक्षात्कार र अन्तर्वार्ता लेखन तथा सम्पादन",
+        "पृष्ठसंयोजन (पृष्ठढाँचा, प्रुफ रिडिङ र फन्ट प्रयोगसमेत)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-8",
+     "numeral": "८",
+     "title": "निबन्ध लेखन (अङ्क ७)",
+     "hours": 10,
+     "color": "#86198f",
+     "groups": [
+      {
+       "heading": "प्रकरण (ख)",
+       "items": [
+        "आत्मपरक निबन्धलेखन",
+        "वस्तुपरक निबन्धलेखन"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n301-9",
+     "numeral": "९",
+     "title": "साहित्यिक कृतिको पठन र विवेचना (अङ्क १५)",
+     "hours": 25,
+     "color": "#701a75",
+     "groups": [
+      {
+       "heading": "प्रकरण (ग) — १५ निर्धारित कृतिहरू",
+       "badge": "साहित्य",
+       "items": [
+        "लेखनाथ पौड्यालको \"हिमाल\" कविता",
+        "माधव घिमिरेको \"गाउँछ गीत नेपाली\" गीतिकाव्य",
+        "भूपि शेरचनको \"मेरो चोक\" कविता",
+        "मोदनाथ प्रश्रितको \"चिल\" (सुरुका २२ हरफ मात्र) मानव महाकाव्यांश",
+        "धीरेन्द्र प्रेमर्षिको \"आँसु लुकाई परेलीमा\" गजल",
+        "गुरुप्रसाद मैनालीको \"परालको आगो\" कथा",
+        "विश्वेश्वरप्रसाद कोइरालाको \"एक रात\" कथा",
+        "पारिजातको \"सिटी हलको बुढो ज्यामी\" कथा",
+        "राजेन्द्र विमलको \"लङ्काकाण्ड\" कथा",
+        "लक्ष्मीप्रसाद देवकोटाको \"के नेपाल सानो छ ?\" निबन्ध",
+        "शङ्कर लामिछानेको \"गोधूली संसार\" निबन्ध",
+        "शारदा शर्माको \"सुखसत्ता\" निबन्ध",
+        "युवराज नयाँघरेको \"भाँगडाको भैँचालो\" निबन्ध",
+        "कृष्ण बजगाईंको \"सम्राटको आत्मा दर्शन\" नियात्रा",
+        "विजय मल्लको \"सत्ताको खोजमा\" लघुनाटक"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "अनिवार्य नेपाली साहित्यिक रचना र बोधांश (प्रस्तावित)",
+     "author": "पाठ्यपुस्तक",
+     "details": "ने.सं.वि.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "दाइबुचु (नियात्रासङ्ग्रह)",
+     "author": "कृष्ण बजगाईं",
+     "details": "शिखा बुक्स, काठमाडौं",
+     "tag": "Textbook"
+    },
+    {
+     "title": "नासो",
+     "author": "गुरुप्रसाद मैनाली",
+     "details": "साझा प्रकाशन, ललितपुर",
+     "tag": "Textbook"
+    },
+    {
+     "title": "समयलाई सलाम (गजल सङ्ग्रह)",
+     "author": "धीरेन्द्र प्रेमर्षि",
+     "details": "चितवन",
+     "tag": "Textbook"
+    },
+    {
+     "title": "पारिजातका सङ्कलित रचनाहरू ग्रन्थ ३",
+     "author": "पारिजात",
+     "details": "काठमाडौं",
+     "tag": "Textbook"
+    },
+    {
+     "title": "घुम्ने मेचमाथि अन्धोमान्छे",
+     "author": "भूपी शेरचन",
+     "details": "साझा प्रकाशन, ललितपुर",
+     "tag": "Textbook"
+    },
+    {
+     "title": "किन्नर किन्नरी",
+     "author": "माधव घिमिरे",
+     "details": "साझा प्रकाशन, ललितपुर",
+     "tag": "Textbook"
+    },
+    {
+     "title": "मानव (महाकाव्य)",
+     "author": "मोदनाथ प्रश्रित",
+     "details": "ओरियन्टल पब्लिकेशन, काठमाडौं",
+     "tag": "Textbook"
+    },
+    {
+     "title": "काठमाडौंलाई कोर्रा",
+     "author": "युवराज नयाँघरे",
+     "details": "हाइल्यान्ड प्रकाशन",
+     "tag": "Textbook"
+    },
+    {
+     "title": "समयका आँखा",
+     "author": "राजेन्द्र विमल",
+     "details": "साङ्ग्रिला बुक्स, काठमाडौं",
+     "tag": "Textbook"
+    },
+    {
+     "title": "लक्ष्मी निबन्धसङ्ग्रह",
+     "author": "लक्ष्मीप्रसाद देवकोटा",
+     "details": "साझा प्रकाशन, ललितपुर",
+     "tag": "Textbook"
+    },
+    {
+     "title": "श्वेतभैरवी",
+     "author": "विश्वेश्वरप्रसाद कोइराला",
+     "details": "साझा प्रकाशन, ललितपुर",
+     "tag": "Textbook"
+    },
+    {
+     "title": "सत्ताको खोजमा",
+     "author": "विजय मल्ल",
+     "details": "साझा प्रकाशन, ललितपुर",
+     "tag": "Textbook"
+    },
+    {
+     "title": "गोधूली संसार",
+     "author": "शङ्कर लामिछाने",
+     "details": "भावक अभियान नेपाल",
+     "tag": "Textbook"
+    },
+    {
+     "title": "अग्निस्पर्श",
+     "author": "शारदा शर्मा",
+     "details": "एकता प्रकाशन, काठमाडौं",
+     "tag": "Textbook"
+    },
+    {
+     "title": "शब्दरचना र वर्णविन्यास",
+     "author": "मोहनराज शर्मा",
+     "details": "नवीन प्रकाशन, काठमाडौं",
+     "tag": "Reference"
+    },
+    {
+     "title": "प्रयोगात्मक नेपाली व्याकरण",
+     "author": "हेमाङ्गराज अधिकारी",
+     "details": "साझा प्रकाशन, काठमाडौं",
+     "tag": "Reference"
+    },
+    {
+     "title": "मध्यचन्द्रिका",
+     "author": "सोमनाथ सिग्द्याल",
+     "details": "हरेक पुस्तक भण्डार",
+     "tag": "Reference"
+    }
+   ]
+  }
+ ],
+ "english": [
+  {
+   "id": "y1-ceng-301",
+   "title": "Reading and Writing Skills in English",
+   "subtitle": "Level: Bachelor (Shastree) | Year: 1st Year | Paper: First | Weekly: 6 hrs",
+   "university": "Nepal Sanskrit University",
+   "codeBadge": "C.English. 301 • Theory",
+   "fullMarks": 100,
+   "passMarks": 40,
+   "theme": {
+    "primary": "#1d4ed8"
+   },
+   "description": "The first year Compulsory English course provides students the art and skill of reading, writing, analyzing and critiquing diverse nature of texts. In the first two units, they interact with creative and reflective works dealing with various themes. In the last three units students read essays dealing with different patterns of writing to sharpen their English proficiency.",
+   "evaluation": [
+    {
+     "label": "Visions: A Thematic Anthology",
+     "percent": 40,
+     "color": "#1d4ed8"
+    },
+    {
+     "label": "Patterns of College Writing",
+     "percent": 60,
+     "color": "#0f766e"
+    }
+   ],
+   "note": "Internal Evaluation 25% (10%: in-class exams, presentation, quiz; 10% Midterm Exam; 5% class attendance) | External Evaluation 75% (Annual).",
+   "externalEval": [
+    {
+     "group": "A",
+     "type": "Excerpts for critical analysis",
+     "asked": "2",
+     "attempt": "2",
+     "formula": "2×5",
+     "marks": "10"
+    },
+    {
+     "group": "B",
+     "type": "Long questions",
+     "asked": "2",
+     "attempt": "2",
+     "formula": "2×15",
+     "marks": "30"
+    },
+    {
+     "group": "C",
+     "type": "Short questions / short notes",
+     "asked": "4",
+     "attempt": "4",
+     "formula": "4×5",
+     "marks": "20"
+    },
+    {
+     "group": "D",
+     "type": "Comprehension Passage",
+     "asked": "1",
+     "attempt": "1",
+     "formula": "15",
+     "marks": "15"
+    }
+   ],
+   "units": [
+    {
+     "id": "ce-1",
+     "numeral": "I",
+     "title": "Culture, Management, Science and Environment",
+     "hours": 30,
+     "color": "#1d4ed8",
+     "groups": [
+      {
+       "heading": "Prescribed Readings",
+       "items": [
+        "Shiddicharan Shrestha — New Nepal",
+        "Bessie Head — Looking for a Rain God",
+        "Matthew Arnold — Dover Beach",
+        "W. H. Auden — The Unknown Citizen",
+        "Lekhanath Paudyal — The Parrot in the Cage",
+        "Phineas T. Barnum — Advertise your Business",
+        "Ellen Goodman — The Company Man",
+        "Alfred N. Whitehead — Religion and Science",
+        "Theodore Roethke — Root Cellar",
+        "Brigid Brophy — The Rights of Animals"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ce-2",
+     "numeral": "II",
+     "title": "Gender, Life, Death and the Arts",
+     "hours": 30,
+     "color": "#2563eb",
+     "groups": [
+      {
+       "heading": "Prescribed Readings",
+       "items": [
+        "Virginia Woolf — Professions for Women",
+        "Pablo Neruda — Here I Love You",
+        "William Blake — The Fly",
+        "Jane Yolen — The Hundredth Dove",
+        "Laxmi Prasad Devkota — The Lunatic",
+        "Bhupi Sherchan — The Clock Tower",
+        "Edward Hoagland — What I Think, What I Am",
+        "Balkrishna Sama — All-Pervading Poetry",
+        "Plato — The Allegory of Cave",
+        "Rig Veda — Not the Non-Existent"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ce-3",
+     "numeral": "III",
+     "title": "The Writing Process & Patterns: Narration and Description",
+     "hours": 30,
+     "color": "#0369a1",
+     "groups": [
+      {
+       "heading": "The Writing Process",
+       "items": [
+        "Reading to Write: Becoming a Critical Reader",
+        "Brent Staples — \"Cutting and Pasting: A Senior Thesis\"",
+        "Invention, Arrangement, Drafting and Revising, Editing and Proofreading"
+       ]
+      },
+      {
+       "heading": "Narration & Description",
+       "items": [
+        "Bonnie Smith-Yackel — My Mother Never Worked",
+        "Sherman Alexie — Indian Education",
+        "Bich Minh Nguyen — Good-bye to My Twinkly Days",
+        "Heather Rogers — The Hidden Life of Garbage"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ce-4",
+     "numeral": "IV",
+     "title": "Exemplification, Cause and Effect & Comparison and Contrast",
+     "hours": 30,
+     "color": "#0f766e",
+     "groups": [
+      {
+       "heading": "Exemplification",
+       "items": [
+        "Judith Ortiz Cofer — The Myth of the Latin Woman: I Just Met a Girl Named Maria",
+        "Deborah L. Rhode — Why Looks Are the Last Bastion of Discrimination"
+       ]
+      },
+      {
+       "heading": "Cause and Effect",
+       "items": [
+        "Maggie Koerth-Baker — Why Rational People Buy into Conspiracy Theories",
+        "Simon Cottee — What Motivates Terrorists",
+        "Karen Miller Pensiero — Photos That Change History"
+       ]
+      },
+      {
+       "heading": "Comparison and Contrast",
+       "items": [
+        "Amy Chua — Why Chinese Mothers Are Superior",
+        "Ellen Laird — I'm Your Teacher, Not Your Internet Service Provider"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ce-5",
+     "numeral": "V",
+     "title": "Definition, Argumentation and Combining Patterns",
+     "hours": 30,
+     "color": "#0d9488",
+     "groups": [
+      {
+       "heading": "Definition",
+       "items": [
+        "Amy Wilentz — A Zombie is a Slave Forever",
+        "Richard Posner — On Plagiarism"
+       ]
+      },
+      {
+       "heading": "Argumentation",
+       "items": [
+        "Thomas Jefferson — The Declaration of Independence",
+        "Aaron Bady — Public Universities Should be Free"
+       ]
+      },
+      {
+       "heading": "Combining Patterns",
+       "items": [
+        "David Kirby — Inked Well",
+        "Jonathan Swift — A Modest Proposal"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "Visions: A Thematic Anthology",
+     "author": "Lohani, Shreedhar",
+     "details": "Nepal: Vidyarthi Pustak Bhandar, 2020.",
+     "tag": "40% Weightage"
+    },
+    {
+     "title": "Patterns of College Writing: A Rhetorical Reader and Guide (14th Edition)",
+     "author": "Kirszner, Laurie G. & Stephen R. Mandell",
+     "details": "Boston, New York: Bedford / St. Martin's, 2018.",
+     "tag": "60% Weightage"
+    }
+   ]
+  },
+  {
+   "id": "y1-eng-301",
+   "title": "History of English and American Literature",
+   "subtitle": "Level: Bachelor (Shastree) | Year: 1st Year | Paper: First | Weekly: 6 hrs",
+   "university": "Nepal Sanskrit University",
+   "codeBadge": "Major English • 301",
+   "fullMarks": 100,
+   "passMarks": 40,
+   "theme": {
+    "primary": "#1e3a5f"
+   },
+   "description": "This course surveys the significant developments in the history of British and American literature, highlighting conventions, innovations, and shifting characteristics across literary periods to enhance students’ proficiency for literary appreciation.",
+   "evaluation": [
+    {
+     "label": "History of English Literature",
+     "percent": 60,
+     "color": "#1e3a5f"
+    },
+    {
+     "label": "Outline of American Literature",
+     "percent": 40,
+     "color": "#0369a1"
+    }
+   ],
+   "note": "Internal Evaluation 25% (10%: in-class exams, presentation, quiz; 10% Midterm; 5% attendance) | Question pattern: 2×5 extracts, 2×15 long, 4×5 short, 15 comprehension.",
+   "units": [
+    {
+     "id": "e301-1",
+     "numeral": "I",
+     "title": "Old English Literature to Renaissance and Restoration Drama",
+     "hours": 30,
+     "color": "#1e3a5f",
+     "groups": [
+      {
+       "heading": "Old & Middle English Literature",
+       "items": [
+        "Beowulf, \"The Seafarer\", \"The Wanderer\", \"The Dream of the Rood\"",
+        "Norman Conquest to Chaucer",
+        "Julian of Norwich, Margery Kempe, Sir Gawain and the Green Knight",
+        "William Langland, Medieval Drama, Thomas Malory"
+       ]
+      },
+      {
+       "heading": "16th Century, Shakespeare & Drama",
+       "items": [
+        "Sir Thomas Wyatt, Prose & Reformation, Sonnet (Sidney & Shakespeare), Edmund Spenser",
+        "Shakespeare: Context, Comedies/Histories, Tragedies, Late Plays",
+        "Christopher Marlowe, Elizabethan/Jacobean Revenge Tragedy, Ben Jonson & Restoration Drama"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e301-2",
+     "numeral": "II",
+     "title": "Seventeenth Century Poetry & Prose to Romantic Period",
+     "hours": 25,
+     "color": "#1d4ed8",
+     "groups": [
+      {
+       "heading": "17th & 18th Century",
+       "items": [
+        "John Donne, Ben Jonson to Bunyan & Andrew Marvell, John Milton, John Dryden",
+        "Alexander Pope, The Augustan Age, Edward Gibbon & Samuel Johnson, Sensibility"
+       ]
+      },
+      {
+       "heading": "Early Novel & Romantic Period",
+       "items": [
+        "Daniel Defoe, Aphra Behn, Richardson, Fielding, Sterne, Smollett, Mary Shelley, Walter Scott, Jane Austen",
+        "Blake, Wordsworth, Coleridge, Byron, Shelley, Keats, Radical Voices"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e301-3",
+     "numeral": "III",
+     "title": "Victorian Literature to the Twentieth Century",
+     "hours": 35,
+     "color": "#0369a1",
+     "groups": [
+      {
+       "heading": "Victorian (1837–1901)",
+       "items": [
+        "Dickens, Charlotte & Emily Bronte, Thackeray, Gaskell, Tennyson, Brownings",
+        "Victorian Thinkers, George Eliot, Wilkie Collins, Trollope, Christina Rossetti",
+        "Thomas Hardy, Gissing, Moore, Butler, Henry James, Stevenson, Kipling, Shaw, Oscar Wilde"
+       ]
+      },
+      {
+       "heading": "20th Century & Postscript",
+       "items": [
+        "Conrad, Bennett, H.G. Wells, E.M. Forster, Katherine Mansfield, D.H. Lawrence, W.B. Yeats",
+        "T.S. Eliot, James Joyce, Virginia Woolf, The 1930s",
+        "Wartime & Post-war Britain (Drama, Novels, Poetry) & 21st Century"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e301-4",
+     "numeral": "IV",
+     "title": "Early American Literature to Rise of Realism (1776–1914)",
+     "hours": 30,
+     "color": "#0284c7",
+     "groups": [
+      {
+       "heading": "American Literature I",
+       "items": [
+        "Early American and Colonial Period to 1776",
+        "Democratic Origins and Revolutionary Writers (1776–1820)",
+        "The Romantic Period (1820–1860)",
+        "The Rise of Realism (1860–1945)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e301-5",
+     "numeral": "V",
+     "title": "Modernism to Contemporary American Literature (1914–Present)",
+     "hours": 30,
+     "color": "#0891b2",
+     "groups": [
+      {
+       "heading": "American Literature II",
+       "items": [
+        "Modernism and Experimentation (1914–1945)",
+        "American Poetry (1914–1945): The Anti-Tradition",
+        "American Prose (1914–1990): Realism and Experimentation",
+        "Contemporary American Literature"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "History of English Literature",
+     "author": "Peck, John & Martin Coyle",
+     "details": "Palgrave, 2002.",
+     "tag": "60% Weightage"
+    },
+    {
+     "title": "Outline of American Literature (Revised Edition)",
+     "author": "U.S. Department of State",
+     "details": "Department of State, 2006.",
+     "tag": "40% Weightage"
+    }
+   ]
+  },
+  {
+   "id": "y1-eng-302",
+   "title": "Fiction: Short Stories and Novellas",
+   "subtitle": "Level: Bachelor (Shastree) | Year: 1st Year | Paper: Second | Weekly: 6 hrs",
+   "university": "Nepal Sanskrit University",
+   "codeBadge": "Major English • 302",
+   "fullMarks": 100,
+   "passMarks": 40,
+   "theme": {
+    "primary": "#0f766e"
+   },
+   "description": "This course introduces students to two forms of fiction — short stories and novellas — covering history, elements, and critical reading and writing strategies from classic tales through modern masterpieces.",
+   "note": "Internal Evaluation 25% (10%: in-class exams, presentation, quiz; 10% Midterm; 5% attendance) | Question pattern: 2×5 extracts, 2×15 long, 4×5 short, 15 comprehension.",
+   "units": [
+    {
+     "id": "e302-1",
+     "numeral": "I",
+     "title": "Exploring Short Fiction",
+     "hours": 30,
+     "color": "#0f766e",
+     "groups": [
+      {
+       "heading": "Foundations",
+       "items": [
+        "What is a Short Story? / A Brief History of Short Stories",
+        "Reading Short Fiction / Elements of Short Fiction / Critical Thinking"
+       ]
+      },
+      {
+       "heading": "Case in Study",
+       "items": [
+        "Charlotte Perkins Gilman — \"The Yellow Wallpaper\"",
+        "Antoine de Saint-Exupéry — The Little Prince (novella)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e302-2",
+     "numeral": "II",
+     "title": "Fantasy, Uncanny, and Experimental",
+     "hours": 30,
+     "color": "#0d9488",
+     "groups": [
+      {
+       "heading": "Stories & Novella",
+       "items": [
+        "Virginia Woolf — \"Kew Gardens\"",
+        "Edgar Allan Poe — \"The Fall of the House of Usher\"",
+        "Gabriel García Márquez — \"A Very Old Man with Enormous Wings\"",
+        "Angela Carter — \"The Company of Wolves\"",
+        "Leslie Marmon Silko — \"Yellow Woman\"",
+        "Agatha Christie — The Mystery of the Blue Jar (novella)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e302-3",
+     "numeral": "III",
+     "title": "Love, Marriage and Infidelity",
+     "hours": 30,
+     "color": "#059669",
+     "groups": [
+      {
+       "heading": "Stories & Novella",
+       "items": [
+        "O. Henry — \"The Gift of the Magi\"",
+        "Guy de Maupassant — \"The Necklace\"",
+        "Mary Austin — \"The Return of Mr. Wills\"",
+        "William Faulkner — \"A Rose for Emily\"",
+        "D. H. Lawrence — \"Odour of Chrysanthemums\"",
+        "Kate Chopin — The Awakening (novella)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e302-4",
+     "numeral": "IV",
+     "title": "Gender, Identity and Renewal",
+     "hours": 30,
+     "color": "#047857",
+     "groups": [
+      {
+       "heading": "Stories & Novella",
+       "items": [
+        "Saki — \"The Lost Sanjak\"",
+        "Nathaniel Hawthorne — \"Young Goodman Brown\"",
+        "Luigi Pirandello — \"A Day Goes By\"",
+        "Alice Munro — \"Red Dress\"",
+        "Toni Cade Bambara — \"The Lesson\"",
+        "Hermann Hesse — Siddhartha (novella)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e302-5",
+     "numeral": "V",
+     "title": "Life, Death and Empathy",
+     "hours": 30,
+     "color": "#115e59",
+     "groups": [
+      {
+       "heading": "Stories & Novella",
+       "items": [
+        "Franz Kafka — \"A Hunger Artist\"",
+        "Sarah Orne Jewett — \"A White Heron\"",
+        "Flannery O'Connor — \"A Good Man is Hard to Find\"",
+        "Cynthia Ozick — \"The Shawl\"",
+        "Annie Proulx — \"The Blood Bay\"",
+        "John Steinbeck — The Pearl (novella)"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "The Story and the Writer: An Introduction to Short Fiction (10th Edition)",
+     "author": "Charters, Ann (ed.)",
+     "details": "Boston, New York: Bedford / St. Martins, 2019.",
+     "tag": "Prescribed Text"
+    }
+   ]
+  }
+ ],
+ "sanskrit": [
+  {
+   "id": "y1-skt-comp-301",
+   "title": "अनिवार्यवैकल्पिकसंस्कृतरचना",
+   "subtitle": "स्तरः शास्त्री | वर्षः प्रथमः | पत्रम् प्रथमम् (आङ्गलभाषाविकल्पे) | साप्ताहिकः ६ घण्टा",
+   "university": "नेपालसंस्कृतविश्वविद्यालयः",
+   "codeBadge": "अ.वै.सं.र. ३०१",
+   "fullMarks": 100,
+   "passMarks": "35%",
+   "theme": {
+    "primary": "#9a3412"
+   },
+   "description": "आङ्गलभाषाध्ययनं विनैव उत्तरमध्यमस्तरीयां तत्समकक्षामन्यां वा परीक्षां समुत्तीर्य शास्त्रीस्तरेऽध्येतुकामानां छात्राणां कृते अनिवार्यसंस्कृतरचनानामधेयोऽसौ पाठ्यांशो निर्धारितो विद्यते। पञ्चसु प्रकरणेषु अनुवादरचना, निबन्धरचना, कादम्बरी-शुकनासोपदेशः, बुद्धचरितम् (प्रथमसर्गः) तथा प्रतिमानाटकम् (१–२ अङ्कौ) सन्ति।",
+   "objectives": [
+    "संस्कृतगद्यखण्डानां नेपालीभाषायमनुवादशिल्पप्रदर्शने।",
+    "संस्कृतपद्यानां नेपालीभाषायमनुवादकलाप्रकाशने।",
+    "नेपालीगद्यखण्डस्य संस्कृतभाषायां छायानुवादभावानुवादशिल्पनिदर्शने।",
+    "संस्कृतभाषायां स्तरीयनिबन्धप्रणयननैपुण्यप्रदर्शने।",
+    "स्तरीयगद्यकाव्यपद्यकाव्यनाटकानां व्याख्यानविवेचनसामर्थ्यप्रदर्शने च।"
+   ],
+   "externalEval": [
+    {
+     "group": "क",
+     "type": "विवेचनात्मकाः",
+     "asked": "३",
+     "attempt": "२",
+     "formula": "२×१२",
+     "marks": "२४"
+    },
+    {
+     "group": "ख",
+     "type": "संक्षिप्तोत्तरापेक्षिणः",
+     "asked": "९",
+     "attempt": "६",
+     "formula": "६×७",
+     "marks": "४२"
+    },
+    {
+     "group": "ग",
+     "type": "व्याख्यानात्मकाः",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "३×८",
+     "marks": "२४"
+    },
+    {
+     "group": "घ",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "formula": "१०×१",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "formula": "",
+     "marks": "१००",
+     "total": true
+    }
+   ],
+   "units": [
+    {
+     "id": "sc-k",
+     "numeral": "क",
+     "title": "अनुवादरचना (अङ्काः २१)",
+     "hours": 32,
+     "color": "#9a3412",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "अनुवादशब्दस्यार्थः, अनुवादस्य प्रकाराः, समस्याः समाधानोपायाश्च",
+        "गोरखापत्रस्य शनिवारीयविशेषाङ्कगद्यांशानां संस्कृतानुवादाभ्यासः",
+        "नयाँनेपालपृष्ठगतसंस्कृतलेखानां नेपालीभाषायमनुवादाभ्यासः",
+        "हितोपदेशस्य सुहृद्भेदे गद्यभागस्य नेपालीभाषायमनुवादः",
+        "सुभाषितरत्नभाण्डागारगतानि अनुष्टुप्छन्दसि निबद्धानि नीतिपद्यानि"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sc-kh",
+     "numeral": "ख",
+     "title": "निबन्धरचना (अङ्काः १४)",
+     "hours": 20,
+     "color": "#b45309",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "निबन्धस्य परिचयः तत्प्रकाराश्च",
+        "आत्मपरक-वस्तुपरकनिबन्धपरिचयः",
+        "निबन्धतत्त्वानि, भाषाशैली च",
+        "निबन्धस्याङ्गानि, स्तरीयनिबन्धरचनाभ्यासश्च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sc-g",
+     "numeral": "ग",
+     "title": "कादम्बरी — शुकनासोपदेशः (अङ्काः ३०)",
+     "hours": 50,
+     "color": "#c2410c",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "संस्कृतगद्यकाव्यस्य विकासक्रमः",
+        "बाणभट्टस्य परिचयः, तस्यावदानम्, कृतिगतवैशिष्ट्यञ्च",
+        "शुकनासोपदेशनामकगद्यभागस्य प्रतिपदं पर्यायविग्रहसमासतात्पर्यालङ्कारादिप्रदर्शनपुरःसरं व्याख्यानम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sc-gh",
+     "numeral": "घ",
+     "title": "बुद्धचरितमहाकाव्यम् — प्रथमसर्गः (अङ्काः १५)",
+     "hours": 26,
+     "color": "#7c2d12",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "संस्कृतपद्यकाव्यस्य विकासक्रमः",
+        "अश्वघोषस्य परिचयः, तस्यावदानम्, कृतिगतवैशिष्ट्यञ्च",
+        "बुद्धचरितमहाकाव्यस्य प्रथमसर्गस्थानां पद्यानां सान्वयव्याख्यानम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sc-ng",
+     "numeral": "ङ",
+     "title": "प्रतिमानाटकम् — १–२ अङ्कौ (अङ्काः २०)",
+     "hours": 32,
+     "color": "#5c1f0a",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "संस्कृतनाट्यकाव्यस्योद्भवविकासौ",
+        "नाटककारस्य भासस्य परिचयः, अवदानं कृतिगतवैशिष्ट्यञ्च",
+        "प्रतिमानाटकस्य १–२ अङ्कयोरध्ययनं व्याख्यानञ्च"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "बुद्धचरितम्",
+     "author": "अश्वघोषः (सन् २००७)",
+     "details": "चौखम्बा अमरभारती प्रकाशन, वाराणसी",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "कादम्बरी (शुकनासोपदेशः)",
+     "author": "बाणभट्टः (सम्पा. वासुदेव शर्मा)",
+     "details": "निर्णयसागर प्रेस, मुम्बई",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "प्रतिमानाटकम्",
+     "author": "भासः (डा. सत्यव्रतसिंहकृतप्रकाशटीकासहितम्)",
+     "details": "चौखम्बा साहित्य सदन, वाराणसी",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "सुभाषितरत्नभाण्डागारम् (सामान्यनीतिः)",
+     "author": "आचार्य नारायणराम",
+     "details": "चौखम्बा संस्कृत प्रतिष्ठान, वाराणसी",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "रचनानुवादकौमुदी",
+     "author": "डा. कपिलदेव द्विवेदी",
+     "details": "विश्वविद्यालयप्रकाशन, वाराणसी",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "संस्कृतरचनाप्रकाशः",
+     "author": "प्रा. नीलमणि ढुङ्गाना (२०५५)",
+     "details": "नेपाल संस्कृत विश्वविद्यालयः, बेलझुन्डी दाङ",
+     "tag": "सन्दर्भग्रन्थः"
+    }
+   ]
+  }
+ ],
+ "vyakaran": [
+  {
+   "id": "y1-nv-301",
+   "title": "तिङन्तप्रक्रिया",
+   "subtitle": "स्तरः शास्त्री | वर्षः प्रथमः | पत्रम् प्रथमम् | वार्षिकः १६० घण्टा (साप्ताहिकः ६)",
+   "university": "नेपालसंस्कृतविश्वविद्यालयः",
+   "codeBadge": "न.व्या. ३०१",
+   "fullMarks": 100,
+   "passMarks": "35%",
+   "theme": {
+    "primary": "#14532d"
+   },
+   "description": "पत्रेऽस्मिन् पाणिनीयव्याकरणस्य तिङन्तप्रकरणं पाठ्यांशत्वेन निर्धारितमस्ति। समग्रं पाठ्यक्रमममुं पञ्चसु प्रकरणेषु प्रविभज्य भ्वादि, अदादि-क्र्यादि, चुरादि-यङ्लुक्, नामधातु-लकारार्थप्रकरणान्तं शिक्षणमूल्याङ्कनयोजना प्रस्तुता विद्यते।",
+   "objectives": [
+    "तिङन्तप्रकरणस्य परिचयप्रदाने।",
+    "पाणिनीयसूत्रनिर्दिष्टविधिना क्रियापदनिर्माणप्रक्रियाप्रदर्शने।",
+    "धातुरूपावलीनिरूपणे एवं तिङन्तपदानां प्रयोगकौशले।",
+    "ण्यन्त-सन्नन्त-यङन्तक्रियापदानां विशिष्टार्थप्रतिपादने।",
+    "कर्तृवाच्य-कर्मवाच्य-भाववाच्यानां विश्लेषणे।"
+   ],
+   "externalEval": [
+    {
+     "group": "क",
+     "type": "विवेचनात्मकाः",
+     "asked": "३",
+     "attempt": "२",
+     "formula": "२×१२",
+     "marks": "२४"
+    },
+    {
+     "group": "ख",
+     "type": "संक्षिप्तोत्तरापेक्षिणः",
+     "asked": "९",
+     "attempt": "६",
+     "formula": "६×७",
+     "marks": "४२"
+    },
+    {
+     "group": "ग",
+     "type": "व्याख्यानात्मकाः",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "३×८",
+     "marks": "२४"
+    },
+    {
+     "group": "घ",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "formula": "१०×१",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "formula": "",
+     "marks": "१००",
+     "total": true
+    }
+   ],
+   "units": [
+    {
+     "id": "nv301-k",
+     "numeral": "क",
+     "title": "भ्वादिप्रकरणम् (आदितः कत्थ श्लाघायाम् पर्यन्तम्)",
+     "hours": 32,
+     "color": "#14532d",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "धातुः, धात्वर्थः, धातुप्रकाराः, दशलकाराः, लकारार्थाः, लादेशास्तिङः",
+        "भूधातोः सर्वेषु लकारेषु ससूत्रं रूपसिद्धिः, रूपावली, वाक्यप्रयोगश्च",
+        "एध्-धातोः आत्मनेपदिप्रक्रिया एवं सेट्-अनिट्-धातूनां वर्गीकरणम्",
+        "स्पर्ध संघर्षे आरभ्य कत्थ श्लाघायाम् पर्यन्ताः आत्मनेपदिनो धातवः"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv301-kh",
+     "numeral": "ख",
+     "title": "भ्वादिप्रकरणम् (अत सातत्यगमने — प्रकरणान्तः)",
+     "hours": 32,
+     "color": "#166534",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "अत सातत्यगमने इति धातोरारभ्य टु ओ श्वि गतिवृद्ध्योः पर्यन्ताः धातवः",
+        "परस्मैपदि-आत्मनेपदि-उभयपदिनो धातूनां रूपसिद्धिः व रूपावली",
+        "चङि द्वित्वादिप्रक्रियायाः वैशिष्ट्यम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv301-g",
+     "numeral": "ग",
+     "title": "अदादिप्रकरणादारभ्य क्र्यादिप्रकरणान्तः",
+     "hours": 32,
+     "color": "#15803d",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "अदादिप्रकरणम् (अद भक्षणे — हनुङ् अपनयने)",
+        "जुहोत्यादिप्रकरणम् (हु दानादनयोः — गा स्तुतौ)",
+        "दिवादि, स्वादि, तुदादि प्रकरणानि",
+        "रुधादि, तनादि, क्र्यादि प्रकरणानि"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv301-gh",
+     "numeral": "घ",
+     "title": "चुरादिप्रकरणादारभ्य यङ्लुक्-प्रकरणान्तः",
+     "hours": 32,
+     "color": "#047857",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "चुरादिप्रकरणम् (चुर स्तेये — प्रकरणान्तम्)",
+        "णिच्-प्रकरणम् (हेतुमण्ण्यन्तक्रियापदसाधनम्)",
+        "सन्-प्रकरणम् (सन्नर्थप्रतिपादनम् व सन्-रूपसिद्धिः)",
+        "यङ्-प्रकरणम् व यङ्लुक्-प्रकरणपरिचयः"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv301-ng",
+     "numeral": "ङ",
+     "title": "नामधातुप्रकरणादारभ्य लकारार्थप्रकरणान्तः",
+     "hours": 32,
+     "color": "#0f766e",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "नामधातु, कण्ड्वादि व प्रत्ययमालाप्रकरणानि",
+        "आत्मनेपद व परस्मैपदप्रकरणसूत्राणि",
+        "भावकर्म व कर्मकर्तृप्रकरणानि",
+        "लकारार्थप्रकरणम् (विशिष्टार्थलकारविधायकसूत्राणि)"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "वैयाकरणसिद्धान्तकौमुदी (तृतीयो भागः)",
+     "author": "भट्टोजिदीक्षितः",
+     "details": "मुख्यपाठ्यग्रन्थः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "सिद्धान्तकौमुदी–बालमनोरमा तत्त्वबोधिनी टीका",
+     "author": "सं. गिरिधर शर्मा, परमेश्वरानन्द शर्मा",
+     "details": "मोतीलाल बनारसीदास, वाराणसी (२०१२)",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "शब्दधातुरूपचन्द्रिका",
+     "author": "ब्रह्मानन्द त्रिपाठी",
+     "details": "चौखम्बा सुरभारती प्रकाशन, वाराणसी (२०००)",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "तिङन्तप्रकाशः (सरलानेपालीव्याख्यायुतः)",
+     "author": "मोहनप्रसाद पोख्रेलः",
+     "details": "काष्ठमण्डप पुस्तक घर, काठमाडौं (२०७०)",
+     "tag": "सन्दर्भग्रन्थः"
+    }
+   ]
+  },
+  {
+   "id": "y1-nv-302",
+   "title": "कृदन्तस्वरवैदिकप्रक्रिया",
+   "subtitle": "स्तरः शास्त्री | वर्षः प्रथमः | पत्रम् द्वितीयम् | वार्षिकः १६० घण्टा (साप्ताहिकः ६)",
+   "university": "नेपालसंस्कृतविश्वविद्यालयः",
+   "codeBadge": "न.व्या. ३०२",
+   "fullMarks": 100,
+   "passMarks": "35%",
+   "theme": {
+    "primary": "#4c1d95"
+   },
+   "description": "अस्मिन् पाठ्यांसे भट्टोजिदीक्षितप्रणीतायाः वैयाकरणसिद्धान्तकौमुद्याः कृत्यप्रक्रियात उणादिभिन्नोत्तरकृदन्तप्रकरणान्तो भागः, वैदिकशब्दसिद्धिप्रक्रियायाः प्रथमाध्यायतोऽष्टमाध्यायपर्यन्तो भागः, स्वरप्रक्रियायाः कानिचित्सूत्राणि च निर्धारितानि सन्ति।",
+   "objectives": [
+    "कृत्यकृत्प्रत्ययानां परिचयप्रदाने।",
+    "ससूत्रं कृदन्तपदानां निर्माणे, वाक्येषु प्रयोगाभ्यासे च।",
+    "वैदिकशब्दानां सिद्धिप्रक्रियाप्रदर्शने एवं लौकिक-वैदिकभेदविमर्शने।",
+    "उदात्तानुदात्तस्वरितस्वरसञ्चारप्रदर्शने।"
+   ],
+   "externalEval": [
+    {
+     "group": "१",
+     "type": "रूपसिद्धिपरकाः (व्याख्यानात्मकाः)",
+     "asked": "८",
+     "attempt": "५",
+     "formula": "१२×५",
+     "marks": "६०"
+    },
+    {
+     "group": "२",
+     "type": "परिचय-व्याख्या-विश्लेषणात्मकाः (विवेचनात्मकाः)",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "५×३",
+     "marks": "१५"
+    },
+    {
+     "group": "३",
+     "type": "सूत्रप्रतिपाद्यार्थविषयकाः (संक्षिप्तोत्तरापेक्षिणः)",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "५×३",
+     "marks": "१५"
+    },
+    {
+     "group": "४",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "formula": "१×१०",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "formula": "",
+     "marks": "१००",
+     "total": true
+    }
+   ],
+   "units": [
+    {
+     "id": "nv302-k",
+     "numeral": "क",
+     "title": "कृत्यप्रक्रिया एवं पूर्वकृदन्तप्रक्रिया (अङ्काः ३०)",
+     "hours": 48,
+     "color": "#4c1d95",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "कृत्यप्रत्ययाः — तव्यत्, तव्यानीयर, केलिमर्, यत्, क्यप्, ण्यत्",
+        "वा सरूपोऽस्त्रियाम् परिभाषासूत्रम्",
+        "पूर्वकृदन्तप्रत्ययाः — ण्वुल्, तृच्, ल्यु, णिनि, अच्, ल्युट्, क्त, क्तवतु, शतृ, शानच्, क्त्वा आदि"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv302-kh",
+     "numeral": "ख",
+     "title": "उत्तरकृदन्तप्रक्रिया (अङ्काः २०)",
+     "hours": 32,
+     "color": "#5b21b6",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः",
+       "items": [
+        "तुमुन्, ण्वुल्, अण्, घञ्, क्तिन्, ल्यप्, णमुल्, खल्, ल्युट्, तसु आदि प्रत्ययान्तपदानां सिद्धिः",
+        "प्रकरणस्थसूत्रवार्तिकफक्किकाकारिकाणां सोदाहरणार्थनिरूपणम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv302-g",
+     "numeral": "ग",
+     "title": "वैदिकप्रक्रिया (प्रथमाध्यायतः पञ्चमाध्यायपर्यन्तम्)",
+     "hours": 32,
+     "color": "#6d28d9",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "प्रथमाध्याय-द्वितीयाध्यायगत निर्दिष्टवैदिकसूत्राणि",
+        "तृतीयाध्याय-चतुर्थाध्यायगत सूत्राणि (लेट् लकार प्रयोगः, तुगर्थे आदि)",
+        "पञ्चमाध्यायगत निर्दिष्टवैदिकसूत्राणि"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv302-gh",
+     "numeral": "घ",
+     "title": "वैदिकप्रक्रिया (षष्ठाध्यायतः अष्टमाध्यायपर्यन्तम्)",
+     "hours": 32,
+     "color": "#7c3aed",
+     "groups": [
+      {
+       "heading": "अङ्काः २०",
+       "items": [
+        "षष्ठाध्यायगत सूत्राणि (छन्दसि वेति, बहुलं छन्दसि आदि)",
+        "सप्तमाध्यायगत सूत्राणि (सुपां सुलुक्, अमो मश् आदि)",
+        "अष्टमाध्यायगत सूत्राणि (प्रसमुपोदः, आम्रेडितम् आदि)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nv302-ng",
+     "numeral": "ङ",
+     "title": "स्वरप्रक्रियातः स्वरसञ्चारप्रकरणान्तः",
+     "hours": 16,
+     "color": "#8b5cf6",
+     "groups": [
+      {
+       "heading": "अङ्काः १०",
+       "items": [
+        "उदात्त, अनुदात्त, स्वरितस्वरपरिचयः",
+        "अनुदात्तं पदमेकवर्जम्, आमन्त्रितस्य च, फिट्सूत्राणि",
+        "वैदिकवाक्ये \"अग्निमीळे पुरोहितं यज्ञस्य...\" इत्यादौ स्वरसञ्चारप्रक्रिया"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "वैयाकरणसिद्धान्तकौमुदी (चतुर्थो भागः)",
+     "author": "भट्टोजिदीक्षितः",
+     "details": "मुख्यपाठ्यग्रन्थः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "बृहदनुवादचन्द्रिका",
+     "author": "चक्रधरहंसनौटियालः",
+     "details": "सन्दर्भग्रन्थः",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "स्वरवैदिकी प्रक्रिया (रञ्जना नेपाली व्याख्या)",
+     "author": "शालिग्राम सुवेदी (२०७१)",
+     "details": "स्याङ्जा साहित्य प्रतिष्ठान",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "कृत्कारकप्रकाशः (सरलानेपालीटीकायुतः)",
+     "author": "मोहनप्रसाद पोख्रेलः (२०७१)",
+     "details": "काष्ठमण्डप पुस्तक घर, काठमाडौं",
+     "tag": "सन्दर्भग्रन्थः"
+    }
+   ]
+  }
+ ],
+ "jyotish": [
+  {
+   "id": "y1-sijyo-301",
+   "title": "व्यक्तवासनानुशीलनपूर्वकमनुपतीयसिद्धान्तो गोलपरिभाषा च",
+   "subtitle": "स्तरः — शास्त्री | वर्षः — प्रथमः | पत्रम् — प्रथमम् | साप्ताहिकः पाठ्यभारः — ६ घण्टाः",
+   "university": "नेपाल-संस्कृत-विश्वविद्यालयः",
+   "codeBadge": "सि.ज्यो. ३०१",
+   "fullMarks": 100,
+   "passMarks": 35,
+   "theme": {
+    "primary": "#7c2d12"
+   },
+   "description": "आकाशीयग्रहतारकादीनां गतिस्थित्यादिसाधनपरकं शास्त्रं सिद्धान्तज्योतिषं कथ्यते। अस्मिन् पाठ्यक्रमे व्यक्तवासनापरिमार्जनम् (लीलावती), अनुपातीयसिद्धान्ताः (रेखागणितम्), खगोलीयवृत्त-स्थान-परिभाषाज्ञानं (गोलपरिभाषा) च निर्धारिताः सन्ति।",
+   "evaluation": [
+    {
+     "label": "आन्तरिकमूल्याङ्कनम् (निर्माणात्मकम्)",
+     "percent": 20,
+     "color": "#b45309"
+    },
+    {
+     "label": "बाह्यपरीक्षा (निर्णयात्मिका)",
+     "percent": 80,
+     "color": "#7c2d12"
+    }
+   ],
+   "units": [
+    {
+     "id": "sj301-1",
+     "numeral": "क",
+     "title": "सिद्धान्तज्योतिष सम्बद्ध-विषयानुवृत्ति विमर्शनम् (१० अङ्काः)",
+     "hours": 20,
+     "color": "#7c2d12",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–१२)",
+       "items": [
+        "प्राचीनार्वाचीनज्योतिषलक्षणपरिज्ञानम्",
+        "सिद्धान्त-संहिता-जातक-ज्योतिषविषयाणां स्वरूपप्रतिपादनं तेषां मध्ये सिद्धान्तज्योतिषस्योत्कर्षप्रतिपादनम्",
+        "तिथि-वार-नक्षत्र-योगानां समुत्पत्तिकारणवर्णनम्, तेषां क्षयवृद्धित्वे हेतुत्वप्रदर्शनम्",
+        "ग्रहाणां वक्रमार्गत्वे नव्यमतानुशीलनम्",
+        "वेलान्तर-देशान्तर-चरान्तर-संस्काराणामौचित्यप्रदर्शनम्",
+        "अभीष्टदेशीयसूर्योदयेष्टकालसाधनम्, पञ्चाङ्गतोऽभीष्टकालिकग्रहस्फुटीकरणम्",
+        "ग्रहाणुमुदयास्तत्वेहेतुत्व निदर्शनम्",
+        "अभीष्टदेशीयराश्युदयसाधनपूर्वकं प्रथम-दशम-लग्नाऽऽनयनम्",
+        "रवीन्दुग्रहणयोर्यथार्थस्थितिवर्णनम्",
+        "चन्द्रसूर्ययोः पञ्चताराणाञ्चपरिचयप्रकाशनम्",
+        "सिद्धान्तज्योतिषाध्ययने व्यक्ताव्यक्तगणितावगमौचित्यप्रदर्शनम्",
+        "एकदेशीय-तिथी-नक्षत्रयोगानाभीष्टदेशीयकरणम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sj301-2",
+     "numeral": "ख",
+     "title": "भास्करकृत व्यक्त (पाटी) गणित — लीलावती (४० अङ्काः)",
+     "hours": 60,
+     "color": "#9a3412",
+     "groups": [
+      {
+       "heading": "अ) प्राचीनाः परिभाषाः",
+       "items": [
+        "प्राचीनमुद्रापरिभाषाः",
+        "भारमापनपरिभाषाः",
+        "सुवर्णमापने माषादीनां मानानि",
+        "दूरत्वमापने अङ्गुलादीनां मानानि",
+        "घनहस्तादीनां मानानि",
+        "द्रोणादीनां मानानि",
+        "प्राचीनपरिभाषाणां प्रचलिताऽऽधुनिक-भारमानादिभिः समीक्षणम्"
+       ]
+      },
+      {
+       "heading": "आ) लीलावतीग्रन्थस्य वासनानुशीलनम् (१–४७)",
+       "items": [
+        "अभिन्नपरिकर्माष्टकम्",
+        "भागप्रभागजातिविश्लेषणं भिन्नपरिकर्माष्टकञ्च",
+        "शून्यपरिकर्माष्टकमिष्टकर्मवर्गकर्मगुणकर्माणि च",
+        "त्रैराशिकपञ्चराश्यादीनां भाण्डप्रतिभाण्ड मिश्रव्यवहारोपयोगिनां वाप्यादिप्रकरण-गणितसम्बद्धानां क्रयविक्रय रत्नमिश्रसुवर्णगणितच्छन्दश्चित्यादिसाधनोपयोगि विषयाणां सूत्राणि",
+        "सङ्कलितसंकलितैक्यकृतियोग घनयोगान्त्यघनमध्यघन सर्वघनाऽनयनप्रकाराः",
+        "मुखचयगच्छाऽऽनयनरीतयः",
+        "गुणोत्तरश्रेढीविषयकविधिप्रतिपादनोपायाः",
+        "समविषमादिवृत्तभेदपरिगणनोपयोगिविषयाः",
+        "जात्यत्रिभुजलक्षणं सप्रकारान्तरं तत्साधनञ्च",
+        "आसन्नमूलाऽऽनयनविधिः",
+        "भुजकोटिकर्णानामभिन्नमानाऽऽनयनम्",
+        "कर्णकोटियुतेर्भुजस्य च ज्ञानात् कर्णकोट्योः पृथगानयनम्",
+        "भुजकर्णयोगे कोट्याञ्च ज्ञातायां तत्साधनप्रकारः",
+        "कोटिकर्णान्तरे भुजे च दृष्टे कोटिकर्णसाधनम्",
+        "कोट्यैकदेशेन युते कर्णे भुजे च ज्ञाते कोटिकर्णाऽऽनयनप्रकारः",
+        "भुजकोट्योर्योगे कर्णे च ज्ञाते भुजकोट्योः पृथगानयनम्",
+        "त्रयाणां भुजानां ज्ञानात् त्रिभुजे आवाधालम्बक्षेत्रफलसाधनप्रकारः",
+        "अक्षेत्रलक्षणम्",
+        "त्रिभुजचतुर्भुजयोः फलानयनप्रकारः",
+        "समचतुर्भुजायतक्षेत्रयोः फलसाधने उपयुक्ता रीतिः",
+        "फलावलम्बश्रुतीनां द्वितीयकर्णस्य च साधनप्रकारः",
+        "इष्टकर्णकल्पने विशेषः",
+        "विषमचतुर्भुजफलविश्लेषणविधिः",
+        "समानलम्बचतुर्भुजस्य आबाधादिज्ञाने उपयुक्ता रीतयः",
+        "ब्रह्मगुप्तस्य नियतकर्णसाधनप्रकारस्य विश्लेषणम्",
+        "अभीष्टजात्यद्वयबाहुकोट्य इत्यादिसूत्रीयौचित्य प्रतिपादनम्",
+        "समानान्तरचतुर्भुजसमानलम्बचतुर्भुजयोः फलाऽऽनयनम्",
+        "सन्ध्याद्यानयनप्रकाराः",
+        "कर्णयोर्योगादधो लम्बज्ञानोपायः",
+        "सूच्यावाधालम्बभुजज्ञानोपायाः",
+        "वृत्तक्षेत्रफलगोलपृष्ठफलगोलघनफलाऽऽनयनेषु सप्रकारान्ता युक्तयः",
+        "शरजीवाव्यासाऽऽनयनोपायाः",
+        "वृत्तान्तर्गतत्र्यस्रादिनवास्रान्तक्षेत्राणां भुजसाधने उपयुक्ता रीतिः",
+        "स्थूलज्यासाधनविधिः",
+        "चापसाधनविधिः",
+        "खातघनफलाऽऽनयनप्रकारः",
+        "सूचीखातघनफलाऽऽनयनप्रकारः",
+        "चिति व्यवहारसम्बद्धसूत्राणि",
+        "क्रकचव्यवहारसम्बद्धसूत्राणि",
+        "राशिव्यवहारसम्बद्धसूत्राणि",
+        "छायाव्यवहारे प्रयोज्यमानसूत्राणि",
+        "त्रैराशि प्रशंसा",
+        "कुट्टकप्रयोज्य सूत्राणि",
+        "स्थिरकुट्टक संश्लिष्टकुट्टकप्रयोज्यसूत्राणि",
+        "अङ्कपाशगणिते प्रयोज्यमानानि सूत्राणि",
+        "अङ्कपाशगणितस्य गूढत्वप्रतिपादनम्",
+        "लीलावत्या (पाटीगणितस्य) प्रशंसा च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sj301-3",
+     "numeral": "ग",
+     "title": "रेखागणितस्य निर्धारिता विषयाः (३० अङ्काः)",
+     "hours": 45,
+     "color": "#b45309",
+     "groups": [
+      {
+       "heading": "अ) पञ्चमाध्यायस्य परिभाषानुशीलनम्",
+       "items": [
+        "निष्पत्यनुपातयोः परिभाषा",
+        "अनुपातीयराशीनां साजात्यज्ञानम्",
+        "अनुपातीयेषु चतुर्षु राशिषु तुल्यगुणकगुणितयोः प्रथमद्वितीययोः सम्बन्धः तृतीयचतुर्थयोरपि",
+        "योगान्तरनिष्पत्तिः",
+        "उत्क्रमनिष्पत्तिः",
+        "एकान्तरनिष्पत्तिः",
+        "अनुपातीयराशिषु भाज्ययोगहरयोगयोरनुपातस्य तुल्यत्वप्रतिपादनञ्च"
+       ]
+      },
+      {
+       "heading": "आ) ६ अध्यायान्तर्गतसाध्यानां सोपपत्तिकं समाधानम्",
+       "items": [
+        "तुल्यलम्बत्रिभुजयोः समानान्तरचतुर्भुजयोश्च आधारनिष्पत्तितुल्यत्वप्रतिपादनम्",
+        "त्रिभुज-तद्भुजसम्बद्धानुपातानुशीलनम्",
+        "रेखातत्खण्डानुपातविमर्शनम्",
+        "समानान्तरचतुर्भुजयोः मिथः सम्बन्ध विचारः",
+        "सजातीयबहुभुजनिर्माणप्रकारः",
+        "त्रिभुजयोः सम्बन्धस्तद्भुजसम्बन्धेन तुल्यो भवतीति प्रतिपादनम्",
+        "सजातीयबहुभुजक्षेत्रेषु तद्भुजफलयोः परस्परसम्बन्धविमर्शः",
+        "क्षेत्राणां परस्परसाजात्यनिरूपणम्",
+        "रेखाक्षेत्रयोः परस्परसम्बन्ध विचारः",
+        "समानान्तरचतुर्भुजयोस्तदीयभुजघातयोः सम्बन्धविचारः",
+        "कर्णाश्रितसमानान्तरचतुर्भुजनिष्पत्तिविचारः",
+        "मध्यमसम्बन्धिरेखान्वेषणे युक्तिः",
+        "जात्यत्रिभुजे भुजकोटिकर्णानां तद्गतसजातीयक्षेत्राणाञ्च सम्बन्धविमर्शः",
+        "त्रिभुजद्वये द्वयोर्भुजयोः समानान्तरत्वं तुल्यनिष्पत्तिकं चेत् आधारैककत्वप्रतिपादनम्",
+        "वृत्तसम्बद्धानुपातविषयकविमर्शश्च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sj301-4",
+     "numeral": "घ",
+     "title": "गोलपरिभाषायाः निर्धारिता विषयाः (२० अङ्काः)",
+     "hours": 35,
+     "color": "#c2410c",
+     "groups": [
+      {
+       "heading": "अ) खगोलीयवृत्तपरिचयः (१–२०)",
+       "items": [
+        "गोलः, महद्वृत्तम्, लघुवृत्तम्, पूर्वापरवृत्तम्, याम्योत्तरवृत्तम्",
+        "नाडीवृत्तम्, क्रान्तिवृत्तम्, क्षितिजवृत्तम्, अहोरात्रवृत्तम्, कोणवृत्तम्",
+        "उन्मण्डलवृत्तम्, ग्रहगतध्रुवप्रोतवृत्तम्, ग्रहक्षितिजवृत्तम्, कदम्बभ्रमणवृत्तम्, दृक्क्षेपवृत्तम्",
+        "दृग्वृत्तम्, विमण्डलम्, कक्षावृत्तम्, प्रतिवृत्तम्, नीचोच्चवृत्तञ्च"
+       ]
+      },
+      {
+       "heading": "आ) खगोलीयविशिष्टस्थानानां लक्षणानि (१–१३)",
+       "items": [
+        "पृष्ठकेन्द्रम्, गर्भकेन्द्रम्, खस्वस्तिकम्, निरक्षस्वस्तिकम्, अधःखस्वस्तिकम्, अधोनिरक्षस्वस्तिकम्",
+        "समस्थानम्, कदम्बस्थानम्, पूर्वगोलसन्धिः, पश्चिमगोलसन्धिः, क्रान्तिपातः, स्वपृष्ठस्थानम्, भूकेन्द्रञ्च"
+       ]
+      },
+      {
+       "heading": "इ) खगोलीयविशिष्टविषयाणां परिभाषा (१–५५)",
+       "items": [
+        "अक्षांशाः, लम्बांशाः, नतांशाः, उन्नतांशाः, परमक्रान्त्यंशाः, विक्षेपपातः",
+        "प्रथमलग्नम्, चतुर्थलग्नम्, अस्तलग्नम्, दशमलग्नम्, हारः, ग्रहस्थानम्, नक्षत्रस्थानम्",
+        "मध्यमशरः, स्पष्टशरः, मध्यमा क्रान्तिः, स्पष्टा क्रान्तिः, चरांशाः, भुजांशाः, कोट्यंशाः, अग्रांशाः, दृगांशाः, दिगांशाः",
+        "वित्रिभलग्नम्, मध्यशङ्कुः, कोणशङ्कुः, शङ्कुः, शङ्कुतलम्, पलभा, पलकर्णः",
+        "दृग्ज्या, दिग्ज्या, चरज्या, भुजज्या, कोटिज्या, अग्रा, क्रान्तिज्या, दृग्गतिः, दृक्क्षेपः, लग्नाग्रा",
+        "उत्क्रमज्या, द्युज्या, कुज्या, तद्धृतिः, हृतिः, तद्धृत्यूर्ध्वखण्डम्, इष्टहृतिः, यष्टिः, यष्टितलम्",
+        "अन्त्या, नतिः, लम्बनम्, आयनवलनम्, आक्षवलनम्, स्पष्टवलनञ्च"
+       ]
+      },
+      {
+       "heading": "ई) खगोलीयविशिष्टसूत्रपरिचयः & उ) भूगोलीयविशिष्टविषयपरिज्ञानम्",
+       "items": [
+        "ऊर्ध्वाधरसूत्रम्, निरक्षोर्ध्वाधरसूत्रम्, पूर्वापरसूत्रम्, समसूत्रम्, ध्रुवसूत्रम्, कोणसूत्रम्, दृक्कुजसूत्रम्, उदयास्तसूत्रम्, निरक्षोदयास्तसूत्रम्",
+        "भूगोलस्वरूपम्, भूपरिधिः, स्पष्टभूपरिधिः, स्पष्टभूव्यासः, देशान्तरम्, भूमध्यरेखा",
+        "निरक्षदेशाः, स्वनिरक्षदेशः, उत्तरगोलः, दक्षिणगोलः, उत्तरायणम्, दक्षिणायनम्",
+        "निरक्षदेशीयराश्युदयासवः, स्वदेशीयराश्युदयासवः, दृक्कर्मप्रयोजनञ्च"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "लीलावती",
+     "author": "भास्कराचार्यः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "रेखागणितम् (५, ६ अध्यायौ)",
+     "author": "सीतारामझा",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "गोलपरिभाषा",
+     "author": "वैद्यनाथ पाण्डेयः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "लघुजातक पद्धतिः",
+     "author": "वि.डी.क. (शास्त्री)",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "ज्योतिषशास्त्रेतिहासः",
+     "author": "लोकमणि दाहालः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "सौरार्यब्राह्मपक्षीय तिथिगणितम् गोलपरिभाषासहितम्",
+     "author": "जयन्त आचार्यः, वसन्त आचार्यः",
+     "details": "आचार्य अनुसन्धान केन्द्र, लाजिम्पाट प्रकाशन, वि.सं. २०६७।",
+     "tag": "सहायकग्रन्थः"
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "क, ख, ग",
+     "type": "विवेचनात्मकाः",
+     "asked": "३",
+     "attempt": "२",
+     "formula": "२×१२",
+     "marks": "२४"
+    },
+    {
+     "group": "",
+     "type": "संक्षिप्तोत्तरापेक्षिणः",
+     "asked": "९",
+     "attempt": "६",
+     "formula": "६×७",
+     "marks": "४२"
+    },
+    {
+     "group": "",
+     "type": "व्याख्यानात्मकाः",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "३×८",
+     "marks": "२४"
+    },
+    {
+     "group": "",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "formula": "१०×१",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "formula": "",
+     "marks": "१००",
+     "total": true
+    }
+   ]
+  },
+  {
+   "id": "y1-sijyo-302",
+   "title": "त्रिकोणमितिगणितम्, गोलीयक्षेत्रसम्बद्धसूत्राणां प्रमुखाः सिद्धान्ताः, बीजगणितसूत्रोपपत्तिः क्षेत्रमितिश्च",
+   "subtitle": "स्तरः — शास्त्री | वर्षः — प्रथमः | पत्रम् — द्वितीयम् | साप्ताहिकः पाठ्यभारः — ६ घण्टाः",
+   "university": "नेपाल-संस्कृत-विश्वविद्यालयः",
+   "codeBadge": "सि.ज्यो. ३०२",
+   "fullMarks": 100,
+   "passMarks": 35,
+   "theme": {
+    "primary": "#9a3412"
+   },
+   "description": "चतुर्षु प्रकरणेषु विभक्ते पाठ्यक्रमेऽस्मिन् त्रिकोणमितिगणितम्, बीजगणितसूत्रोपपत्तिः, गोलीयरेखागणितम्, त्रिधरातलीयक्षेत्राणां सोपपत्तिकगणितक्रियासम्बद्धा विषयाश्च निर्धारिताः सन्ति।",
+   "evaluation": [
+    {
+     "label": "आन्तरिकमूल्याङ्कनम् (निर्माणात्मकम्)",
+     "percent": 20,
+     "color": "#b45309"
+    },
+    {
+     "label": "बाह्यपरीक्षा (निर्णयात्मिका)",
+     "percent": 80,
+     "color": "#9a3412"
+    }
+   ],
+   "units": [
+    {
+     "id": "sj302-1",
+     "numeral": "क",
+     "title": "त्रिकोणमितेर्निर्धारिता विषयाः (३० अङ्काः)",
+     "hours": 48,
+     "color": "#9a3412",
+     "groups": [
+      {
+       "heading": "त्रिकोणमितिगणितम्",
+       "items": [
+        "त्रिकोणमितिगणितस्य महत्त्वम्, ज्याकोटिज्यादीनां परिभाषा, कोणचापयोः सम्बन्धः",
+        "कोणस्य त्रैकोणमितिकसम्बन्धः स्थिरो भवतीति प्रतिपादनम्, प्रधानत्रैकोणमितिकसम्बन्धाः",
+        "त्रैकोणमितिकसम्बन्धाधारेण प्रश्नानां समाधानम्",
+        "षष्ट्यंशपद्धतिः, शतांशपद्धतिः, वृत्तीयपद्धतिः च",
+        "ज्याकोटिज्यादीनां परस्परपरिणमनज्ञानम्, तेषामुदाहरणानि च",
+        "शून्यत्रिंशद्दशपञ्चचत्वारिंशत्षष्टिनवत्यंशानां ज्याकोटिज्यादिप्रमाणसाधनम्",
+        "जात्यत्रिभुजगणितम्, औच्च्यान्तरानयनं भास्करीयोदाहरणानि च",
+        "शून्यकोणस्य त्रैकोणमितिकप्रपञ्चः, पदज्ञानं तद्वशेन धनर्णत्वज्ञानञ्च",
+        "कोणानां योगान्तरज्याकोटिज्यादीनां साधनम् तदुदाहरणानि च",
+        "द्वित्र्यादिगुणितानां द्वित्र्यादिविभक्तानां कोणानां ज्याकोटिज्यादिसाधनम्",
+        "पञ्चदशनवांशादीनां ज्यासाधनप्रकारः, त्रिभुजसाधन-प्रकारावबोधनम्",
+        "लघुरिक्थगणितम्, लघुरिक्थाधारितत्रिभुजसाधनं तदुदाहरणानि च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sj302-2",
+     "numeral": "ख",
+     "title": "बीजगणितसूत्रोपपत्तिः (३० अङ्काः)",
+     "hours": 48,
+     "color": "#b45309",
+     "groups": [
+      {
+       "heading": "भास्कराचार्यकृत बीजगणितम्",
+       "items": [
+        "मङ्गलाचरणादिकम्, योगे युतिः स्यादित्यादेः, संशोध्यमानमित्यादेः, भागहारेऽपि चैवमित्यस्य, कृतिः स्वर्णयोः स्वमित्यादेश्च वासनावगतिः",
+        "शून्यषड्विधगणितविधायकसूत्राणामुपपत्तिः, अस्मिन् विकारः खहरे न राशावित्यादेरुपपत्तिः",
+        "यावत्तावत्कालकानीलकादीनां कल्पनाज्ञानम्, योगोऽन्तरं तेषु समानजात्योरित्यादेः, स्याद्रूपवर्णाभिहतौ तु इत्यादेः",
+        "भागादिकं रूपवदित्यादेः, गुण्यः पृथग्गुणकखण्डसम इत्यादेः, भाज्यच्छेद इत्यादेः, कृतिभ्य आदाय इत्यादेश्च वासनावबोधम्",
+        "करणीगणितस्य योगान्तर-गुणनभागहारवर्गवर्गमूलविधायकसूत्राणामुपपत्तिः",
+        "कुट्टकगणितपरिचयस्तथा कुट्टकगणितप्रतिपादकसूत्राणामुपपत्तिः",
+        "वर्गप्रकृतेः परिचयस्तथा चक्रवालगणितपरिचयस्तथा तत्तद्गणितप्रतिपादकसूत्राणां वासना",
+        "एकवर्णसमीकरणोपयोगिसूत्राणामेकवर्णमध्यमाहरणविधेः प्रतिपादकानां सूत्राणाञ्चोपपत्तिः",
+        "अनेकवर्णसमीकरणमध्यमाहरणसम्बद्धसूत्राणाञ्चोपपत्तिः",
+        "भावितगणितोपपत्तिः, उपसंहारश्लोकानां भावार्थावगतिश्च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sj302-3",
+     "numeral": "ग",
+     "title": "गोलीयरेखागणितसिद्धान्तसम्बद्धा विषयाः (२० अङ्काः)",
+     "hours": 32,
+     "color": "#c2410c",
+     "groups": [
+      {
+       "heading": "गोलीयरेखागणितम्",
+       "items": [
+        "सरलधरातलेन च्छेदितस्य गोलस्याऽऽकारनिरूपणम्",
+        "गोलपृष्ठस्थवृत्तस्य परिधिनिष्ठबिन्दवस्तद्वृत्तपृष्ठकेन्द्रात्समानेऽन्तरे भवन्तीति प्रतिपादनम्",
+        "वृत्तपृष्ठकेन्द्रादागतयोर्महावृत्तयोस्तस्मिन् वृत्ते यदन्तरं तत्तुल्यमेव ताभ्यां पृष्ठकेन्द्रे जनितकोणप्रमाणं भवतीति प्रतिपादनम्",
+        "व्यासाग्रगतबिन्दौ लम्भरूपस्य सरलक्षेत्रस्य एकस्मिन्नेव बिन्दौ स्पर्शो भवतीति प्रतिपादनम्",
+        "समद्विबाहुकत्रिभुजस्याऽऽधारलग्नकोणयोः समत्वप्रतिपादनम्",
+        "चापीयत्रिभुजे भुजद्वययोगस्तृतीयभुजादधिको भवतीति, भुजानां संयुतेः खरसाग्निभागादल्पत्वं भवतीति प्रतिपादनम्",
+        "चापीयत्रिभुजे बृहत्कोणसम्मुखभुजोऽल्पकोणसम्मुखभुजादधिकः, कोणत्रययोगविषयक विचारः",
+        "चापजात्ये भुजस्य खाङ्गादि-अल्पत्वाधिकत्वे सम्मुखकोण-कर्णचाप-आबाधालम्बयोर्विचारः",
+        "बृहद्वृत्तद्वयपृष्ठकेन्द्रगताभ्यां लघुरूवृत्ताभ्यां बृहद्वृत्तयोर्ये खण्डे भवतस्तयोस्तुल्यत्वप्रतिपादनञ्च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sj302-4",
+     "numeral": "घ",
+     "title": "त्रिधरातलीयक्षेत्रवासना (२० अङ्काः)",
+     "hours": 32,
+     "color": "#ea580c",
+     "groups": [
+      {
+       "heading": "क्षेत्रमितिः (११, १२ अध्यायौ)",
+       "items": [
+        "घनधरातलस्य, धरातलीयलम्बस्य, समानान्तरधरातलस्य घनकोणस्य च परिभाषा",
+        "एकस्या रेखाया एकखण्डमेकस्मिन् धरातलेऽन्यखण्डमन्यस्मिन् धरातले न भवतीति प्रतिपादनम्",
+        "एकधरातलीयरेखासम्बद्धविचारः, धरातले लम्बकरणसिद्धान्तः",
+        "धरातलीयरेखाणां समानान्तरत्वे धरातलयोरपि समानान्तरत्वनिरूपणम्",
+        "धरातले बहिर्गतबिन्दुतो लम्बकरणोपायः, एकस्माद् बिन्दुत एक एव लम्बो भवतीति प्रतिपादनम्",
+        "समानान्तधरातलैश्छेदितयोः रेखयोः खण्डेषु निष्पत्तितुल्यत्वप्रतिपादनम्",
+        "धरातलयोर्मिथोलम्बत्वे तद्गतरेखयोरपि परस्परलम्बत्वप्रतिपादनम्",
+        "घनकोणसम्बद्धविचारः, वृत्तान्तर्गतसजातीयक्षेत्रसम्बद्धविचारः, वृत्तयोः सम्बन्धस्तद्व्यासवर्गसम्बन्धेन तुल्यो भवतीति प्रतिपादनञ्च"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "सरलत्रिकोणमिति",
+     "author": "बलदेवमिश्रः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "गोलीयरेखागणितम्",
+     "author": "नीलाम्बरः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "बीजगणितम्",
+     "author": "भास्कराचार्यः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "क्षेत्रमितिः (११, १२ अध्यायौ)",
+     "author": "निर्धारितः",
+     "tag": "पाठ्यग्रन्थः"
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "क, ख, ग, घ, ङ",
+     "type": "विवेचनात्मकाः",
+     "asked": "३",
+     "attempt": "२",
+     "formula": "२×१२",
+     "marks": "२४"
+    },
+    {
+     "group": "",
+     "type": "संक्षिप्तोत्तरापेक्षिणः",
+     "asked": "९",
+     "attempt": "६",
+     "formula": "६×७",
+     "marks": "४२"
+    },
+    {
+     "group": "",
+     "type": "व्याख्यानात्मकाः",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "३×८",
+     "marks": "२४"
+    },
+    {
+     "group": "",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "formula": "१०×१",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "formula": "",
+     "marks": "१००",
+     "total": true
+    }
+   ]
+  },
+  {
+   "id": "y1-phjyo-301",
+   "title": "जातकशास्त्रम्",
+   "subtitle": "स्तरः — शास्त्री | खण्डः — प्रथमः | पत्रम् — प्रथमम् | साप्ताहिकः पाठ्यभारः — ६ घण्टाः",
+   "university": "नेपाल-संस्कृत-विश्वविद्यालयः",
+   "codeBadge": "फ.ज्यो. ३०१",
+   "fullMarks": 100,
+   "passMarks": 35,
+   "theme": {
+    "primary": "#6b21a8"
+   },
+   "description": "जन्मकाले गणितदृष्ट्या आकाशे दृश्यमानानां ग्रहनक्षत्रादीनामाधारेण फलविवेचनविधायकं शास्त्रं जातकशास्त्रमभिधीयते। पञ्चप्रकरणेषु विभक्ते अस्मिन् पाठ्यक्रमे पञ्चाङ्गपरिचयः, जन्मपत्रिकानिर्माणं, बृहज्जातकस्य राशि-ग्रह-योग-स्त्रीजातक-नष्टजातक-निर्याणविषयाश्च सन्ति।",
+   "evaluation": [
+    {
+     "label": "आन्तरिकमूल्याङ्कनम् (निर्माणात्मकम्)",
+     "percent": 20,
+     "color": "#9333ea"
+    },
+    {
+     "label": "बाह्यपरीक्षा (निर्णयात्मिका)",
+     "percent": 80,
+     "color": "#6b21a8"
+    }
+   ],
+   "units": [
+    {
+     "id": "pj301-1",
+     "numeral": "क",
+     "title": "ज्योतिषशब्दव्युत्पत्तितो ग्रहाणां बालादिदीप्ताद्यवस्थापरिज्ञानञ्च (२० अङ्काः)",
+     "hours": 32,
+     "color": "#6b21a8",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–१५)",
+       "items": [
+        "ज्योतिषशब्दव्युत्पत्तिः, ज्योतिषशास्त्रप्रयोजनम्, ज्योतिषशाखापरिचयश्च",
+        "पञ्चाङ्गपरिचये तिथि-वार-नक्षत्र-योग-करणपरिचयः",
+        "अष्टकूट — वर्ण-वश्य-तारा-योनि-ग्रहमात्रक-गणमात्र-भकूट-नाडीपरिचयः",
+        "घातविषयसम्बद्धपरिचयः, कालमानम्, संवत्सरायनर्तु-मास-पक्षाणां परिचयः",
+        "तिथिस्वामि-तिथिवृद्धि-तिथिक्षय-नन्दादितिथिपरिचयः, करणपरिचयः, वारपरिचयः",
+        "नक्षत्रपरिचयः, नक्षत्रपादपरिचयः, राशिविभागज्ञानम्",
+        "योग-स्वामिपरिज्ञानम्, अशुभयोगपरिहारश्च",
+        "ग्रहकक्षासम्बद्धविषयपरिचयः, ग्रहाणामवस्थापरिचयः"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj301-2",
+     "numeral": "ख",
+     "title": "अक्षांशादितो ग्रहशान्तिपरिचयपर्यन्ता विषयाः (२० अङ्काः)",
+     "hours": 32,
+     "color": "#7e22ce",
+     "groups": [
+      {
+       "heading": "जन्मपत्रिकानिर्माणम् (१–१६)",
+       "items": [
+        "अक्षांश-देशान्तर-वेलान्तर-चरान्तर-चरखण्ड-पलभा-क्रान्ति-सूर्योदय-सूर्यास्त-दिनमान-रात्रिमानानि",
+        "स्थानीययेष्टघटिकासाधनम्, जन्मनक्षत्रस्य भुक्तभोग्यघटिकासाधनम्",
+        "चन्द्रस्पष्टीकरणम्, एकदेशीयपञ्चाङ्गाधारेण स्थानीयपञ्चाङ्गनिर्माणम्",
+        "अहर्गणपरिचयः, अयनांशसाधनञ्च, सूर्यादिग्रहाणां स्पष्टीकरणम्",
+        "लङ्कोदयमान-स्वोदयमान-नतज्ञानानि",
+        "प्रथमलग्न-दशमलग्नसहितं ससन्धिद्वादशभावस्पष्टीकरणम्, चलितचक्रनिर्माणम्",
+        "क्षेत्र-होरा-द्रेष्काण-नवांश-द्वादशांश-त्रिंशांशज्ञानपूर्वकं षड्वर्गकुण्डलीनिर्माणम्",
+        "दशाप्रसङ्गे विंशोत्तरीय-त्रिभागी-योगिनीदशानामाद्यदशासाधनम्, भुक्तभोग्यसाधनम्, दशान्तर्दशासाधनम्",
+        "कालचक्रदशापरिचयः, स्तरीयजन्मपत्रिकानिर्माणम्, ग्रहशान्तिपरिचयश्च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj301-3",
+     "numeral": "ग",
+     "title": "होराशब्दस्य व्युत्पत्तिज्ञानाद् धनागमज्ञानपर्यन्ता विषयाः (२० अङ्काः)",
+     "hours": 32,
+     "color": "#9333ea",
+     "groups": [
+      {
+       "heading": "राशि-ग्रहप्रभेद, वियोनिजन्म, निषेक-अरिष्ट-आयुर्दाय-दशा-अष्टकवर्ग-कर्माजीव",
+       "items": [
+        "होराशब्दस्य व्युत्पत्तिज्ञानम्, कालपुरुषाङ्गविभागज्ञानम्, राशिस्वरूपम्, षड्वर्गकथनम्",
+        "राशीनां दिन-रात्रि-पृष्ठोदय-शीर्षोदय-क्रूर-सौम्य-स्त्री-पुरुषसंज्ञापरिज्ञानम्",
+        "ग्रहाणामुच्च-नीच-वर्गोत्तम-मूलत्रिकोणानि, तन्वादिद्वादशभावानां संज्ञाः, केन्द्र-पणफरापोक्लिम-त्रिकोणानि",
+        "ग्रहाणां नामान्तर-वर्ण-स्वामि-दिगीश-सौम्य-पापत्व-पुंस्त्रीक्लिब-पञ्चमहाभूताधिपत्य-गुणाः",
+        "ग्रहाणां दृष्टि-काल-रस-नैसर्गिक-तात्कालिक-पञ्चधामैत्री-षड्बलपरिज्ञानम्",
+        "वियोनिजन्मज्ञानम् (चतुष्पद, जल-स्थल-पक्षि-वृक्षविशेषपरिज्ञानञ्च)",
+        "निषेकसूतिकारिष्ट (गर्भधारणयोग्यर्तु, आधानकाल, गर्भपुष्टि, बहुगर्भ, यमल, सूतिकागृह, बालारिष्टविमर्शः)",
+        "आयुर्दायसाधनम् (मय-यवन-मणित्थ-पराशर-सत्याचार्यमतानुसारं परमायुः, चक्रपातहासः, अमितायुर्योगः)",
+        "दशान्तर्दशा (सलग्नग्रहाणां दशाक्रमः, नैसर्गिकदशा, लग्नदशाफलम्, अज्ञातजन्मसमयदशा)",
+        "अष्टकवर्गपरिज्ञानम्, कर्माजीवाधारेण वृत्तिज्ञानम्, ग्रहाणामंशाधारेण धनागमज्ञानञ्च"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj301-4",
+     "numeral": "घ",
+     "title": "राजयोगविमर्शतः सूर्यादिग्रहेषु जातस्य स्वरूपादिविवेचनपर्यन्ता (२० अङ्काः)",
+     "hours": 32,
+     "color": "#a855f7",
+     "groups": [
+      {
+       "heading": "राजयोग, नाभसयोग, चन्द्र-द्विग्रह, प्रव्रज्या, ऋक्ष-राशि-दृष्टि-भावफल (१–३५)",
+       "items": [
+        "राजयोगविमर्शः (जीवशर्म-यवनमतम्, द्वात्रिंशद्-चतुश्चत्वारिंशत्-पञ्चराजयोगवर्णनम्, राज्यावाप्तिकालज्ञानम्)",
+        "नाभसयोगेषु आश्रय-दल-आकृति (गदादि)-सङ्ख्या-यूपादिचक्रान्तयोगानां लक्षणफलविश्लेषणम्",
+        "सूर्यात् पणफरापोक्लिमस्थशशिनि जाते फलवर्णनम्, सफलमधियोग-लक्षणम्",
+        "सुनफादियोगचतुष्टय-केमद्रुमयोगलक्षणफले, लग्नाच्चन्द्राद्वोपचयगत-शुभग्रहफलानि",
+        "प्रव्रज्याकारकग्रहाणामस्तादिफलवर्णनम्, शास्त्रकरो-राजादीक्षितयोगवर्णनम्",
+        "अश्विन्यादिसप्तविंशतिनक्षत्रजातानां, मेषादिद्वादशराशिगते चन्द्रमसि जातस्य पृथक् फलवर्णनम्",
+        "मेषादिकर्कटान्तस्थे कुजादिदृष्टे, सिंहादिमीनस्थे चन्द्रमसि बुधादिदृष्टे जातस्य स्वरूपम्",
+        "होराद्रेष्काणनवांशगतचन्द्रे इतरग्रहदृष्टिफलानि",
+        "तन्वादिद्वादशभावोपगतेषु सूर्यादिग्रहेषु जातस्य स्वरूपविवेचनम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj301-5",
+     "numeral": "ङ",
+     "title": "आश्रययोग, प्रकीर्ण, अनिष्ट, स्त्रीजातक, निर्याण व नष्टजातक (२० अङ्काः)",
+     "hours": 32,
+     "color": "#581c87",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–४४)",
+       "items": [
+        "एकादिवृद्ध्या स्वगृहस्थानां मित्रक्षेत्रगानाञ्च ग्रहाणां फलानि, कुम्भलग्नजातस्याशुभफलम्",
+        "होरा-द्रेष्काण-मेषादिनवांश-स्वत्रिंशांशस्थ-भौमादिग्रहफलानि",
+        "सप्रयोजनं ग्रहाणां कारकसंज्ञा-परिवर्णनम्, यौवने सुखीयोगः, ग्रहाणां फलदानसमयज्ञानञ्च",
+        "अनिष्टयोग (दारसुतहीन, भार्यामरण, वंशच्छेदक, रोग, नेत्रहीन, बधिर, दास, बन्धनयोगाः)",
+        "स्त्रीजातकविवेचनम् (वपुराकृति, त्रिंशांशफल, पतिवर्णन, विधवायोग, पुरुषिणी ब्रह्मवादिनी, प्रव्रज्यायोगः)",
+        "निर्याणसम्बद्धविषयसमीक्षणम् (मृत्युयोग, भूमौ मरण, मृतस्य शरीरपरिणामः, गतिज्ञानोपायः)",
+        "नष्टजातकस्य जन्मवर्षर्तु-तिथि-नक्षत्रेष्टकाललग्नादिज्ञानम्",
+        "मेषादीनां द्रेष्काणत्रयजन्मफलानां संक्षेपेणोपस्थापनम्",
+        "वराहोक्तग्रन्थाध्यानामानि, पञ्चसिद्धान्तिका-बृहज्जातकग्रन्थप्रशंसा च"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "बृहज्जातकम्",
+     "author": "वराहमिहिरः",
+     "tag": "पाठ्यग्रन्थः"
+    },
+    {
+     "title": "कुण्डलीप्रकाशः (चौथो संस्करण)",
+     "author": "माधवप्रसाद पाण्डेयः",
+     "details": "काठमाडौँ: ज्योतिर्विद्या प्रालि कीर्तिपुर, वि.सं. २०७७।",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "भारतीयकुण्डलीविज्ञानम्",
+     "author": "मीठालाल हिमतराम ओझा",
+     "details": "वाराणसी: देवर्षि प्रकाशन, वि.सं. २०५४।",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "लघुजातकम्",
+     "author": "वराहमिहिरः",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "शीघ्रबोधः",
+     "author": "काशीनाथदैवज्ञः",
+     "details": "वाराणसी: चौखम्बा कृष्णदास अकादमी, वि.सं. २०४२।",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "गोलबोधः",
+     "author": "नयराज पन्तः",
+     "details": "काठमाडौँ: पाठ्यक्रम विकास केन्द्र, त्रि.वि., वि.सं. २०३४।",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "व्यावहारिकज्योतिषम्",
+     "author": "माधवप्रसाद पाण्डेयः",
+     "details": "पाल्पा: बाँसमाथि प्रकाशन, वि.सं. २०६३।",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "जन्मपत्रदीपकः",
+     "author": "विन्ध्येश्वरीप्रसादद्विवेदी",
+     "details": "वाराणसी: चौखम्बा संस्कृत संस्थान, वि.सं. २०५०।",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "बृहज्जातकस्य भट्टोत्पलकृतटीका",
+     "author": "भट्टोत्पलः",
+     "tag": "सन्दर्भग्रन्थः"
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "क, ख, ग, घ, ङ",
+     "type": "विवेचनात्मकाः",
+     "asked": "३",
+     "attempt": "२",
+     "formula": "२×१२",
+     "marks": "२४"
+    },
+    {
+     "group": "",
+     "type": "संक्षिप्तोत्तरापेक्षिणः",
+     "asked": "९",
+     "attempt": "६",
+     "formula": "६×७",
+     "marks": "४२"
+    },
+    {
+     "group": "",
+     "type": "व्याख्यानात्मकाः",
+     "asked": "४",
+     "attempt": "३",
+     "formula": "३×८",
+     "marks": "२४"
+    },
+    {
+     "group": "",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "formula": "१०×१",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "formula": "",
+     "marks": "१००",
+     "total": true
+    }
+   ]
+  },
+  {
+   "id": "y1-phjyo-302",
+   "title": "जातकपद्धतिभावफलञ्च",
+   "subtitle": "स्तरः — शास्त्री | वर्षः — प्रथमः | पत्रम् — द्वितीयम् | साप्ताहिकः पाठ्यभारः — ६ घण्टाः",
+   "university": "नेपाल-संस्कृत-विश्वविद्यालयः",
+   "codeBadge": "फ.ज्यो. ३०२",
+   "fullMarks": 100,
+   "passMarks": 35,
+   "theme": {
+    "primary": "#7e22ce"
+   },
+   "description": "पञ्चसु प्रकरणेषु विभक्ते पाठ्यक्रमेऽस्मिन् 'क'-प्रकरणे केशवीयजातकपद्धतिः (षड्बल-आयुर्दाय-दशासाधनम्), 'ख-ग-घ-ङ'-प्रकरणेषु भावकुतूहल-जातकालङ्काराधारितं भावफलादेशं योगफलादेशञ्च निर्धारितम् अस्ति।",
+   "evaluation": [
+    {
+     "label": "निर्माणात्मकमूल्याङ्कनम् (आन्तरिकम्)",
+     "percent": 25,
+     "color": "#a855f7"
+    },
+    {
+     "label": "निर्णयात्मकमूल्याङ्कनम् (बाह्यपरीक्षा)",
+     "percent": 75,
+     "color": "#7e22ce"
+    }
+   ],
+   "note": "आन्तरिकतालिका (पृ. १३७): उपस्थितिः ३ + शिक्षणसहभागिता ३ + कक्षाकार्यं/परियोजनाकार्यं ९ + विषयवस्तुगतं मूल्याङ्कनम् १० = २५ अङ्काः। बाह्यपरीक्षाप्रश्नपत्रम्: १०० पूर्णाङ्काः (अनुपातपद्धत्या संयोजनम्)।",
+   "units": [
+    {
+     "id": "pj302-1",
+     "numeral": "क",
+     "title": "जातकपद्धतिः — ससन्धिद्वादशभाव, षड्बल, आयुर्दाय, दशाक्रमः (२० अङ्काः)",
+     "hours": 35,
+     "color": "#7e22ce",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–४०)",
+       "items": [
+        "ससन्धिद्वादशभावसाधनम्, ग्रहदृष्टिसाधनम्, ग्रहाणामुच्चबलसाधनम्",
+        "सप्तवर्गजबलम्, युग्मायुग्मराशिनवमांशबलम्, केन्द्रादिबलम्, दिग्बलम्",
+        "कालबलम्, पक्ष-त्र्यंश-वर्षेशादिबलम्, आयनबलम्, चेष्टाबलम्, नैसर्गिकबलम्, युद्धादिबलसाधनम्",
+        "भावानां त्रिविधबलसाधनम्, चन्द्रार्कयोश्चेष्टाबलसाधनम्, इष्टकष्टसाधनम्, सप्तवर्गेष्टकष्टसाधनम्",
+        "योगजामितायुर्दाय, आश्रयगुणक, चक्रार्धहानिः, पिण्डनिसर्गजीवशर्मोक्तायुर्दाय, लग्नायुरानयनम्",
+        "अंश-पिण्ड-निसर्ग-जीवशर्मोक्तायुषां मध्ये कतमं ग्राह्यमिति विश्लेषणम्",
+        "मनुष्याणां मनुष्येतराणाञ्च परमायुःकथनम्",
+        "दशास्वरूपं शुभाशुभफलञ्च, दशाक्रमकथनम्, दशाक्रमबलम्, रिष्टकररिष्टहरबलनिर्णयः",
+        "अन्तर्दशाक्रमः, विदशा, दशाप्रवेशकालिकलग्नसाधनम्, अष्टवर्गफलस्य रूपत्वाधिकत्वकल्पनकारणम्"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj302-2",
+     "numeral": "ख",
+     "title": "कष्टयोग, सन्ततिविचार, राजयोग, स्त्रीजातक, विषकन्यादियोग (२० अङ्काः)",
+     "hours": 30,
+     "color": "#9333ea",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–६२)",
+       "items": [
+        "पितृ-मातृ-भ्रातृ-मातुल-पत्नी-भगिनीकष्टयोगाः, जातकचिह्नानि, सहजसुखविचारः",
+        "बालारिष्टविचारः, अरिष्टभङ्गविचारः, शीघ्रमृत्युयोगाः",
+        "सन्ततिभाव-सन्ततिसंख्या-सन्ततिहानि-पुत्रहानि-क्लीबयोग-त्रिंशद्वर्षात्परं पुत्रप्राप्तियोगः",
+        "विविधराजयोगाः (सार्वभौम, कीर्तिविस्तार, महाराजाधिराज, सिंहासन, एकावली, चतुश्चक्र, कुबेरतुल्य, श्रीछत्र, चन्द्रकृत, राजयोगभङ्गः)",
+        "स्त्रीजातकवैशिष्ट्यम् (सौभाग्य-दौर्भाग्य-वैधव्य-पतिव्रता-स्त्रीराजयोगाः, बालवैधव्य, त्रिंशांशफलानि)",
+        "सपरिहारविषकन्यायोगाः, वैधव्यभङ्गोपायाः"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj302-3",
+     "numeral": "ग",
+     "title": "ग्रहावस्थाः, अवस्थाविशेषेण भावफलानि, मृत्युयोगाः (३० अङ्काः)",
+     "hours": 45,
+     "color": "#6b21a8",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–१६)",
+       "items": [
+        "ग्रहाणां शयनादिद्वादशावस्थाविचारः आनयनं फलानि च",
+        "ग्रहाणां दृष्ट्यादित्रयन्तरावस्थानयनम्, क्षेपकाङ्काः",
+        "ग्रहाणां जागृतादित्रयवस्थाविचारः",
+        "ग्रहाणां दीप्तादिनवावस्थाविचारः फलानि च",
+        "ग्रहाणां बालादिपञ्चावस्थाविचारः फलानि च",
+        "ग्रहाणां प्रवासादिद्वादशावस्थानयनम्, लज्जितादिषडवस्थाविचारः",
+        "ग्रहाणामवस्थाविशेषेण भावफलानि, भावस्थग्रहाणामवस्थानुसारेण विशेषफलानि",
+        "शत्रुकृतमृत्युयोगः, तीर्थक्षेत्रे मृत्युयोगाः"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj302-4",
+     "numeral": "घ",
+     "title": "मारकग्रह, धन-दारिद्र्य, दशाफल, द्वादशभावफलानि (२० अङ्काः)",
+     "hours": 30,
+     "color": "#a855f7",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–२१)",
+       "items": [
+        "मारकग्रहविचारः, योगजायुर्निर्णयः, मृत्युकालनिर्णयः",
+        "केन्द्रेश-त्रिकोणेशसम्बन्धजन्यराजयोगाः",
+        "धनयोगाः, दारिद्र्ययोगाः, ऋणग्रस्तयोगाः",
+        "तन्वादिद्वादशभावविचारः, पञ्चमभावाधारेणानपत्यता-पुत्रप्राप्तियोगाः",
+        "दशान्तर्दशानयनम्, सूर्यादिग्रहाणां महादशाफलानि, स्वोच्च-स्वगृह-मित्रगृह-शत्रुगृहगतग्रहाणां दशाफलानि",
+        "रोगेश-अष्टमेश-व्ययेश-सप्तमेशदशाफलम्, अस्तङ्गतग्रहदशाफलम्",
+        "दशाफले चन्द्रस्य दशाधिपस्य च विशेषः प्रभावः",
+        "लग्नादिद्वादशभावेशानां संक्षिप्तफलानि, भावेशस्यावस्थानुसारेण फलविशेषः, गर्वितादिषडवस्थाफलानि"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pj302-5",
+     "numeral": "ङ",
+     "title": "शुकसूत्रनिर्दिष्टजातकफलं जातकालङ्कारयोगाश्च (१० अङ्काः)",
+     "hours": 20,
+     "color": "#581c87",
+     "groups": [
+      {
+       "heading": "पाठ्यविषयाः (१–४८)",
+       "items": [
+        "शुकसूत्रनिर्दिष्टजातकफलस्य वैशिष्ट्यम्, तन्वादिद्वादशभावफलानि",
+        "गृहप्राप्ति-वाहननाश-मूक-सन्ततिहीन-सन्तति-विलम्बेन सन्ततिकारक-व्रण-गर्भाभावयोगाः",
+        "विविधायुर्दाययोगाः, संग्रामे मृत्युयोगः, चिन्ताकारकयोगः, त्रिकोणस्थानोत्पन्नयोगः",
+        "अनिष्ट-परजात-कुष्ठि-व्रण-पङ्गु-खञ्ज-मूर्ख-बुद्धिमान्-बुद्धिहीनयोगाः",
+        "कम्पन-हृदय-पित्त-व्रणरोगकारकयोगाः, विविधस्वभाव-अपकीर्ति-कामुक-वाचाल-नेत्रविकल-विकलाङ्गयोगाः",
+        "त्रिंशद्वर्षाद्यायुर्दाय, पूर्णायुर्योग, सुखियोग, कुलप्रसिद्धयोग, राजमान्ययोग, भाग्यवान् योगः",
+        "षष्ठेशलग्नेशाभ्यामुत्पन्नस्वभावयोगः"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "केशवीयजातकपद्धतिः",
+     "author": "केशवदैवज्ञः",
+     "tag": "स्रोत/पाठ्यग्रन्थः"
+    },
+    {
+     "title": "भावकुतूहलम्",
+     "author": "जीवनाथः",
+     "tag": "स्रोत/पाठ्यग्रन्थः"
+    },
+    {
+     "title": "जातकालङ्कारः",
+     "author": "गणेशदैवज्ञः",
+     "tag": "स्रोत/पाठ्यग्रन्थः"
+    },
+    {
+     "title": "श्रीपतिजातकपद्धतिः",
+     "author": "श्रीपतिः",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "भावप्रकाशः",
+     "author": "जीवनाथमिश्रः",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "जातकसारः",
+     "author": "नृसिंहः",
+     "tag": "सहायकग्रन्थः"
+    },
+    {
+     "title": "जातकपारिजातः",
+     "author": "वैद्यनाथः",
+     "tag": "सन्दर्भग्रन्थः"
+    },
+    {
+     "title": "सारावली",
+     "author": "कल्याणवर्मा",
+     "tag": "सन्दर्भग्रन्थः"
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "क, ख, ग, घ",
+     "type": "विवेचनात्मकाः",
+     "asked": "३",
+     "attempt": "२",
+     "marks": "२४"
+    },
+    {
+     "group": "ख, ग, घ, ङ",
+     "type": "संक्षिप्तोत्तरापेक्षिणः",
+     "asked": "९",
+     "attempt": "६",
+     "marks": "४२"
+    },
+    {
+     "group": "ख, ग, घ, ङ",
+     "type": "व्याख्यानात्मकाः",
+     "asked": "४",
+     "attempt": "३",
+     "marks": "२४"
+    },
+    {
+     "group": "क, ख, ग, घ, ङ",
+     "type": "वस्तुगताः",
+     "asked": "१०",
+     "attempt": "१०",
+     "marks": "१०"
+    },
+    {
+     "group": "",
+     "type": "योगः",
+     "asked": "२६",
+     "attempt": "२१",
+     "marks": "१००",
+     "total": true
+    }
+   ]
+  }
+ ],
+ "account": [
+  {
+   "id": "y1-eco-301",
+   "title": "Microeconomics",
+   "subtitle": "Level: Bachelor (Shastree) | Year: 1st Year | Paper: First | Weekly: 6 hrs",
+   "university": "Nepal Sanskrit University",
+   "codeBadge": "Eco. 301",
+   "fullMarks": 100,
+   "passMarks": 35,
+   "theme": {
+    "primary": "#047857"
+   },
+   "description": "Microeconomics studies the economic behaviour of individuals and firms, different types of market organization, and how individuals and firms interact with the government. It covers core principles, tools of analysis, and real-world applications.",
+   "evaluation": [
+    {
+     "label": "MCQ (10 × 1)",
+     "percent": 10,
+     "color": "#10b981"
+    },
+    {
+     "label": "Short Answer (10/13 × 3)",
+     "percent": 30,
+     "color": "#059669"
+    },
+    {
+     "label": "Long Answer (10/13 × 6)",
+     "percent": 60,
+     "color": "#047857"
+    }
+   ],
+   "units": [
+    {
+     "id": "eco301-1",
+     "numeral": "I",
+     "title": "Introduction (10 Marks)",
+     "hours": 16,
+     "color": "#047857",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Basic problems of the economy",
+        "Microeconomics: meaning, types (static, comparative static and dynamic)",
+        "Goals of microeconomics analysis: efficiency and equity",
+        "Microeconomic models: concepts and assumptions",
+        "Differences between microeconomics and macroeconomics"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-2",
+     "numeral": "II",
+     "title": "Theory of Demand and Supply (10 Marks)",
+     "hours": 16,
+     "color": "#059669",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Demand: demand function, law of demand, movement and shift in the demand curve, determinants of demand",
+        "Supply function, law of supply, movement and shift in supply curves, determinants of supply",
+        "Elasticity of demand and supply, types and their measurement",
+        "Interaction between demand and supply curves (equilibrium)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-3",
+     "numeral": "III",
+     "title": "Consumer's Behaviour (10 Marks)",
+     "hours": 16,
+     "color": "#0d9488",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Cardinal utility analysis: consumer's equilibrium and criticisms",
+        "Ordinal utility analysis: indifference curves (meaning, properties, marginal rate of substitution, consumer's equilibrium)",
+        "Income, substitution and price effects",
+        "Decomposition of price effects into income and substitution effects (Hicksian and Slutskian approaches)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-4",
+     "numeral": "IV",
+     "title": "Theory of the Firm (10 Marks)",
+     "hours": 16,
+     "color": "#0f766e",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Production function: concept, law of variable proportion, laws of returns to scale",
+        "Isoquants, isocost curve, marginal rate of technical substitution, elasticity of substitution",
+        "Product transformation curve, firm's equilibrium",
+        "Cobb-Douglas production function and its properties"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-5",
+     "numeral": "V",
+     "title": "Cost and Revenue (10 Marks)",
+     "hours": 16,
+     "color": "#115e59",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Concept of cost: money and real cost, fixed and variable cost, explicit and implicit cost, opportunity cost",
+        "Short-run and long-run cost curves: total, average and marginal cost curves and their relationship",
+        "Revenue: concept, types, relationship between TR, AR, and MR in competitive and imperfect markets"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-6",
+     "numeral": "VI",
+     "title": "Price and Output Determination under Competitive Market (10 Marks)",
+     "hours": 16,
+     "color": "#15803d",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Perfect competition: concepts and features",
+        "Equilibrium in the short and long run (firm and industry equilibrium)",
+        "Supply curve of a firm and industry in the short and long run"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-7",
+     "numeral": "VII",
+     "title": "Price and Output Determination under Imperfect Competition (10 Marks)",
+     "hours": 16,
+     "color": "#166534",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Monopoly: concept, features, price and output determination, comparison with competitive market",
+        "Markup pricing, price discrimination and its types, welfare cost of monopoly, multi-plant and bilateral monopoly",
+        "Monopolistic competition: concept, features, short-run & long-run equilibrium, comparison with monopoly and perfect competition, role of advertisements",
+        "Duopoly and oligopoly markets (basic features)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-8",
+     "numeral": "VIII",
+     "title": "Employment and Pricing of Inputs (10 Marks)",
+     "hours": 16,
+     "color": "#047857",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Demand curve for single and several variable inputs in a competitive market",
+        "Input supply, equilibrium price of factors and employment",
+        "Effect of minimum wage laws on unemployment and determinants of employment",
+        "Demand and supply of inputs under monopoly and monopsony markets; minimum wage laws and trade union"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-9",
+     "numeral": "IX",
+     "title": "Factor Pricing (10 Marks)",
+     "hours": 16,
+     "color": "#065f46",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Rent: modern theory of rent",
+        "Wage: marginal productivity theory, wage differentials and its causes, work-ledger of the worker",
+        "Interest: loanable fund theory and liquidity preference theory of interest",
+        "Profit: dynamic and innovation theory"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco301-10",
+     "numeral": "X",
+     "title": "Welfare Economics (10 Marks)",
+     "hours": 16,
+     "color": "#064e3b",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Efficiency in production, consumption and product mix",
+        "Concept of social welfare",
+        "Compensation criteria",
+        "Social welfare function"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "Modern Microeconomics",
+     "author": "Koutsoyiannis, A.",
+     "details": "Macmillan Press (1979).",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Modern Economic Theory",
+     "author": "Dewett, K.K.",
+     "details": "Shyam Lal Charitable Trust, New Delhi (1993).",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Price Theory and Its Uses",
+     "author": "Watson, D.S. & Getz, M.",
+     "details": "A.I.T.B.S., New Delhi (1996).",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Microeconomics",
+     "author": "Dhungana / Dongle Dinanath (2076)",
+     "details": "Pinnacle Publication.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Principles of Economics",
+     "author": "Lipsey, R.G. & Chrystal, K.A. (1999)",
+     "details": "Oxford University Press.",
+     "tag": "Reference"
+    },
+    {
+     "title": "Principles of Economics",
+     "author": "Mankiw, N.G. (1998)",
+     "details": "The Dryden Press.",
+     "tag": "Reference"
+    },
+    {
+     "title": "Economics: Principles, Problems and Policies",
+     "author": "McConnell, C.R. & Brue, S. (2002)",
+     "details": "McGraw Hill.",
+     "tag": "Reference"
+    },
+    {
+     "title": "Microeconomics (7th ed.)",
+     "author": "Pindyck, R., Daniel, L. & Mehta, P.L. (2012)",
+     "details": "Pearson Prentice Hall.",
+     "tag": "Reference"
+    },
+    {
+     "title": "Managerial Economics in a Global Economy",
+     "author": "Salvatore, Dominick (2004)",
+     "details": "Irwin: McGraw Hill.",
+     "tag": "Reference"
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "MCQ",
+     "type": "Multiple Choice Questions (all units)",
+     "asked": "10",
+     "attempt": "10",
+     "formula": "10×1",
+     "marks": "10"
+    },
+    {
+     "group": "Short",
+     "type": "Short answer questions (all units)",
+     "asked": "13",
+     "attempt": "10",
+     "formula": "10×3",
+     "marks": "30"
+    },
+    {
+     "group": "Long",
+     "type": "Long answer questions (all units)",
+     "asked": "13",
+     "attempt": "10",
+     "formula": "10×6",
+     "marks": "60"
+    },
+    {
+     "group": "",
+     "type": "Total",
+     "asked": "36",
+     "attempt": "30",
+     "formula": "",
+     "marks": "100",
+     "total": true
+    }
+   ]
+  },
+  {
+   "id": "y1-eco-302",
+   "title": "Mathematics and Statistics for Economics",
+   "subtitle": "Level: Bachelor (Shastree) | Year: 1st Year | Paper: Second | Weekly: 6 hrs",
+   "university": "Nepal Sanskrit University",
+   "codeBadge": "Eco. 302",
+   "fullMarks": 100,
+   "passMarks": 35,
+   "theme": {
+    "primary": "#065f46"
+   },
+   "description": "Designed to acquaint Shastree 1st Year Economics students with the basic knowledge of Mathematics and Statistics required for economic analysis: fundamentals, differentiation, integration, linear algebra, central tendency, probability, correlation/regression, time series, index numbers, and official statistics.",
+   "evaluation": [
+    {
+     "label": "Section A: Units 1–2 (Mathematics)",
+     "percent": 25,
+     "color": "#047857"
+    },
+    {
+     "label": "Section B: Units 3–4 (Mathematics)",
+     "percent": 25,
+     "color": "#059669"
+    },
+    {
+     "label": "Section C: Units 5, 6 & 10 (Statistics)",
+     "percent": 25,
+     "color": "#0d9488"
+    },
+    {
+     "label": "Section D: Units 7, 8 & 9 (Statistics)",
+     "percent": 25,
+     "color": "#0f766e"
+    }
+   ],
+   "units": [
+    {
+     "id": "eco302-1",
+     "numeral": "I",
+     "title": "Review of Fundamentals (Group A: Math)",
+     "hours": 20,
+     "color": "#047857",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Sets and Vectors",
+        "Real Number System",
+        "Relation and Functions",
+        "Limit and Continuity",
+        "Logarithms",
+        "Permutation and Combination"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-2",
+     "numeral": "II",
+     "title": "Differentiation (Group A: Math)",
+     "hours": 20,
+     "color": "#059669",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Rules of differentiation (single variable) and higher order derivatives",
+        "Partial derivatives, total differentials, and total derivatives (two or more variables)",
+        "Homogeneous function and Euler's Theorem",
+        "Maxima and Minima of a function with one and two variables",
+        "Economic applications: marginal utility, marginal revenue, marginal cost, elasticity, partial elasticity, revenue and profit maximization"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-3",
+     "numeral": "III",
+     "title": "Integration and Dynamic Analysis (Group A: Math)",
+     "hours": 20,
+     "color": "#0d9488",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Indefinite integrals: nature, basic rules, operations, substitution",
+        "Definite integrals and definite integral as an area under the curve",
+        "Economic applications: TR, TU, TC from MR, MU, MC; Consumer's and Producer's Surplus",
+        "First order difference and differential equation with constant coefficient and constant term"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-4",
+     "numeral": "IV",
+     "title": "Linear Algebra (Group A: Math)",
+     "hours": 20,
+     "color": "#0f766e",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Matrices: meaning, types, addition, subtraction, multiplication, transpose",
+        "Determinants: meaning and properties",
+        "Rank of a matrix and inverse of a matrix",
+        "Solution of linear equation system up to 3 variables and Cramer's Rule"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-5",
+     "numeral": "V",
+     "title": "Central Tendency & Measures of Dispersion (Group B: Statistics)",
+     "hours": 10,
+     "color": "#115e59",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Central tendency: Arithmetic Mean, Median, Mode, Harmonic Mean, Geometric Mean, Weighted Mean",
+        "Dispersion: Range, Quartile Deviation, Mean Deviation, Standard Deviation, Variance, Coefficient of Variation",
+        "Lorenz Curve and Gini-coefficient",
+        "Concept of moments, skewness, kurtosis and their measurement using moments"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-6",
+     "numeral": "VI",
+     "title": "Probability and Probability Distribution (Group B: Statistics)",
+     "hours": 20,
+     "color": "#15803d",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Concept of probability, addition and multiplication theorems, conditional probability, Bayes' Theorem",
+        "Random variable: expected value, discrete probability distribution, continuous density function, mean and variance",
+        "Binomial and Normal probability distributions"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-7",
+     "numeral": "VII",
+     "title": "Correlation and Regression Analysis (Group B: Statistics)",
+     "hours": 20,
+     "color": "#166534",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Correlation and causation; types (positive, negative, partial, multiple)",
+        "Scatter diagram, Karl Pearson's coefficient of correlation, Spearman's rank correlation, bivariate frequency table",
+        "Regression: meaning, difference from correlation, simple linear regression model, least square method, two lines of regression (Y on X and X on Y)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-8",
+     "numeral": "VIII",
+     "title": "Analysis of Time Series (Group B: Statistics)",
+     "hours": 10,
+     "color": "#047857",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Meaning, importance, and components of time series",
+        "Measurements of trend: graphic, semi-average, moving-average, and least square methods"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-9",
+     "numeral": "IX",
+     "title": "Index Numbers (Group B: Statistics)",
+     "hours": 10,
+     "color": "#065f46",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Meaning, characteristics, importance, uses, and classification",
+        "Types: Price, Quantity, and Value Index Numbers",
+        "Special indices: Cost of Living Index, Wholesale Price Index, Consumer Price Index",
+        "Properties of good index numbers and problems in construction"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eco302-10",
+     "numeral": "X",
+     "title": "Official Statistics and Computer Applications (Group B: Statistics)",
+     "hours": 10,
+     "color": "#064e3b",
+     "groups": [
+      {
+       "heading": "Topics",
+       "items": [
+        "Official statistics and publications from Ministry of Finance, Nepal Rashtra Bank, National Planning Commission, Central Bureau of Statistics",
+        "Use of computers: data tabulation and graphic presentation (interpreting published data using MS-Excel)"
+       ]
+      }
+     ]
+    }
+   ],
+   "prescribedTexts": [
+    {
+     "title": "Mathematics and Statistics for Economics (11th ed.)",
+     "author": "Chaudhary, A.K. (2076)",
+     "details": "Kathmandu: Bhundipuran Prakashan.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Fundamental Methods of Mathematical Economics (4th ed.)",
+     "author": "Chiang, A. & Wainwright, K. (2005)",
+     "details": "New York: McGraw Hill.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Mathematics for Economics (3rd ed.)",
+     "author": "Hoy, M. et al. (2011)",
+     "details": "Massachusetts: MIT Press.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Basic Statistics for Business and Economics (5th ed.)",
+     "author": "Lind, D.A., Marchal, W.G. & Wathen, S.A. (2006)",
+     "details": "New York: McGraw Hill.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Mathematics and Statistics for Economics",
+     "author": "Monga, G. (2002)",
+     "details": "Noida: Vikas Publishing House.",
+     "tag": "Textbook"
+    },
+    {
+     "title": "Statistical Methods (43rd ed.)",
+     "author": "Gupta, S. (2014)",
+     "details": "New Delhi: Sultan Chand and Sons.",
+     "tag": "Reference"
+    },
+    {
+     "title": "Fundamentals of Mathematical Statistics (10th ed.)",
+     "author": "Gupta, S. & Kapoor, V. (2000)",
+     "details": "New Delhi: Sultan Chand and Sons.",
+     "tag": "Reference"
+    },
+    {
+     "title": "Statistics for Economics & Mathematics for Economics",
+     "author": "Pant, G.D., Kafle, B.R., Parajuli, K.K. & Devkota, N.M. (2067)",
+     "details": "Kathmandu: ABC Prakashan.",
+     "tag": "Reference"
+    }
+   ],
+   "externalEval": [
+    {
+     "group": "A",
+     "type": "Long Question (essay type)",
+     "asked": "3",
+     "attempt": "2",
+     "formula": "2×15",
+     "marks": "30"
+    },
+    {
+     "group": "B",
+     "type": "Short Question",
+     "asked": "6",
+     "attempt": "4",
+     "formula": "4×10",
+     "marks": "40"
+    },
+    {
+     "group": "C",
+     "type": "Descriptive Question",
+     "asked": "3",
+     "attempt": "2",
+     "formula": "2×10",
+     "marks": "20"
+    },
+    {
+     "group": "D",
+     "type": "Objective Question",
+     "asked": "10",
+     "attempt": "10",
+     "formula": "10×1",
+     "marks": "10"
+    },
+    {
+     "group": "",
+     "type": "Total",
+     "asked": "22",
+     "attempt": "18",
+     "formula": "",
+     "marks": "100",
+     "total": true
+    }
+   ]
+  }
+ ]
+}
