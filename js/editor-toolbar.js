@@ -388,8 +388,7 @@ window.mdApplyColor = mdApplyColor;
    फन्ट छान्ने — पूरा-स्क्रिन editor मा लेख्दा (टाइप गर्ने अनुभव मात्र बदल्छ)
    ════════════════════════════════════ */
 const MD_FONTS = [
-  { key: 'siddhanta', label: 'सिद्धान्त (Default)', css: "'Siddhanta','Chakra Petch','Noto Serif Devanagari',serif" },
-  { key: 'eczar',      label: 'Eczar (हिन्दी / देवनागरी)', css: "'Eczar','Martel','Noto Serif Devanagari',serif" },
+  { key: 'eczar',      label: 'Eczar (Default)', css: "'Eczar','Martel','Noto Serif Devanagari',serif" },
   { key: 'khand',      label: 'Khand Nepali',        css: "'Khand','Noto Serif Devanagari',sans-serif" },
   { key: 'gotu',       label: 'Gotu Nepali',         css: "'Gotu','Noto Serif Devanagari',sans-serif" },
   { key: 'notoserif',  label: 'Noto Serif',          css: "'Noto Serif Devanagari',serif" },
@@ -400,10 +399,11 @@ const MD_FONTS = [
 
 /* फन्ट key बाट CSS font-family value निकाल्ने — content render गर्दा (renderMd सँगै) प्रयोग हुन्छ */
 function fontCssFor(key) {
+  if (key === 'siddhanta') key = 'eczar';   // पुरानो सेभ गरिएको मान
   const f = MD_FONTS.find(x => x.key === key);
   if (f) return f.css;
   // डाउनलोड गरी थपिएको फन्ट (cf_...) — registry लोड हुन अगावै पनि सही family नाम पाइन्छ
-  if (/^cf_[a-z0-9_]+$/.test(key || '')) return `'CF_${key}','Siddhanta','Noto Serif Devanagari',serif`;
+  if (/^cf_[a-z0-9_]+$/.test(key || '')) return `'CF_${key}','Eczar','Noto Serif Devanagari',serif`;
   return '';
 }
 window.fontCssFor = fontCssFor;
@@ -594,7 +594,7 @@ async function _cfAll() {
 }
 function _cfAddToList(key, label, extra) {
   if (MD_FONTS.some(f => f.key === key)) return;
-  MD_FONTS.push(Object.assign({ key, label, css: `'CF_${key}','Siddhanta','Noto Serif Devanagari',serif`, custom: true }, extra || {}));
+  MD_FONTS.push(Object.assign({ key, label, css: `'CF_${key}','Eczar','Noto Serif Devanagari',serif`, custom: true }, extra || {}));
 }
 async function _cfRegisterBuffer(key, buf) {
   const ff = new FontFace('CF_' + key, buf);
@@ -644,7 +644,7 @@ function mdToggleFontPicker(id, btnEl) {
   if (!pop) { pop = document.createElement('div'); pop.id = 'fontPicker'; pop.className = 'color-popover font-popover'; document.body.appendChild(pop); }
   pop.dataset.ta = id;
   const ta = _mdTa(id);
-  const cur = (ta && ta.dataset.fontKey) || 'siddhanta';
+  const cur = (ta && ta.dataset.fontKey !== 'siddhanta' && ta.dataset.fontKey) || 'eczar';
   pop.innerHTML = '<div class="color-popover-title">Aa फन्ट छान्नुस्</div><div class="font-list">' +
     MD_FONTS.map(f => `<button type="button" class="font-opt-btn ${f.key === cur ? 'active' : ''}" style="font-family:${f.css}" onmousedown="event.preventDefault()" onclick="mdApplyFont('${f.key}')">${_cfEsc(f.label)}${f.custom ? (f.shared ? ' ☁️' : ' 📱') : ''}</button>`).join('') +
     '</div><button type="button" class="font-add-btn" onmousedown="event.preventDefault()" onclick="mdAddFont()">➕ आफ्नो फन्ट थप्नुस् (डाउनलोड गरेको)</button>';

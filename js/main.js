@@ -266,9 +266,9 @@ function applyFontSize(sz, save=true) {
    FONT SYSTEM — Noto Serif Devanagari मात्र
    ════════════════════════════════════ */
 function applyFont() {
-  // नेपाली/देवनागरी टेक्स्ट Siddhanta मा, अङ्ग्रेजी टेक्स्ट Chakra Petch मा — auto per-character
-  document.documentElement.style.setProperty('--font', "'Siddhanta', 'Chakra Petch', 'Noto Serif Devanagari', serif");
-  document.documentElement.style.setProperty('--font-s', "'Siddhanta', 'Chakra Petch', 'Noto Serif Devanagari', serif");
+  // नेपाली/देवनागरी टेक्स्ट Eczar मा, अङ्ग्रेजी टेक्स्ट Chakra Petch मा — auto per-character
+  document.documentElement.style.setProperty('--font', "'Chakra Petch', 'Eczar', 'Noto Serif Devanagari', serif");
+  document.documentElement.style.setProperty('--font-s', "'Chakra Petch', 'Eczar', 'Noto Serif Devanagari', serif");
 }
 window.applyFont = applyFont;
 
@@ -578,7 +578,8 @@ function applyLanguage(lang) {
   if (!I18N[lang]) lang = 'ne';
   App.lang = lang;
   localStorage.setItem('sp_lang', lang);
-  document.documentElement.lang = (lang === 'en') ? 'en' : (lang === 'sa' ? 'sa' : 'ne');
+  // देवनागरीमा Eczar को हिन्दी अक्षर-रूप देखाउन 'hi'
+  document.documentElement.lang = (lang === 'en') ? 'en' : 'hi';
 
   const dict = I18N[lang];
   document.querySelectorAll('[data-i18n]').forEach(el => {

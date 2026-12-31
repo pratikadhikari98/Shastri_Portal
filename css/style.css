@@ -4,15 +4,17 @@
    ================================================ */
 
 
-/* सिद्धान्त फन्ट — नेपाली/देवनागरी टेक्स्टको लागि (unicode-range ले Latin अक्षरलाई यहाँ नआउने बनाउँछ,
-   त्यसैले तिनीहरू स्वतः तलको Chakra Petch मा जान्छन्) */
-@font-face {
-  font-family: 'Siddhanta';
-  src: url('../fonts/Siddhanta.woff') format('woff'), url('../fonts/Siddhanta.ttf') format('truetype');
-  unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+A8E0-A8FF;
-  font-weight: 400;
-  font-display: swap;
-}
+/* Eczar — पुरै एपको देवनागरी फन्ट (अफलाइनमा पनि चल्ने गरी आफ्नै fonts/ मा) */
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-devanagari-400.woff2') format('woff2'); font-weight:400; font-display:swap; unicode-range:U+20, U+A0, U+900-94D, U+94F-977, U+979-97F, U+200C-200D, U+2044, U+20B9, U+25CC, U+A8FB; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-latin-400.woff2') format('woff2'); font-weight:400; font-display:swap; unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-devanagari-500.woff2') format('woff2'); font-weight:500; font-display:swap; unicode-range:U+20, U+A0, U+900-94D, U+94F-977, U+979-97F, U+200C-200D, U+2044, U+20B9, U+25CC, U+A8FB; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-latin-500.woff2') format('woff2'); font-weight:500; font-display:swap; unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-devanagari-600.woff2') format('woff2'); font-weight:600; font-display:swap; unicode-range:U+20, U+A0, U+900-94D, U+94F-977, U+979-97F, U+200C-200D, U+2044, U+20B9, U+25CC, U+A8FB; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-latin-600.woff2') format('woff2'); font-weight:600; font-display:swap; unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-devanagari-700.woff2') format('woff2'); font-weight:700; font-display:swap; unicode-range:U+20, U+A0, U+900-94D, U+94F-977, U+979-97F, U+200C-200D, U+2044, U+20B9, U+25CC, U+A8FB; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-latin-700.woff2') format('woff2'); font-weight:700; font-display:swap; unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-devanagari-800.woff2') format('woff2'); font-weight:800; font-display:swap; unicode-range:U+20, U+A0, U+900-94D, U+94F-977, U+979-97F, U+200C-200D, U+2044, U+20B9, U+25CC, U+A8FB; }
+@font-face { font-family:'Eczar'; src:url('../fonts/Eczar-latin-800.woff2') format('woff2'); font-weight:800; font-display:swap; unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215; }
 
 /* ═══════════════════════════════════════
    THEME DEFINITIONS
@@ -503,8 +505,8 @@
   --t-fast: 0.18s;
   --t:      0.30s;
   --t-slow: 0.50s;
-  --font:   'Siddhanta', 'Chakra Petch', 'Noto Serif Devanagari', serif;
-  --font-s: 'Siddhanta', 'Chakra Petch', 'Noto Serif Devanagari', serif;
+  --font:   'Chakra Petch', 'Eczar', 'Noto Serif Devanagari', serif;
+  --font-s: 'Chakra Petch', 'Eczar', 'Noto Serif Devanagari', serif;
 }
 
 /* ═══════════════════════════════════
@@ -2627,12 +2629,12 @@ html.borders-on.bd-grad-on .logo-ico {
 .tr-bar { position: fixed; z-index: 600; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; padding: 7px 9px; max-width: calc(100vw - 16px); box-sizing: border-box;
   background: var(--bg); border: 1px solid var(--divider); border-radius: 16px; box-shadow: 0 8px 24px var(--shadow-lg, rgba(0,0,0,.25)); }
 .tr-bar[hidden] { display: none; }
-.tr-bar .neu-btn { --neu-r: 14px; width: 36px; height: 36px; font-family: 'Siddhanta', var(--font); font-size: 1.05rem; font-weight: 700; flex-shrink: 0; }   /* हल्का राउन्ड कुना भएको चतुर्भुज, सिद्धान्त फन्ट */
+.tr-bar .neu-btn { --neu-r: 14px; width: 36px; height: 36px; font-family: 'Eczar', var(--font); font-size: 1.05rem; font-weight: 700; flex-shrink: 0; }   /* हल्का राउन्ड कुना भएको चतुर्भुज, सिद्धान्त फन्ट */
 .tr-grip { width: 14px; min-height: 30px; align-self: stretch; flex-shrink: 0; cursor: grab; touch-action: none; opacity: .75;
   background: radial-gradient(circle, var(--text-3) 1.5px, transparent 1.8px) 0 0 / 7px 8px; }
 .tr-grip:active { cursor: grabbing; }
 .tr-sep { width: 1px; align-self: stretch; background: var(--divider); margin: 2px 0; }
-.tr-ico-fc { font-family: 'Siddhanta', var(--font); border-bottom: 3px solid #F44336; line-height: 1.15; padding: 0 1px; }
+.tr-ico-fc { font-family: 'Eczar', var(--font); border-bottom: 3px solid #F44336; line-height: 1.15; padding: 0 1px; }
 .tr-ico-hl { background: #FDD83599; border-radius: 3px; padding: 0 4px; line-height: 1.2; }
 .tr-sw { width: 28px; height: 28px; border-radius: 8px; padding: 0; cursor: pointer; flex-shrink: 0; border: 2px solid var(--surface-opaque, #fff);
   box-shadow: 0 0 0 1px var(--divider), 0 2px 5px var(--shadow); -webkit-tap-highlight-color: transparent; }
@@ -2654,7 +2656,7 @@ html.borders-on.bd-grad-on .logo-ico {
 .tr-out-h { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
 .tr-out-t { flex: 1; font-size: 0.72rem; font-weight: 700; color: var(--text-3); }
 .tr-out-h .neu-btn { width: 30px; height: 30px; font-size: 0.85rem; }
-.tr-out-b { max-height: 32vh; overflow: auto; font-family: 'Siddhanta', var(--font); font-size: 0.95rem; line-height: 1.8; color: var(--text-1);
+.tr-out-b { max-height: 32vh; overflow: auto; font-family: 'Eczar', var(--font); font-size: 0.95rem; line-height: 1.8; color: var(--text-1);
   white-space: pre-wrap; word-break: break-word; -webkit-overflow-scrolling: touch; }
 .tr-out-b.loading { color: var(--text-3); }
 .tr-out-b.err { color: #E0245E; }

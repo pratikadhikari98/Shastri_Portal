@@ -13,7 +13,7 @@
             "author": "",
             "cover": "",
             "description": "12345678",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -24,7 +24,7 @@
             "author": "द्वितीय पत्र",
             "cover": "images/year1/jyo1.jpg",
             "description": "प्रथम वर्षको ज्योतिष शास्त्र",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -42,7 +42,7 @@
             "author": "प्रथम पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -51,7 +51,7 @@
             "author": "द्वितीय  पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -62,7 +62,7 @@
             "author": "DC bhusal",
             "cover": "images/year1/eng1.jpg",
             "description": "First year English literature",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -71,7 +71,7 @@
             "author": "DC Bhusal",
             "cover": "images/year1/eng2.jpg",
             "description": "First year English literature",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -89,7 +89,7 @@
             "author": "अनिवार्य नेपाली • प्रथम पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -98,7 +98,7 @@
             "author": "अनिवार्य नेपाली • प्रथम पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -107,7 +107,7 @@
             "author": "अनिवार्य नेपाली • प्रथम पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -116,7 +116,7 @@
             "author": "अनिवार्य नेपाली • प्रथम पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -125,7 +125,7 @@
             "author": "ऐ.ख प्रथम पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -147,7 +147,7 @@
             "author": "तृतीय पत्र",
             "cover": "",
             "description": "द्वितीय वर्षको ज्योतिष शास्त्र",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -156,7 +156,7 @@
             "author": "तृतीय पत्र",
             "cover": "",
             "description": "द्वितीय वर्षको ज्योतिष शास्त्र",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -165,7 +165,7 @@
             "author": "तृतीय पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -174,7 +174,7 @@
             "author": "चतुर्थ पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -183,7 +183,7 @@
             "author": "चतुर्थ पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -194,7 +194,7 @@
             "author": "तृतीय पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -203,7 +203,7 @@
             "author": "चतुर्थ पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -222,12 +222,12 @@
             "author": "बाणभट्टः",
             "cover": "images/year2/san1.jpg",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
             "author": "भवभूति",
-            "font": "siddhanta",
+            "font": "eczar",
             "title": "उत्तररामचरितः",
             "pdf": "",
             "description": "द्वितीय वर्षको संस्कृत साहित्य",
@@ -240,7 +240,7 @@
             "author": "",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -250,7 +250,7 @@
             "author": "Author Name",
             "id": "eng2_1",
             "description": "Second year English literature",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": "",
             "cover": "images/year2/eng1.jpg"
           },
@@ -260,7 +260,7 @@
             "author": "DC Bhusal",
             "cover": "images/year2/eng2.jpg",
             "description": "Second year English literature",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -269,7 +269,7 @@
             "author": "DC Bhusal",
             "cover": "images/year2/eng3.jpg",
             "description": "Second year English literature",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -280,7 +280,7 @@
             "author": "तृतीय पत्र",
             "cover": "images/year2/vya1.jpg",
             "description": "द्वितीय वर्षको व्याकरण",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -289,7 +289,7 @@
             "author": "तृतीय पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -298,7 +298,7 @@
             "author": "चतुर्थ पत्र",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],
@@ -335,7 +335,7 @@
             "author": "",
             "cover": "images/year3/vya2.jpg",
             "description": "तृतीय वर्षको व्याकरण",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           },
           {
@@ -344,7 +344,7 @@
             "author": "भट्टोजिदीक्षित",
             "cover": "",
             "description": "",
-            "font": "siddhanta",
+            "font": "eczar",
             "pdf": ""
           }
         ],

@@ -346,7 +346,7 @@ window.handleBookCoverChange = handleBookCoverChange;
    ════════════════════════════════════ */
 const cleanPost = (p) => {
   const o = { title: p.title || '', content: p.content || '', date: p.date || '', category: p.category || '', image: p.image || '' };
-  if (p.font && p.font !== 'siddhanta') o.font = p.font;
+  if (p.font && p.font !== 'siddhanta' && p.font !== 'eczar') o.font = p.font;
   if (p.authorName) o.authorName = p.authorName;
   return o;
 };
@@ -367,7 +367,7 @@ function openNoticeForm(notice = null, target = 'notices', idx = null) {
   document.getElementById('noticeFormImage').value    = notice?.image    || '';
   document.getElementById('noticeFormAuthor').value   = notice?.authorName || '';
   document.getElementById('noticeFormAuthorGroup').style.display = target === 'feed' ? 'block' : 'none';
-  document.getElementById('noticeFormContent').dataset.fontKey = notice?.font || 'siddhanta';
+  document.getElementById('noticeFormContent').dataset.fontKey = notice?.font || 'eczar';
   const prevWrap = document.getElementById('noticeImgPreviewWrap');
   const prevImg  = document.getElementById('noticeImgPreview');
   const pickBtn  = document.getElementById('noticeImgPickBtn');
@@ -393,7 +393,7 @@ function collectNoticeForm() {
     date:     document.getElementById('noticeFormDate').value.trim(),
     category: document.getElementById('noticeFormCategory').value.trim(),
     image:    document.getElementById('noticeFormImage').value.trim(),
-    font:     contentEl.dataset.fontKey || 'siddhanta',
+    font:     contentEl.dataset.fontKey || 'eczar',
   };
   if (isFeed) { const a = document.getElementById('noticeFormAuthor').value.trim(); if (a) data.authorName = a; }
   if (!data.title || !data.content) { toast('⚠️ शीर्षक र विवरण आवश्यक छ'); return null; }
@@ -601,7 +601,7 @@ function adminBookAddNew() {
   document.getElementById('bookFormAuthor').value = '';
   document.getElementById('bookFormCover').value  = '';
   document.getElementById('bookFormDesc').value   = '';
-  document.getElementById('bookFormDesc').dataset.fontKey = 'siddhanta';
+  document.getElementById('bookFormDesc').dataset.fontKey = 'eczar';
   document.getElementById('bookFormPdf').value    = '';
   _bookFormCoverReset('');
   document.getElementById('bookFormHeading').textContent = '➕ नयाँ किताब';
@@ -619,7 +619,7 @@ function adminBookEdit(idx) {
   document.getElementById('bookFormAuthor').value = b.author || '';
   document.getElementById('bookFormCover').value  = b.cover || '';
   document.getElementById('bookFormDesc').value   = b.description || '';
-  document.getElementById('bookFormDesc').dataset.fontKey = b.font || 'siddhanta';
+  document.getElementById('bookFormDesc').dataset.fontKey = b.font || 'eczar';
   document.getElementById('bookFormPdf').value    = b.pdf || '';
   _bookFormCoverReset(b.cover || '');
   document.getElementById('bookFormHeading').textContent = '✏️ किताब सम्पादन';
@@ -634,7 +634,7 @@ function collectBookForm() {
     author: document.getElementById('bookFormAuthor').value.trim(),
     cover:  document.getElementById('bookFormCover').value.trim(),
     description: descEl.value.trim(),
-    font:   descEl.dataset.fontKey || 'siddhanta',
+    font:   descEl.dataset.fontKey || 'eczar',
     pdf:    document.getElementById('bookFormPdf').value.trim()
   };
   if (!v.title) { toast('⚠️ शीर्षक आवश्यक छ'); return null; }

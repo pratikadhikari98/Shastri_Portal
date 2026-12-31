@@ -92,14 +92,14 @@ $('b2').onclick = async () => {
       if (p.image && p.image.startsWith('data:')) { p.image = await GH.uploadImage(p.image); log('  🖼 फोटो अपलोड: ' + p.image); }
       return p;
     };
-    const clean = p => { const o = { title: p.title || '', content: p.content || '', date: p.date || '', category: p.category || '', image: p.image || '' }; if (p.font && p.font !== 'siddhanta') o.font = p.font; if (p.authorName) o.authorName = p.authorName; return o; };
+    const clean = p => { const o = { title: p.title || '', content: p.content || '', date: p.date || '', category: p.category || '', image: p.image || '' }; if (p.font && p.font !== 'eczar') o.font = p.font; if (p.authorName) o.authorName = p.authorName; return o; };
 
     if (pulled.books) { await GH.writeJson('data/books.json', { years: pulled.books }, 'Migrate books from Firebase'); log('✅ data/books.json'); }
     if (pulled.subjects) { await GH.writeJson('data/subjects.json', pulled.subjects, 'Migrate subjects from Firebase'); log('✅ data/subjects.json'); }
     if (pulled.news.length) { const l = []; for (const p of pulled.news) l.push(clean(await img(p))); await GH.writeJson('data/news.json', l, 'Migrate notices from Firebase'); log('✅ data/news.json'); }
     if (pulled.feed.length) { const l = []; for (const p of pulled.feed) l.push(clean(await img(p))); await GH.writeJson('data/feed.json', l, 'Migrate feed from Firebase'); log('✅ data/feed.json'); }
     for (const [id, items] of Object.entries(pulled.chapters)) {
-      const l = items.map(c => ({ title: c.title || '', content: c.content || '', font: c.font || 'siddhanta' }));
+      const l = items.map(c => ({ title: c.title || '', content: c.content || '', font: c.font || 'eczar' }));
       await GH.writeJson(`data/chapters/${id}.json`, l, 'Migrate chapters: ' + id); log(`✅ data/chapters/${id}.json (${l.length})`);
     }
     GH.clearToken();
