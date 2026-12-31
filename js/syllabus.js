@@ -4,7 +4,7 @@
    ================================================ */
 'use strict';
 
-const SYLLABUS_YEARS = [];
+const SYLLABUS_YEARS = [1];
 const sylCache = {};
 let sylView = { paper: null, tab: 'units' };
 const sylEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -74,7 +74,13 @@ async function openSyllabus(yearId, key, i) {
 const sylSec = (h, body) => body ? `<div class="syl-sec"><h4>${h}</h4>${body}</div>` : '';
 const sylList = a => a && a.length ? `<ul>${a.map(x => `<li>${sylEsc(x)}</li>`).join('')}</ul>` : '';
 const sylPara = s => s ? `<p>${sylEsc(s)}</p>` : '';
-const sylLine = s => s[0] === '§' ? `<div class="syl-group">${sylEsc(s.slice(1))}</div>` : sylPara(s);   // § = उपशीर्षक
+/* एक पङ्क्ति: § = उपशीर्षक, • = बुँदा; {rows} = तालिका (मोबाइलमा पढ्न सजिलो हुने गरी कार्ड) */
+function sylLine(s) {
+  if (s.rows) return s.rows.map(r => `<div class="syl-card">${r.h ? `<div class="syl-card-h">${sylEsc(r.label)} <b>${sylEsc(r.h)}</b></div>` : ''}${r.parts.map(([label, lines]) => `<div class="syl-card-l">${sylEsc(label)}</div>${lines.map(sylLine).join('')}`).join('')}</div>`).join('');
+  if (s[0] === '§') return `<div class="syl-group">${sylEsc(s.slice(1))}</div>`;
+  if (/^[•➢✓*]/.test(s)) return `<p class="syl-li">${sylEsc(s.replace(/^[•➢✓*]\s*/, ''))}</p>`;
+  return sylPara(s);
+}
 
 const SYL_TABS = {
   units: ['पाठ्यांश', 'list', p => {

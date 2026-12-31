@@ -3076,3 +3076,8 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-sec ul { margin: 0; padding-left: 18px; }
 .syl-full { padding: 4px 10px 10px; }
 .syl-full p { margin: 8px 0; font-size: .86rem; line-height: 1.75; overflow-wrap: anywhere; }
+.syl-full .syl-li { position: relative; padding-left: 16px; margin: 4px 0; }
+.syl-full .syl-li::before { content: "•"; position: absolute; left: 3px; color: #657cc4; font-weight: 700; }
+.syl-card { margin: 10px 0; padding: 10px 12px; border: 1px solid var(--divider); border-radius: 12px; }
+.syl-card-h { font-size: .9rem; color: var(--text-2); margin-bottom: 4px; }
+.syl-card-l { margin-top: 8px; font-size: .74rem; font-weight: 700; color: #657cc4; }
