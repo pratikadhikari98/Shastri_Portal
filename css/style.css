@@ -3115,13 +3115,3 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-card { margin: 10px 0; padding: 10px 12px; border: 1px solid var(--divider); border-radius: 12px; }
 .syl-card-h { font-size: .9rem; color: var(--text-2); margin-bottom: 4px; }
 .syl-card-l { margin-top: 8px; font-size: .74rem; font-weight: 700; color: #657cc4; }
-
-/* ── प्रश्नपत्रसंग्रह बटन ── */
-.qp-card { display: flex; align-items: center; gap: 14px; width: 100%; margin: 12px 0; padding: 14px 16px; border: 0; border-radius: 18px; background: linear-gradient(135deg, #1e6fd9, #0b3f91); color: #fff; font: inherit; text-align: left; cursor: pointer; box-shadow: 0 8px 20px rgba(21, 90, 180, 0.32); transition: transform 0.12s ease, box-shadow 0.12s ease; }
-.qp-card:active { transform: scale(0.97); box-shadow: 0 3px 8px rgba(21, 90, 180, 0.3); }
-.qp-card-i, .qp-card-go { display: flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: 50%; }
-.qp-card-i { width: 46px; height: 46px; background: rgba(255, 255, 255, 0.18); }
-.qp-card-go { width: 32px; height: 32px; background: #fff; color: #0b3f91; }
-.qp-card .syl-i { color: inherit; stroke: currentColor; margin: 0; }
-.qp-card-t { flex: 1; font-size: 17px; font-weight: 700; line-height: 1.35; }
-.qp-card-t small { display: block; font-size: 12px; font-weight: 400; opacity: 0.85; }

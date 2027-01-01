@@ -37,10 +37,8 @@ async function qpRender(papers, paperId) {
   if (seq !== qpSeq) return;
   root.innerHTML = `<link rel="stylesheet" href="./css/question-paper.css">
     <div class="qp-bar">
-      <button type="button" class="qp-pick" aria-expanded="false">
-        <span class="qp-pick-t"><b>${sylEsc(paper.title)}</b><small>${sylEsc(paper.codeBadge)} · साल ${qpNp(year)}</small></span>
-        <span class="qp-pick-go">विषय / साल <i aria-hidden="true">▾</i></span>
-      </button>
+      <span class="qp-pick-t">${sylEsc(paper.title)}<small>साल ${qpNp(year)}</small></span>
+      <button type="button" class="qp-pick" aria-label="विषय र साल छान्नुहोस्" aria-expanded="false">⋮</button>
       <div class="qp-panel">
         <div class="qp-h">साल</div>
         <div class="qp-years">${years.map(y =>
