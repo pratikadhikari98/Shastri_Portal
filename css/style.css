@@ -3149,3 +3149,5 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .lp-body .ex-opt { margin-left: 22px; }
 .lp-body .before-read-box, .lp-body .exercise-box, .lp-body .project-box { margin: 14px 0; padding: 12px 14px; background: var(--bg); border-radius: 12px; border-left: 4px solid #657cc4; }
 .lp-nav { max-width: 760px; margin: 0 auto; padding: 0 12px calc(24px + env(safe-area-inset-bottom, 0px)); }
+.book-ch-panel.lp-panel { padding: 0; border: 0; background: none; box-shadow: none; max-height: none; overflow: visible; }
+.lp-panel .syl-menu { margin: 8px 0 0; }

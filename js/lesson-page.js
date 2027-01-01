@@ -78,6 +78,29 @@
     if (PAGES[bookId]) return list(bookId);
     return renderOld.apply(this, arguments);
   };
+  /* वर्ष पेजको पुस्तक-सूचीमा खुल्ने अध्याय-लिस्ट: पाठहरू नै देखाउने, छुँदा सिधै पाठ खुल्ने */
+  const toggleOld = window.toggleBookChapters;
+  window.toggleBookChapters = async function (bookId, yearId, btn) {
+    if (PAGES[bookId]) {
+      try {
+        App.chaptersCache = App.chaptersCache || {};
+        App.chaptersCache[bookId] = (await load(bookId)).map((l, i) => ({ title: l.querySelector('.lesson-title')?.textContent || `Lesson ${i + 1}`, content: '' }));
+      } catch (e) { toast('⚠️ अध्याय खुल्न सकेन। इन्टरनेट जाँच्नुहोस्।'); return; }
+    }
+    await toggleOld.apply(this, arguments);
+    const item = PAGES[bookId] && btn.closest('.book-item');
+    if (!item || !item.classList.contains('ch-open')) return;
+    const panel = item.querySelector('.book-ch-panel');
+    panel.classList.add('lp-panel');
+    panel.innerHTML = `<div class="syl-menu"><div class="syl-menu-h">अध्याय</div>${App.chaptersCache[bookId].map((ch, i) =>
+      `<button type="button" class="syl-row" onclick="openBookChapter('${bookId}',${yearId},${i})">${sylMark(i)}<span class="syl-row-t">${sylEsc(ch.title)}<small>पाठ ${'१२३४५६७८९'[i] || i + 1} · अभ्याससहित</small></span>${sylIcon('chevron', 'end')}</button>`).join('')}</div>`;
+  };
+  const chapterOld = window.openBookChapter;
+  window.openBookChapter = async function (bookId, yearId, idx) {
+    if (!PAGES[bookId]) return chapterOld.apply(this, arguments);
+    try { lessons = await load(bookId); open(bookId, idx); }
+    catch (e) { toast('⚠️ अध्याय खुल्न सकेन। इन्टरनेट जाँच्नुहोस्।'); }
+  };
   const goPage = window.go;
   window.go = function () { close(); return goPage.apply(this, arguments); };
   window.addEventListener('popstate', close);
