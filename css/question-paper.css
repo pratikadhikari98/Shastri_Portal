@@ -359,3 +359,4 @@
 @media (min-width: 821px) {
   .qp-pen { top: 62px; right: 62px; }
 }
+.qp-subhead { text-align: left; font-weight: 700; font-size: 1em; text-decoration: underline; margin: 10px 0 6px; }

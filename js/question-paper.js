@@ -80,6 +80,8 @@ const QP_FORMAT = [
   ['clear', 'सफा', null]
 ];
 const QP_INSERT = [
+  ['heading', 'शीर्षक', '<path d="M4 5v14M12 5v14M4 12h8M17 10l3-2v11"/>'],
+  ['subheading', 'उपशीर्षक', '<path d="M4 5v14M12 5v14M4 12h8M16 12c0-2.5 5-2.5 5 0 0 2-5 5-5 7h5"/>'],
   ['question', 'प्रश्न', '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>'],
   ['or', 'अथवा', '<path d="M4 7h6l4 10h6M14 7h6"/>'],
   ['group', 'समूह', '<path d="M6 4v16M18 4v16M6 12h12"/>'],
@@ -94,7 +96,7 @@ const QP_INSERT = [
   ['chars', 'चिन्ह', '<path d="M5 20h5v-3a7 7 0 1 1 4 0v3h5"/>']
 ];
 const QP_CHARS = ['।', '॥', 'ऽ', 'ॐ', '‘’', '“”', '( )', '[ ]', '—', '–', '×', '=', '+', '…', ':-', '॰', '→', '√'];
-const QP_ROW = '.question-row, .short-q-row, .en-sub-row, .group-header-row, .or-label, .indent-text, .section-heading, .verse, .inst-row, .sub-items > *, hr, tr, p';
+const QP_ROW = '.exam-title > *, .qp-subhead, .en-section-heading, .en-group-heading, .question-row, .short-q-row, .en-sub-row, .group-header-row, .or-label, .indent-text, .section-heading, .verse, .inst-row, .sub-items > *, hr, tr, p';
 const QP_NEW_Q = '<div class="short-q-row"><div class="short-q-num">०.</div><div>नयाँ प्रश्न ।</div></div>';
 const QP_BLOCKS = {
   question: QP_NEW_Q,
@@ -159,6 +161,27 @@ async function qpEdit(papers, id, year) {
     row = nodes[nodes.length - 1];
     if (kind !== 'line') select(nodes[0]);
   };
+  /* शीर्षक / उपशीर्षक: थिचेको लाइनलाई बनाउने; फेरि थिच्दा साधारण लाइन; अन्यत्र भए नयाँ थप्ने */
+  const heading = kind => {
+    const cls = kind === 'heading' ? 'section-heading' : 'qp-subhead';
+    const at = row && sheet.contains(row) ? row : null;
+    if (at && at.matches('.section-heading, .qp-subhead, .en-section-heading, .en-group-heading')) {
+      const same = at.matches(kind === 'heading' ? '.section-heading, .en-section-heading' : '.qp-subhead, .en-group-heading');
+      at.className = same ? 'indent-text' : cls;
+    } else if (at && at.matches('.indent-text, .verse, .or-label, p')) {
+      at.className = cls;
+    } else {
+      const el = document.createElement('div');
+      el.className = cls;
+      el.textContent = kind === 'heading' ? 'नयाँ शीर्षक' : 'नयाँ उपशीर्षक';
+      let top = at;
+      while (top && top.parentElement !== sheet && !top.parentElement.matches('.short-q-list')) top = top.parentElement;
+      const end = sheet.querySelector('.end-marker');
+      if (top) top.before(el); else if (end) end.before(el); else sheet.append(el);
+      row = el;
+      select(el);
+    }
+  };
   const renumber = () => {
     let n = null;
     sheet.querySelectorAll('.short-q-num, .q-num').forEach(el => {
@@ -195,6 +218,8 @@ async function qpEdit(papers, id, year) {
     } else if (tool === 'undo' || tool === 'redo') {
       const from = tool === 'undo' ? undo : redo, to = tool === 'undo' ? redo : undo;
       if (from.length) { to.push(sheet.innerHTML); sheet.innerHTML = from.pop(); row = null; last = 0; }
+    } else if (tool === 'heading' || tool === 'subheading') {
+      snap(); last = 0; heading(tool);
     } else if (QP_BLOCKS[tool]) {
       snap(); last = 0; insert(tool);
     } else if (tool === 'number') {
