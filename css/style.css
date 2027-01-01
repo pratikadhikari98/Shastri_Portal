@@ -3078,6 +3078,7 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-pen { flex-shrink: 0; display: inline-flex; border: 0; background: none; cursor: pointer; padding: 6px 8px; }
 .ico-pen { width: 18px; height: 18px; flex-shrink: 0; color: #898c94; vertical-align: middle; }
 .syl-top { display: flex; align-items: center; }
+#sylHeadPen { display: flex; flex-shrink: 0; }
 .syl-top .syl-row { flex: 1; }
 .syl-in { width: 100%; box-sizing: border-box; margin-bottom: 8px; padding: 10px; border: 1px solid var(--divider); border-radius: 8px; background: var(--bg); color: var(--text-1); font: inherit; line-height: 1.7; }
 .syl-tools { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; margin-bottom: 10px; padding: 6px; border-radius: 12px; background: var(--surface-b); box-shadow: 0 10px 20px rgba(64,64,64,.12); }

@@ -124,7 +124,7 @@ const SYL_TABS = {
       </details>`;
     }).join('');
   }],
-  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylPen(`sylEdit(${i})`, 'सम्पादन')}${sylIcon('chevron', 'end')}</summary><div class="syl-full">${sylLines(s.paras)}</div></details>`).join('')],
+  full: ['पाठ्यांश', 'list', p => p.full && p.full.map((s, i) => `<details class="syl-unit"><summary>${sylMark(i)}<span class="syl-row-t">${sylEsc(s.title)}</span>${sylPen(`sylEdit(${i})`, 'सम्पादन')}${sylTrash(i)}${sylIcon('chevron', 'end')}</summary><div class="syl-full">${sylLines(s.paras)}</div></details>`).join('')],
   about: ['परिचय', 'info', p => sylSec('परिचय', sylPara(p.description)) + sylSec('उद्देश्य', sylList(p.objectives)) + sylSec('शिक्षण विधि', sylPara(p.teachingMethod))],
   model: ['नमुना प्रश्न', 'file', p => p.modelText ? `<div class="syl-sec syl-full">${sylLines(p.modelText)}</div>` : p.modelPaper && sylPara(sylCleanSub(p.modelPaper.meta)) + p.modelPaper.groups.map(g => sylSec(sylEsc(sylClean(g.title)), g.items.map(sylPara).join(''))).join('')],
   books: ['पुस्तक', 'book', p => p.prescribedTexts && p.prescribedTexts.map(b => `<div class="syl-sec"><h4>${sylEsc(b.title)}</h4><p>${sylEsc(b.author)}<br>${sylEsc(b.details)}</p></div>`).join('')]
@@ -138,7 +138,7 @@ function sylRender() {
   const body = document.getElementById('sylBody');
   body.innerHTML = SYL_TABS[sylView.tab][2](p);
   const pen = document.getElementById('sylHeadPen');
-  if (pen) pen.innerHTML = p.full ? sylPen('sylEdit(-1)', 'शीर्षक सम्पादन') : '';
+  if (pen) pen.innerHTML = p.full ? sylPen('sylEdit(-1)', 'शीर्षक सम्पादन') + sylPlus() : '';
   document.getElementById('sylPage').scrollTop = 0;
   body.onchange = e => {
     const done = sylDone(p.id);
@@ -251,13 +251,38 @@ function sylTool(kind) {
   t.focus();
 }
 
-/* i = खण्डको क्रम; i = -1 भए पत्रको शीर्षक */
+const sylBtn = (call, label, path) => App.isAdmin ? `<button type="button" class="syl-pen" title="${label}" aria-label="${label}" onclick="event.preventDefault();event.stopPropagation();${call}"><svg class="ico-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg></button>` : '';
+const sylPlus = () => sylBtn('sylEdit(sylView.paper.full.length)', 'नयाँ बाकस थप्ने', '<path d="M12 5v14M5 12h14"/>');
+const sylTrash = i => sylBtn(`sylDelete(${i})`, 'बाकस हटाउने', '<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v5M14 11v5"/>');
+
+async function sylDelete(i) {
+  if (!App.isAdmin) return;
+  const p = sylView.paper, sec = p.full[i], { yearId, key } = sylView;
+  if (!confirm(`“${sec.title}” बाकस हटाउने?`)) return;
+  const path = `data/syllabus/${yearId}.json`, title = sec.title, text = sylToText(sec.paras);
+  const ok = await ghSave(async () => {
+    const data = await GH.readJson(path);
+    const q = data && (data[key] || []).find(x => x.id === p.id);
+    const old = q && q.full[i];
+    if (!old || old.title !== title || sylToText(old.paras) !== text)
+      throw new Error('GitHub मा फाइल बदलिएको छ — पेज reload गरेर फेरि प्रयास गर्नुस्');
+    q.full.splice(i, 1);
+    await GH.writeText(path, JSON.stringify(data, null, 1), `Syllabus delete section: ${p.id}`);
+    p.full.splice(i, 1);
+    sylCache[yearId] = Promise.resolve(data);
+  }, 'बाकस हटेन');
+  if (!ok) return;
+  toast('🗑️ बाकस हटाइयो');
+  if (sylView.paper === p) sylRender();
+}
+
+/* i = खण्डको क्रम; i = full.length भए नयाँ खण्ड; i = -1 भए पत्रको शीर्षक */
 function sylEdit(i) {
   if (!App.isAdmin) return;
-  const p = sylView.paper, head = i < 0;
+  const p = sylView.paper, head = i < 0, isNew = !head && i === p.full.length;
   sylUndo = [];
   const before = head ? { title: p.title, codeBadge: p.codeBadge, subtitle: p.subtitle }
-                      : { title: p.full[i].title, text: sylToText(p.full[i].paras) };
+                      : isNew ? { title: '', text: '' } : { title: p.full[i].title, text: sylToText(p.full[i].paras) };
   const field = (k, v) => `<input class="syl-in" data-k="${k}" value="${sylEsc(v)}">`;
   const body = document.getElementById('sylBody');
   body.onchange = null;
@@ -278,12 +303,12 @@ function sylEdit(i) {
     const ok = await ghSave(async () => {
       const data = await GH.readJson(path);
       const q = data && (data[key] || []).find(x => x.id === p.id);
-      const sec = q && (head ? q : q.full[i]);
+      const sec = q && (head ? q : isNew ? { title: before.title, paras: [] } : q.full[i]);
       if (!sec || sec.title !== before.title || (!head && sylToText(sec.paras) !== before.text))
         throw new Error('GitHub मा फाइल बदलिएको छ — पेज reload गरेर फेरि प्रयास गर्नुस्');
-      if (head) Object.assign(q, now); else { sec.title = now.title; sec.paras = paras; }
+      if (head) Object.assign(q, now); else { sec.title = now.title; sec.paras = paras; if (isNew) q.full.push(sec); }
       await GH.writeText(path, JSON.stringify(data, null, 1), `Syllabus edit: ${p.id}`);
-      if (head) Object.assign(p, now); else Object.assign(p.full[i], { title: now.title, paras });
+      if (head) Object.assign(p, now); else if (isNew) p.full.push({ title: now.title, paras }); else Object.assign(p.full[i], { title: now.title, paras });
       sylCache[yearId] = Promise.resolve(data);
     }, 'पाठ्यक्रम सुरक्षित भएन');
     if (!ok) { btn.disabled = false; return; }
@@ -296,4 +321,4 @@ function sylEdit(i) {
   };
 }
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab, sylEdit, sylTool });
+Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab, sylEdit, sylTool, sylDelete });
