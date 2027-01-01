@@ -64,20 +64,25 @@ async function renderSyllabusBox(yearId, key) {
   box.innerHTML = '';
   const papers = (await sylLoad(yearId))[key] || [];
   if (box.dataset.for !== yearId + ':' + key || !papers.length) return;
-  // पाठ्यक्रमको सूची अहिले लुकाइएको छ (डाटा data/syllabus/ मा सुरक्षित छ)
-  box.innerHTML = `
-    <div class="syl-menu"><button class="syl-row" onclick="openQPList(${yearId},'${key}')">${sylIcon('file', 'purple')}
-      <span class="syl-row-t">प्रश्नपत्रसंग्रह</span>${sylIcon('chevron', 'end')}</button></div>`;
+  // पाठ्यक्रम लुकाइएको छ (डाटा data/syllabus/ मा सुरक्षित) — यही विषयका किताबको नाम, छुँदा प्रश्नपत्र
+  const have = await qpHave();
+  if (box.dataset.for !== yearId + ':' + key) return;
+  box.innerHTML = `<div class="syl-menu"><div class="syl-menu-h">प्रश्नपत्रसंग्रह</div>${papers.map((p, i) => {
+    const ok = have.includes(p.id);
+    return `<button class="syl-row" ${ok ? `onclick="openQPaper(${yearId},'${key}','${sylEsc(p.id)}')"` : 'disabled style="opacity:.55"'}>${sylMark(i)}
+      <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}${ok ? '' : ' · प्रश्नपत्र थपिने क्रममा'}</small></span>${ok ? sylIcon('chevron', 'end') : ''}</button>`;
+  }).join('')}</div>`;
 }
 
-/* ── प्रश्नपत्रसंग्रह: छुँदा सिधै प्रश्नपत्र; विषय/साल भित्रको मेन्यूबाट ── */
-async function openQPList(yearId, key) {
-  const data = await sylLoad(yearId);
-  let have = [];
-  try { have = Object.values(await qpIndex()).flat(); } catch (e) {}
-  // हालको विषय समूहका पत्र पहिले, त्यसपछि त्यही वर्षका अरू
-  const keys = [key, ...Object.keys(data).filter(k => k !== key)];
-  const papers = keys.flatMap(k => Array.isArray(data[k]) ? data[k] : []).filter(p => have.includes(p.id));
+async function qpHave() {
+  try { return Object.values(await qpIndex()).flat(); } catch (e) { return []; }
+}
+
+/* किताबको नाम छुँदा सिधै प्रश्नपत्र; मेन्यूमा त्यही विषयका पत्र मात्र */
+async function openQPaper(yearId, key, id) {
+  const have = await qpHave();
+  const papers = ((await sylLoad(yearId))[key] || []).filter(p => have.includes(p.id));
+  if (!papers.length) return;
   sylView = { paper: null, tab: 'qp', yearId, key };
   document.getElementById('sylKicker').textContent = '';
   document.getElementById('sylTitle').textContent = 'प्रश्नपत्रसंग्रह';
@@ -87,11 +92,11 @@ async function openQPList(yearId, key) {
   if (pen) pen.innerHTML = '';
   const body = document.getElementById('sylBody');
   body.onchange = null;
-  body.innerHTML = papers.length ? '' : '<div class="syl-menu"><div class="syl-row"><span class="syl-row-t">प्रश्नपत्र थपिने क्रममा छन्।</span></div></div>';
+  body.innerHTML = '';
   qpClear();
   document.getElementById('sylPage').scrollTop = 0;
   sylShow();
-  if (papers.length) qpRender(papers, papers[0].id);
+  qpRender(papers, id);
 }
 
 /* साइटको हेडर (लोगो सहित) माथि नै देखिने — पेज त्यसको तलबाट खुल्छ */
@@ -350,4 +355,4 @@ function sylEdit(i) {
   };
 }
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, openQPList, sylTab, sylEdit, sylTool, sylDelete });
+Object.assign(window, { renderSyllabusBox, openSyllabus, openQPaper, sylTab, sylEdit, sylTool, sylDelete });
