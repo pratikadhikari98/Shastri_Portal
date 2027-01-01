@@ -1,4 +1,4 @@
-// ── पाठ्यक्रमको तल विषयको प्रश्नपत्र ──
+// ── प्रश्नपत्रसंग्रहमा विषयको प्रश्नपत्र ──
 // नयाँ साल थप्न: data/papers/<साल>/<विषय-id>.html राख्ने र data/papers/index.json मा सूचीकृत गर्ने।
 let qpIndexCache = null;
 let qpYear = null;     // प्रयोगकर्ताले रोजेको साल
@@ -11,6 +11,12 @@ async function qpIndex() {
   const r = await fetch('./data/papers/index.json');
   if (!r.ok) throw new Error(r.status);
   return (qpIndexCache = await r.json());
+}
+
+function qpClear() {
+  qpSeq++;
+  const host = document.getElementById('sylQP');
+  if (host) { host.style.display = 'none'; delete host.dataset.paper; }
 }
 
 async function qpRender(paperId) {

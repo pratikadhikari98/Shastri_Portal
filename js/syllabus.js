@@ -67,7 +67,59 @@ async function renderSyllabusBox(yearId, key) {
   box.innerHTML = `<div class="syl-menu"><div class="syl-menu-h">पाठ्यक्रम</div>${papers.map((p, i) => {
     return `<button class="syl-row" onclick="openSyllabus(${yearId},'${key}',${i})">${sylMark(i)}
       <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}</small></span>${sylIcon('chevron', 'end')}</button>`;
-  }).join('')}</div>`;
+  }).join('')}</div>
+    <div class="syl-menu"><button class="syl-row" onclick="openQPList(${yearId},'${key}')">${sylIcon('file', 'purple')}
+      <span class="syl-row-t">प्रश्नपत्रसंग्रह</span>${sylIcon('chevron', 'end')}</button></div>`;
+}
+
+/* ── प्रश्नपत्रसंग्रह: पहिले विषयको सूची, छुँदा प्रश्नपत्र ── */
+function sylPage_(kicker, title, sub) {
+  document.getElementById('sylKicker').textContent = kicker;
+  document.getElementById('sylTitle').textContent = title;
+  document.getElementById('sylSub').textContent = sub;
+  document.getElementById('sylTabs').style.display = 'none';
+  const pen = document.getElementById('sylHeadPen');
+  if (pen) pen.innerHTML = '';
+  const body = document.getElementById('sylBody');
+  body.innerHTML = '';
+  body.onchange = null;
+  qpClear();
+  document.getElementById('sylPage').scrollTop = 0;
+}
+
+async function openQPList(yearId, key) {
+  const papers = (await sylLoad(yearId))[key] || [];
+  let have = [];
+  try { have = Object.values(await qpIndex()).flat(); } catch (e) {}
+  sylView = { paper: null, tab: 'qp', yearId, key };
+  sylPage_('', 'प्रश्नपत्रसंग्रह', '');
+  const rows = papers.map((p, i) => have.includes(p.id) ? `<button class="syl-row" onclick="openQPaper(${i})">${sylMark(i)}
+      <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}</small></span>${sylIcon('chevron', 'end')}</button>` : '').join('');
+  document.getElementById('sylBody').innerHTML = rows ? `<div class="syl-menu">${rows}</div>`
+    : '<div class="syl-menu"><div class="syl-row"><span class="syl-row-t">यस विषयका प्रश्नपत्र थपिने क्रममा छन्।</span></div></div>';
+  sylShow();
+}
+
+async function openQPaper(i) {
+  const { yearId, key } = sylView;
+  const p = ((await sylLoad(yearId))[key] || [])[i];
+  if (!p) return;
+  sylView = { paper: p, tab: 'qpaper', yearId, key };
+  sylPage_(p.codeBadge || '', p.title, 'प्रश्नपत्रसंग्रह');
+  qpRender(p.id);
+}
+
+/* प्रश्नपत्रबाट पछाडि → सूची; अन्यत्रबाट → पेज बन्द */
+function sylBack() {
+  if (sylView.tab === 'qpaper') openQPList(sylView.yearId, sylView.key);
+  else closeOv('syllabusModal');
+}
+
+/* साइटको हेडर (लोगो सहित) माथि नै देखिने — पेज त्यसको तलबाट खुल्छ */
+function sylShow() {
+  const head = document.querySelector('.site-header');
+  document.getElementById('syllabusModal').style.top = (head ? head.getBoundingClientRect().bottom : 0) + 'px';
+  openOv('syllabusModal');
 }
 
 async function openSyllabus(yearId, key, i) {
@@ -78,10 +130,7 @@ async function openSyllabus(yearId, key, i) {
   document.getElementById('sylSub').textContent = sylCleanSub(p.subtitle);
   document.getElementById('sylKicker').textContent = p.codeBadge || '';
   sylRender();
-  // साइटको हेडर (लोगो सहित) माथि नै देखिने — पेज त्यसको तलबाट खुल्छ
-  const head = document.querySelector('.site-header');
-  document.getElementById('syllabusModal').style.top = (head ? head.getBoundingClientRect().bottom : 0) + 'px';
-  openOv('syllabusModal');
+  sylShow();
 }
 
 const sylSec = (h, body) => body ? `<div class="syl-sec"><h4>${h}</h4>${body}</div>` : '';
@@ -137,7 +186,7 @@ function sylRender() {
   document.getElementById('sylTabs').style.display = tabs.length > 1 ? '' : 'none';   // एउटै मात्र भए ट्याब चाहिँदैन
   const body = document.getElementById('sylBody');
   body.innerHTML = SYL_TABS[sylView.tab][2](p);
-  qpRender(p.id);
+  qpClear();
   const pen = document.getElementById('sylHeadPen');
   if (pen) pen.innerHTML = p.full ? sylPen('sylEdit(-1)', 'शीर्षक सम्पादन') + sylPlus() : '';
   document.getElementById('sylPage').scrollTop = 0;
@@ -322,4 +371,4 @@ function sylEdit(i) {
   };
 }
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, sylTab, sylEdit, sylTool, sylDelete });
+Object.assign(window, { renderSyllabusBox, openSyllabus, openQPList, openQPaper, sylBack, sylTab, sylEdit, sylTool, sylDelete });
