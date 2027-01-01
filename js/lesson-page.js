@@ -25,16 +25,15 @@
     root.scrollTop = 0;
   }
 
-  async function open(id) {
-    let doc;
-    try {
-      const res = await fetch(`data/pages/${id}.html`);
-      if (!res.ok) return;
-      doc = new DOMParser().parseFromString(await res.text(), 'text/html');
-    } catch (e) { return; }
-    lessons = [...doc.querySelectorAll('.lesson-section')];
-    if (!lessons.length) return;
-    close(); at = 0; mode = 'read';
+  /* पाठहरू एकपटक मात्र तान्ने; असफल भए फेरि प्रयास गर्न मिल्ने */
+  const cache = {};
+  const load = id => cache[id] || (cache[id] = fetch(`data/pages/${id}.html`)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(t => [...new DOMParser().parseFromString(t, 'text/html').querySelectorAll('.lesson-section')])
+    .catch(e => { delete cache[id]; throw e; }));
+
+  function open(id, index) {
+    close(); at = index; mode = 'read';
     root = document.createElement('div');
     root.className = 'lp';
     root.setAttribute('role', 'dialog');
@@ -59,12 +58,27 @@
     draw();
   }
 
-  const goPage = window.go;
-  window.go = function (page, params) {
-    close();
-    const out = goPage.apply(this, arguments);
-    if (page === 'subject' && params && PAGES[params.subjectId]) open(params.subjectId);
-    return out;
+  /* अध्याय सूची: प्रश्नपत्रसंग्रहकै कार्ड-डिजाइन; पङ्क्ति छुँदा पाठ खुल्छ */
+  async function list(id) {
+    const el = document.getElementById('chList');
+    if (!el) return;
+    el.innerHTML = '<div class="syl-menu"><div class="syl-menu-h">अध्याय खुल्दै…</div></div>';
+    let found;
+    try { found = await load(id); } catch (e) { found = []; }
+    if (!el.isConnected || App.currentChapterBookId !== id) return;
+    el.innerHTML = `<div class="syl-menu"><div class="syl-menu-h">अध्याय</div>${found.length ? found.map((l, i) =>
+      `<button type="button" class="syl-row" data-lesson="${i}">${sylMark(i)}<span class="syl-row-t">${sylEsc(l.querySelector('.lesson-title')?.textContent || `Lesson ${i + 1}`)}<small>पाठ ${'१२३४५६७८९'[i] || i + 1} · अभ्याससहित</small></span>${sylIcon('chevron', 'end')}</button>`).join('')
+      : '<div class="syl-row">अध्याय खुल्न सकेन। इन्टरनेट जाँचेर फेरि खोल्नुहोस्।</div>'}</div>`;
+    lessons = found;
+    el.querySelectorAll('[data-lesson]').forEach(b => { b.onclick = () => { lessons = found; open(id, +b.dataset.lesson); }; });
+  }
+
+  const renderOld = window.renderChapterListHtml;
+  window.renderChapterListHtml = function (bookId) {
+    if (PAGES[bookId]) return list(bookId);
+    return renderOld.apply(this, arguments);
   };
+  const goPage = window.go;
+  window.go = function () { close(); return goPage.apply(this, arguments); };
   window.addEventListener('popstate', close);
 })();
