@@ -70,7 +70,7 @@ async function renderSyllabusBox(yearId, key) {
   box.innerHTML = `<div class="syl-menu"><div class="syl-menu-h">प्रश्नपत्रसंग्रह</div>${papers.map((p, i) => {
     const ok = have.includes(p.id);
     return `<button class="syl-row" ${ok ? `onclick="openQPaper(${yearId},'${key}','${sylEsc(p.id)}')"` : 'disabled style="opacity:.55"'}>${sylMark(i)}
-      <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}${ok ? '' : ' · प्रश्नपत्र थपिने क्रममा'}</small></span>${ok ? sylIcon('chevron', 'end') : ''}</button>`;
+      <span class="syl-row-t">${sylRich(p.title)}<small>${sylEsc(p.codeBadge)}${ok ? '' : ' · प्रश्नपत्र थपिने क्रममा'}</small></span>${ok ? sylIcon('chevron', 'end') : ''}</button>`;
   }).join('')}</div>`;
 }
 
@@ -89,7 +89,7 @@ async function openQPaper(yearId, key, id) {
   document.getElementById('sylSub').textContent = '';
   document.getElementById('sylTabs').style.display = 'none';
   const pen = document.getElementById('sylHeadPen');
-  if (pen) pen.innerHTML = '';
+  if (pen) pen.innerHTML = sylPen('qpEditName()', 'विषयको नाम सम्पादन');
   const body = document.getElementById('sylBody');
   body.onchange = null;
   body.innerHTML = '';
@@ -241,7 +241,7 @@ const SYL_TOOLS = [
   ['clear', 'सफा', '<path d="m7 21-4.3-4.3a1 1 0 0 1 0-1.4l10-10a1 1 0 0 1 1.4 0l6 6a1 1 0 0 1 0 1.4L12 21M22 21H7M5 11l9 9"/>'],
   ['view', 'हेर्ने', '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>']
 ];
-const sylToolbar = () => `<div class="syl-tools" role="toolbar" aria-label="सम्पादन औजार">${SYL_TOOLS.map(t => !t ? '<span class="syl-sep"></span>'
+const sylToolbar = (tools = SYL_TOOLS) => `<div class="syl-tools" role="toolbar" aria-label="सम्पादन औजार">${tools.map(t => !t ? '<span class="syl-sep"></span>'
   : `<button type="button" data-tool="${t[0]}" onmousedown="event.preventDefault()" onclick="sylTool('${t[0]}')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t[2]}</svg><small>${t[1]}</small></button>`).join('')}</div>`;
 function sylTool(kind) {
   const t = document.querySelector('#sylBody textarea');
@@ -355,4 +355,45 @@ function sylEdit(i) {
   };
 }
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, openQPaper, sylTab, sylEdit, sylTool, sylDelete });
+/* प्रश्नपत्र पेजको ✏️ — विषयको नाम/कोड (पाठ्यक्रमकै टुलबार; नाममा लाग्ने औजार मात्र) */
+const SYL_NAME_TOOLS = ['undo', null, 'bold', 'italic', 'under', 'mark', null, 'clear', 'view'];
+async function qpEditName() {
+  if (!App.isAdmin) return;
+  const id = document.getElementById('sylQP').dataset.paper, { yearId, key } = sylView;
+  const p = ((await sylLoad(yearId))[key] || []).find(x => x.id === id);
+  if (!p) return;
+  sylUndo = [];
+  const before = { title: p.title, codeBadge: p.codeBadge || '' };
+  qpClear();
+  document.getElementById('sylHeadPen').innerHTML = '';
+  const body = document.getElementById('sylBody');
+  body.innerHTML = `<div class="syl-sec"><h4>विषयको नाम</h4>
+    ${sylToolbar(SYL_NAME_TOOLS.map(n => n && SYL_TOOLS.find(t => t && t[0] === n)))}
+    <textarea class="syl-in" data-k="title" rows="3">${sylEsc(before.title)}</textarea><div class="syl-full syl-preview" id="sylView" hidden></div>
+    <h4>विषय कोड</h4><input class="syl-in" data-k="codeBadge" value="${sylEsc(before.codeBadge)}">
+    <div class="syl-edit-btns"><button type="button" class="neu-btn" id="sylCancel">रद्द</button><button type="button" class="neu-btn" id="sylSave">सुरक्षित</button></div></div>`;
+  document.getElementById('sylCancel').onclick = () => openQPaper(yearId, key, id);
+  document.getElementById('sylSave').onclick = async e => {
+    const btn = e.currentTarget, now = {};
+    body.querySelectorAll('.syl-in').forEach(el => now[el.dataset.k] = el.value.replace(/\s+/g, ' ').trim());
+    if (!now.title) { toast('⚠️ नाम खाली भयो'); return; }
+    btn.disabled = true;
+    const path = `data/syllabus/${yearId}.json`;
+    const ok = await ghSave(async () => {
+      const data = await GH.readJson(path);
+      const q = data && (data[key] || []).find(x => x.id === id);
+      if (!q || q.title !== before.title || (q.codeBadge || '') !== before.codeBadge)
+        throw new Error('GitHub मा फाइल बदलिएको छ — पेज reload गरेर फेरि प्रयास गर्नुस्');
+      Object.assign(q, now);
+      await GH.writeText(path, JSON.stringify(data, null, 1), `Syllabus edit: ${id}`);
+      Object.assign(p, now);
+      sylCache[yearId] = Promise.resolve(data);
+    }, 'नाम सुरक्षित भएन');
+    if (!ok) { btn.disabled = false; return; }
+    toast('✅ सुरक्षित भयो');
+    renderSyllabusBox(yearId, key);
+    if (body.contains(btn)) openQPaper(yearId, key, id);
+  };
+}
+
+Object.assign(window, { qpEditName,  renderSyllabusBox, openSyllabus, openQPaper, sylTab, sylEdit, sylTool, sylDelete });

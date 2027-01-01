@@ -35,9 +35,10 @@ async function qpRender(papers, paperId) {
     if (r.ok) html = await r.text();
   } catch (e) {}
   if (seq !== qpSeq) return;
+  host.dataset.paper = paper.id;
   root.innerHTML = `<link rel="stylesheet" href="./css/question-paper.css">
     <div class="qp-bar">
-      <span class="qp-pick-t">${sylEsc(paper.title)}<small>साल ${qpNp(year)}</small></span>
+      <span class="qp-pick-t">${sylRich(paper.title)}<small>साल ${qpNp(year)}</small></span>
       <button type="button" class="qp-pick" aria-label="विषय र साल छान्नुहोस्" aria-expanded="false">⋮</button>
       <div class="qp-panel">
         <div class="qp-h">साल</div>
@@ -46,7 +47,7 @@ async function qpRender(papers, paperId) {
         <div class="qp-h">विषय</div>
         <div class="qp-subs">${papers.map(p =>
           `<button type="button" class="qp-sub ${p.id === paper.id ? 'active' : ''}" data-id="${sylEsc(p.id)}">
-             <span>${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}</small></span><span class="qp-tick">${p.id === paper.id ? '✓' : ''}</span></button>`).join('')}</div>
+             <span>${sylRich(p.title)}<small>${sylEsc(p.codeBadge)}</small></span><span class="qp-tick">${p.id === paper.id ? '✓' : ''}</span></button>`).join('')}</div>
       </div>
     </div>
     <div class="paper" lang="ne">${html || '<div class="qp-msg">प्रश्नपत्र खुल्न सकेन। इन्टरनेट जाँच्नुहोस्।</div>'}</div>`;
