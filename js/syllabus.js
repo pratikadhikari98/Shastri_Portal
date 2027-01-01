@@ -74,47 +74,28 @@ async function renderSyllabusBox(yearId, key) {
       <span class="qp-card-go">${sylIcon('chevron')}</span></button>`;
 }
 
-/* ── प्रश्नपत्रसंग्रह: पहिले विषयको सूची, छुँदा प्रश्नपत्र ── */
-function sylPage_(kicker, title, sub) {
-  document.getElementById('sylKicker').textContent = kicker;
-  document.getElementById('sylTitle').textContent = title;
-  document.getElementById('sylSub').textContent = sub;
+/* ── प्रश्नपत्रसंग्रह: छुँदा सिधै प्रश्नपत्र; विषय/साल भित्रको मेन्यूबाट ── */
+async function openQPList(yearId, key) {
+  const data = await sylLoad(yearId);
+  let have = [];
+  try { have = Object.values(await qpIndex()).flat(); } catch (e) {}
+  // हालको विषय समूहका पत्र पहिले, त्यसपछि त्यही वर्षका अरू
+  const keys = [key, ...Object.keys(data).filter(k => k !== key)];
+  const papers = keys.flatMap(k => Array.isArray(data[k]) ? data[k] : []).filter(p => have.includes(p.id));
+  sylView = { paper: null, tab: 'qp', yearId, key };
+  document.getElementById('sylKicker').textContent = '';
+  document.getElementById('sylTitle').textContent = 'प्रश्नपत्रसंग्रह';
+  document.getElementById('sylSub').textContent = '';
   document.getElementById('sylTabs').style.display = 'none';
   const pen = document.getElementById('sylHeadPen');
   if (pen) pen.innerHTML = '';
   const body = document.getElementById('sylBody');
-  body.innerHTML = '';
   body.onchange = null;
+  body.innerHTML = papers.length ? '' : '<div class="syl-menu"><div class="syl-row"><span class="syl-row-t">प्रश्नपत्र थपिने क्रममा छन्।</span></div></div>';
   qpClear();
   document.getElementById('sylPage').scrollTop = 0;
-}
-
-async function openQPList(yearId, key) {
-  const papers = (await sylLoad(yearId))[key] || [];
-  let have = [];
-  try { have = Object.values(await qpIndex()).flat(); } catch (e) {}
-  sylView = { paper: null, tab: 'qp', yearId, key };
-  sylPage_('', 'प्रश्नपत्रसंग्रह', '');
-  const rows = papers.map((p, i) => have.includes(p.id) ? `<button class="syl-row" onclick="openQPaper(${i})">${sylMark(i)}
-      <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}</small></span>${sylIcon('chevron', 'end')}</button>` : '').join('');
-  document.getElementById('sylBody').innerHTML = rows ? `<div class="syl-menu">${rows}</div>`
-    : '<div class="syl-menu"><div class="syl-row"><span class="syl-row-t">यस विषयका प्रश्नपत्र थपिने क्रममा छन्।</span></div></div>';
   sylShow();
-}
-
-async function openQPaper(i) {
-  const { yearId, key } = sylView;
-  const p = ((await sylLoad(yearId))[key] || [])[i];
-  if (!p) return;
-  sylView = { paper: p, tab: 'qpaper', yearId, key };
-  sylPage_(p.codeBadge || '', p.title, 'प्रश्नपत्रसंग्रह');
-  qpRender(p.id);
-}
-
-/* प्रश्नपत्रबाट पछाडि → सूची; अन्यत्रबाट → पेज बन्द */
-function sylBack() {
-  if (sylView.tab === 'qpaper') openQPList(sylView.yearId, sylView.key);
-  else closeOv('syllabusModal');
+  if (papers.length) qpRender(papers, papers[0].id);
 }
 
 /* साइटको हेडर (लोगो सहित) माथि नै देखिने — पेज त्यसको तलबाट खुल्छ */
@@ -373,4 +354,4 @@ function sylEdit(i) {
   };
 }
 
-Object.assign(window, { renderSyllabusBox, openSyllabus, openQPList, openQPaper, sylBack, sylTab, sylEdit, sylTool, sylDelete });
+Object.assign(window, { renderSyllabusBox, openSyllabus, openQPList, sylTab, sylEdit, sylTool, sylDelete });
