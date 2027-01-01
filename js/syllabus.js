@@ -68,8 +68,10 @@ async function renderSyllabusBox(yearId, key) {
     return `<button class="syl-row" onclick="openSyllabus(${yearId},'${key}',${i})">${sylMark(i)}
       <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}</small></span>${sylIcon('chevron', 'end')}</button>`;
   }).join('')}</div>
-    <div class="syl-menu"><button class="syl-row" onclick="openQPList(${yearId},'${key}')">${sylIcon('file', 'purple')}
-      <span class="syl-row-t">प्रश्नपत्रसंग्रह</span>${sylIcon('chevron', 'end')}</button></div>`;
+    <button class="qp-card" onclick="openQPList(${yearId},'${key}')">
+      <span class="qp-card-i">${sylIcon('file')}</span>
+      <span class="qp-card-t">प्रश्नपत्रसंग्रह<small>वार्षिक परीक्षाका प्रश्नपत्र</small></span>
+      <span class="qp-card-go">${sylIcon('chevron')}</span></button>`;
 }
 
 /* ── प्रश्नपत्रसंग्रह: पहिले विषयको सूची, छुँदा प्रश्नपत्र ── */

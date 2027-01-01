@@ -39,9 +39,9 @@ async function qpRender(paperId) {
   }
   if (seq !== qpSeq) return;
   root.innerHTML = `<link rel="stylesheet" href="./css/question-paper.css">
-    <div class="qp-bar"><span>प्रश्नपत्र — ${qpNp(year)}</span>
+    <div class="qp-bar"><span>प्रश्नपत्र</span>
       <div class="menu-container">
-        <button type="button" class="dot-menu-btn" aria-label="साल छान्नुहोस्" aria-expanded="false">⋮</button>
+        <button type="button" class="dot-menu-btn" aria-expanded="false">साल: ${qpNp(year)} <span aria-hidden="true">▾</span></button>
         <div class="dropdown-menu"><div class="menu-header">साल छान्नुहोस्</div>${years.map(y =>
           `<button type="button" class="menu-item ${y === year ? 'active' : ''}" data-year="${y}"><span>${qpNp(y)}</span><span>${y === year ? '✓' : ''}</span></button>`).join('')}</div>
       </div>
