@@ -19,6 +19,7 @@ function qpClear() {
   if (host) host.style.display = 'none';
   const yb = document.getElementById('qpYearBox');
   if (yb) { yb.hidden = true; yb.innerHTML = ''; }
+  document.getElementById('sylHero')?.classList.remove('qp-sticky');
 }
 
 /* papers = [{id, title, codeBadge}] — सबैमा कम्तीमा एउटा सालको प्रश्नपत्र छ */
@@ -55,6 +56,7 @@ function qpYearPicker(papers, id, years, year) {
     <div class="qp-yr-list" hidden>${years.map(y =>
       `<button type="button" class="${y === year ? 'active' : ''}" data-year="${y}"><span>${qpNp(y)}</span><span>${y === year ? '✓' : ''}</span></button>`).join('')}</div>`;
   box.hidden = false;
+  document.getElementById('sylHero').classList.add('qp-sticky');
   const btn = box.querySelector('.qp-yr-btn'), list = box.querySelector('.qp-yr-list');
   box.onclick = e => {
     const yr = e.target.closest('[data-year]');
