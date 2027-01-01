@@ -1,6 +1,7 @@
 /* प्रश्नपत्रको डिजाईन — shadow DOM भित्र मात्र लागू हुन्छ (एपको CSS सँग मिसिँदैन) */
 :host {
   all: initial;
+  visibility: inherit;        /* बन्द overlay भित्र लुक्नुपर्छ, नत्र अदृश्य भएर क्लिक रोक्छ */
   display: block;
   margin-top: 22px;
   font-family: 'Noto Serif Devanagari', 'Kokila', 'Mangal', 'Kohinoor Devanagari', serif;
