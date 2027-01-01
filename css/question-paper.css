@@ -19,6 +19,7 @@
 
 /* Continuous single-sheet paper (no gap between pages) */
 .paper {
+  border-radius: 12px;
   width: 100%;
   padding: 16mm 18mm 20mm;
   background-color: #fff;
