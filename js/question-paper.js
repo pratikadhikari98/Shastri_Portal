@@ -264,13 +264,14 @@ async function qpEdit(papers, id, year) {
   };
 }
 
-const QP_CAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3.5 2"/></svg>';
+/* सालका चार अंक २×२ खानामा */
+const qpDigits = year => `<span class="qp-digits" aria-hidden="true">${[...qpNp(year)].map(d => `<i>${d}</i>`).join('')}</span>`;
 
 /* विषयको नामको छेउमा साल छान्ने बटन */
 function qpYearPicker(papers, id, years, year) {
   const box = document.getElementById('qpYearBox');
   if (!box) return;
-  box.innerHTML = `<button type="button" class="qp-yr-btn" aria-label="साल छान्नुहोस्" aria-expanded="false">${QP_CAL}<span>${qpNp(year)}</span></button>
+  box.innerHTML = `<button type="button" class="qp-yr-btn" aria-label="साल ${qpNp(year)} — साल छान्नुहोस्" aria-expanded="false">${qpDigits(year)}</button>
     <div class="qp-yr-list" hidden>${years.map(y =>
       `<button type="button" class="${y === year ? 'active' : ''}" data-year="${y}"><span>${qpNp(y)}</span><span>${y === year ? '✓' : ''}</span></button>`).join('')}</div>`;
   box.hidden = false;
