@@ -67,9 +67,44 @@ async function qpRender(papers, paperId) {
 }
 
 /* ── प्रश्नपत्र सम्पादन: पत्रमै थिचेर लेख्ने, डिजाईन उस्तै रहन्छ ── */
-const QP_TOOLS = [['undo', '↶', 'पछाडि'], ['bold', '<b>B</b>', 'बोल्ड'], ['italic', '<i>I</i>', 'ढल्के'], ['underline', '<u>U</u>', 'धर्को'],
-  ['add', '+', 'पङ्क्ति'], ['del', '−', 'पङ्क्ति']];
-const QP_ROW = '.question-row, .short-q-row, .en-sub-row, .group-header-row, .sub-items > *, .inst-row, tr, p';
+const qpIco = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const qpSylIco = n => qpIco(SYL_TOOLS.find(t => t && t[0] === n)[2]);
+// [नाम, लेबल, आइकनको path वा null (पाठ्यक्रमकै आइकन)]
+const QP_FORMAT = [
+  ['undo', 'पछाडि', null], ['redo', 'अगाडि', '<path d="m15 14 5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/>'],
+  ['bold', 'बोल्ड', null], ['italic', 'ढल्के', null], ['under', 'धर्को', null],
+  ['strike', 'काट्ने', '<path d="M4 12h16M16 6a4 3 0 0 0-4-2c-2.5 0-4 1.3-4 3M8 17c.5 1.8 2 3 4.5 3s4-1.3 4-3.5"/>'], ['mark', 'हाइलाइट', null],
+  ['bigger', 'ठूलो', '<path d="M3 19 9 5l6 14M5 14h8M18 6v6M15 9h6"/>'], ['smaller', 'सानो', '<path d="M3 19 9 5l6 14M5 14h8M15 9h6"/>'],
+  ['left', 'बायाँ', '<path d="M3 6h18M3 10h12M3 14h18M3 18h12"/>'], ['center', 'बीचमा', null],
+  ['right', 'दायाँ', '<path d="M3 6h18M9 10h12M3 14h18M9 18h12"/>'], ['justify', 'बराबर', '<path d="M3 6h18M3 10h18M3 14h18M3 18h18"/>'],
+  ['clear', 'सफा', null]
+];
+const QP_INSERT = [
+  ['question', 'प्रश्न', '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>'],
+  ['or', 'अथवा', '<path d="M4 7h6l4 10h6M14 7h6"/>'],
+  ['group', 'समूह', '<path d="M6 4v16M18 4v16M6 12h12"/>'],
+  ['para', 'अनुच्छेद', '<path d="M4 6h16M8 10h12M8 14h12M4 18h16"/>'],
+  ['verse', 'श्लोक', '<path d="M7 7H4v5h3v1c0 2-1 3-3 4M17 7h-3v5h3v1c0 2-1 3-3 4"/>'],
+  ['marks', 'अंक', '<path d="M8 4H5v16h3M16 4h3v16h-3M12 9v6"/>'],
+  ['table', 'तालिका', null], ['line', 'रेखा', null],
+  ['copy', 'प्रतिलिपि', '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>'],
+  ['up', 'माथि', '<path d="M12 19V5M6 11l6-6 6 6"/>'], ['down', 'तल', '<path d="M12 5v14M6 13l6 6 6-6"/>'],
+  ['del', 'हटाउने', '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>'],
+  ['number', 'क्रम मिलाउ', null],
+  ['chars', 'चिन्ह', '<path d="M5 20h5v-3a7 7 0 1 1 4 0v3h5"/>']
+];
+const QP_CHARS = ['।', '॥', 'ऽ', 'ॐ', '‘’', '“”', '( )', '[ ]', '—', '–', '×', '=', '+', '…', ':-', '॰', '→', '√'];
+const QP_ROW = '.question-row, .short-q-row, .en-sub-row, .group-header-row, .or-label, .indent-text, .section-heading, .verse, .inst-row, .sub-items > *, hr, tr, p';
+const QP_NEW_Q = '<div class="short-q-row"><div class="short-q-num">०.</div><div>नयाँ प्रश्न ।</div></div>';
+const QP_BLOCKS = {
+  question: QP_NEW_Q,
+  or: '<div class="or-label">अथवा</div>',
+  group: '<div class="section-heading">समूहः</div><div class="group-header-row"><span>प्रश्नानामुत्तरं दीयताम् –</span><span class="q-mark-wide">२×५ = १०</span></div><div class="short-q-list">' + QP_NEW_Q + '</div>',
+  para: '<div class="indent-text">नयाँ अनुच्छेद</div>',
+  verse: '<div class="verse">“पहिलो पङ्क्ति ।<br>दोस्रो पङ्क्ति ॥”</div>',
+  table: '<table class="qp-table"><tr><td>१</td><td>२</td></tr><tr><td>३</td><td>४</td></tr></table>',
+  line: '<hr>'
+};
 
 function qpClean(el) {
   const c = el.cloneNode(true);
@@ -91,15 +126,48 @@ async function qpEdit(papers, id, year) {
   host.style.display = '';
   const headPen = document.getElementById('sylHeadPen'), headPenHtml = headPen.innerHTML;
   headPen.innerHTML = '';
-  body.innerHTML = `<div class="qp-tools">${QP_TOOLS.map(t =>
-      `<button type="button" data-tool="${t[0]}"><span>${t[1]}</span><small>${t[2]}</small></button>`).join('')}
-      <button type="button" class="qp-cancel" data-tool="cancel">रद्द</button><button type="button" class="qp-save" data-tool="save">सुरक्षित</button></div>
+  const btns = list => list.map(t => `<button type="button" data-tool="${t[0]}">${t[2] ? qpIco(t[2]) : qpSylIco(t[0])}<small>${t[1]}</small></button>`).join('');
+  body.innerHTML = `<div class="qp-tools">
+      <div class="qp-strip">${btns(QP_FORMAT)}</div>
+      <div class="qp-strip">${btns(QP_INSERT)}</div>
+      <div class="qp-strip qp-chars" hidden>${QP_CHARS.map(c => `<button type="button" data-char="${c}">${c}</button>`).join('')}</div>
+      <div class="qp-actions"><button type="button" class="qp-cancel" data-tool="cancel">रद्द</button><button type="button" class="qp-save" data-tool="save">सुरक्षित</button></div>
+    </div>
     <div class="paper qp-editing" lang="ne" contenteditable="true" spellcheck="false">${file.text}</div>`;
   const sheet = body.querySelector('.paper'), bar = body.querySelector('.qp-tools');
-  const first = qpClean(sheet), undo = [];
+  const first = qpClean(sheet), undo = [], redo = [];
   let row = null, last = 0;
-  const snap = () => { undo.push(sheet.innerHTML); if (undo.length > 60) undo.shift(); };
+  const snap = () => { undo.push(sheet.innerHTML); if (undo.length > 80) undo.shift(); redo.length = 0; };
   const leave = () => { headPen.innerHTML = headPenHtml; qpRender(papers, id); };
+  const select = el => {   // नयाँ थपिएको अक्षर छानेर राख्ने — टाइप गर्दा साटिन्छ
+    sheet.focus({ preventScroll: true });
+    const target = el.querySelector('.short-q-row > div:last-child') || el.querySelector('td, span') || el;
+    const rn = body.getRootNode(), range = document.createRange(), sel = rn.getSelection ? rn.getSelection() : document.getSelection();
+    range.selectNodeContents(target);
+    sel.removeAllRanges(); sel.addRange(range);
+    el.scrollIntoView({ block: 'nearest' });
+  };
+  const insert = kind => {
+    const box = document.createElement('div');
+    box.innerHTML = QP_BLOCKS[kind];
+    const nodes = [...box.children];
+    // समूह, तालिका, रेखा मुख्य तहमा; अरू थिचेको पङ्क्तिपछि
+    let at = row && sheet.contains(row) ? row : null;
+    if (at && (at.tagName === 'TR' || ['group', 'table', 'line'].includes(kind))) while (at.parentElement !== sheet) at = at.parentElement;
+    const end = sheet.querySelector('.end-marker');
+    if (at) at.after(...nodes); else if (end) end.before(...nodes); else sheet.append(...nodes);
+    row = nodes[nodes.length - 1];
+    if (kind !== 'line') select(nodes[0]);
+  };
+  const renumber = () => {
+    let n = null;
+    sheet.querySelectorAll('.short-q-num, .q-num').forEach(el => {
+      const m = el.textContent.trim().match(/^([०-९]+)(\s*[.।)]?)$/);
+      if (!m) return;
+      if (n === null) n = Number([...m[1]].map(d => '०१२३४५६७८९'.indexOf(d)).join('')) || 1;
+      el.textContent = qpNp(n++) + m[2];
+    });
+  };
 
   sheet.onclick = e => { row = e.target.closest(QP_ROW); };
   sheet.addEventListener('beforeinput', () => { if (Date.now() - last > 800) snap(); last = Date.now(); });
@@ -111,17 +179,33 @@ async function qpEdit(papers, id, year) {
     document.execCommand('insertText', false, e.clipboardData.getData('text/plain'));
   };
   bar.onpointerdown = bar.onmousedown = e => e.preventDefault();   // छानिएको अक्षर नहटोस्
+  const exec = (cmd, val) => document.execCommand(cmd, false, val);
   bar.onclick = async e => {
     const btn = e.target.closest('button');
     if (!btn) return;
     const tool = btn.dataset.tool;
-    if (tool === 'undo') {
-      if (undo.length) { sheet.innerHTML = undo.pop(); row = null; last = 0; }
-    } else if (tool === 'add' || tool === 'del') {
-      if (!row || !sheet.contains(row)) { toast('पहिले कुनै पङ्क्तिमा थिच्नुहोस्'); return; }
+    const needRow = () => { if (row && sheet.contains(row)) return true; toast('पहिले कुनै पङ्क्तिमा थिच्नुहोस्'); return false; };
+    if (btn.dataset.char) {
+      snap(); last = Date.now();
+      const c = btn.dataset.char;
+      exec('insertText', c === '( )' ? '()' : c === '[ ]' ? '[]' : c);
+    } else if (tool === 'chars') {
+      const panel = bar.querySelector('.qp-chars');
+      panel.hidden = !panel.hidden;
+    } else if (tool === 'undo' || tool === 'redo') {
+      const from = tool === 'undo' ? undo : redo, to = tool === 'undo' ? redo : undo;
+      if (from.length) { to.push(sheet.innerHTML); sheet.innerHTML = from.pop(); row = null; last = 0; }
+    } else if (QP_BLOCKS[tool]) {
+      snap(); last = 0; insert(tool);
+    } else if (tool === 'number') {
+      snap(); last = 0; renumber();
+    } else if (['copy', 'del', 'up', 'down'].includes(tool)) {
+      if (!needRow()) return;
       snap(); last = 0;
-      if (tool === 'add') { const copy = row.cloneNode(true); row.after(copy); row = copy; }
-      else { row.remove(); row = null; }
+      if (tool === 'copy') { const copy = row.cloneNode(true); row.after(copy); row = copy; }
+      else if (tool === 'del') { row.remove(); row = null; }
+      else if (tool === 'up' && row.previousElementSibling) row.previousElementSibling.before(row);
+      else if (tool === 'down' && row.nextElementSibling) row.nextElementSibling.after(row);
     } else if (tool === 'cancel') {
       if (qpClean(sheet) === first || confirm('परिवर्तन सुरक्षित नगरी निस्कने?')) leave();
     } else if (tool === 'save') {
@@ -140,7 +224,17 @@ async function qpEdit(papers, id, year) {
       if (body.contains(btn)) leave();
     } else {
       snap(); last = Date.now();
-      document.execCommand(tool);
+      if (tool === 'marks') exec('insertText', ' [५]');
+      else if (tool === 'mark' || tool === 'bigger' || tool === 'smaller') {
+        exec('styleWithCSS', true);
+        if (tool === 'mark') exec('hiliteColor', /255,\s*245,\s*157/.test(document.queryCommandValue('backColor')) ? 'transparent' : '#fff59d');
+        else {
+          const size = Number(document.queryCommandValue('fontSize')) || 3;
+          exec('fontSize', Math.min(7, Math.max(1, size + (tool === 'bigger' ? 1 : -1))));
+        }
+        exec('styleWithCSS', false);
+      } else exec({ bold: 'bold', italic: 'italic', under: 'underline', strike: 'strikeThrough', left: 'justifyLeft',
+        center: 'justifyCenter', right: 'justifyRight', justify: 'justifyFull', clear: 'removeFormat' }[tool]);
     }
   };
 }
