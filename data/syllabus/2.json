@@ -1,0 +1,1329 @@
+{
+ "nepali": [
+  {
+   "id": "y2-enep-401",
+   "title": "नेपाली कविता र काव्य",
+   "codeBadge": "नेपा. ४०१",
+   "subtitle": "स्तर: शास्त्री | वर्ष: द्वितीय | पत्र: ऐच्छिक नेपाली तृतीय",
+   "full": [
+    {
+     "title": "१. पाठ्यांशको परिचय",
+     "paras": [
+      "नेपाल संस्कृत विश्वविद्यालयद्वारा सञ्चालित चारवर्षे शास्त्री तहअन्तर्गत पहिलो वर्षको अध्ययन पूरा गरेका विद्यार्थीलाई स्तरअनुरूप नेपाली भाषा साहित्यभित्रका कविता, खण्डकाव्य/लामो कविता र महाकाव्यलगायतका विषयमा सैद्धान्तिक ज्ञानसहित निर्धारित पाठ्यवस्तुको व्याख्या, विवेचना र प्रयोगमा समेत सक्षम बनाउने उद्देश्यले यो पाठ्यक्रम निर्माण गरिएको छ । यसअन्तर्गत कविता, खण्डकाव्य र महाकाव्यसिद्धान्तन्न तिनको विकासक्रमन्न निर्धारित पाठ्यांश र उत्तरवर्ती नेपाली कविताको अध्ययनसमेतका पाठ्यसामग्री रहेका छन् । यो पाठ्यक्रम नेपाली कविता/काव्यपरम्पराको दीर्घकालीन इतिहास, परिमाणात्मक र गुणात्मक पक्ष तथा विश्व परिवेशमा फैलिँदै गएको विस्तृत आयतनलगायतको पृष्ठभूमिलाई ध्यानमा राखी प्रतिनिधिमूलक तथा समावेशी किसिमबाट विद्यार्थीको तह र क्षमताअनुरुप तयार पारिएको छ ।"
+     ]
+    },
+    {
+     "title": "२. पाठ्यांशको सामान्य उद्देश्य",
+     "paras": [
+      "यस पाठ्यक्रमको अध्ययनपश्चात् विद्यार्थीहरू नेपाली कविता, खण्डकाव्य/लामो कविता र महाकाव्यको सैद्धान्तिक अवधारणा र विकासबारे संज्ञान प्राप्त गरी निर्धारित पाठ्यांगको विषयवस्तु, शिल्पसौन्दर्य र उद्देश्यलगायत विधातात्त्तिक अध्ययन तथा विश्लेषणसहित साहित्यिक आस्वादन लिँदै विषयवस्तु केन्द्रित ज्ञान प्राप्त गरी त्यसको प्रयोग गर्न सक्षम हुने छन् ।"
+     ]
+    },
+    {
+     "title": "३. पाठ्यांशको विशिष्ट उद्देश्य र पाठ्यविषय",
+     "paras": [
+      "§प्रकरण (क)",
+      "§एकाइ एक : कविता सिद्धान्त र नेपाली कविताको विकासक्रम (अङ्क १० फाठ्यघण्टा १६)",
+      "अ. विशिष्ट उद्देश्य",
+      "• कविताको परिचय/परिभाषा दिन र सिद्धान्तका आधारमा कविताको विवेचना गर्न ।",
+      "• आधुनिक नेपाली कविताको पूर्ववर्ती र उत्तरवर्ती चरणको विकासक्रम तथा प्रमुख मोड र प्रवृत्तिको समीक्षा गर्न ।",
+      "आ. पाठ्यविषय",
+      "१. कविताको सैद्धान्तिक स्वरुप (परिभाषा, तत्व र वर्गीकरण, संरचनात्मक वर्गीकरणसमेत)",
+      "२. आधुनिक नेपाली कविताको पूर्ववर्ती चरण (वि.सं १९७६ देखि २०३५ सम्म) को विकासप्रक्रिया र धारागत प्रवृत्ति",
+      "(क) पूर्ववर्ती चरणको राजनीतिक, सामाजिक, सांस्कृतिक, साहित्यिक र साञ्चारिक पृष्ठभूमि",
+      "(ख) परिष्कारवादी धाराका प्रमुख प्रतिभा र प्रवृत्ति",
+      "(ग) स्वच्छन्दतावादी/प्रगतिवादी धाराका प्रमुख प्रतिभा र प्रवृत्ति (घ प्रयोगवादी धाराका प्रमुख प्रतिभा र प्रवृत्ति",
+      "३. आधुनिक नेपाली कविताको उत्तरवर्ती चरण (वि.सं २०३६ देखि हालसम्म) को विकासप्रक्रिया र धारागत प्रवृत्ति",
+      "(क) उत्तरवर्ती चरणको राजनीतिक, सामाजिक, सांस्कृतिक, साहित्यिक र साञ्चारिक पृष्ठभूमि",
+      "(ख) गद्यकविताका प्रमुख प्रतिभा र प्रवृत्ति प्रवृत्ति",
+      "(ग) छन्दोबद्धकविताका प्रमुख प्रतिभा र प्रवृत्ति प्रवृत्ति",
+      "(घ) गीतगजलका प्रमुख प्रतिभा र प्रवृत्ति प्रवृत्ति",
+      "(ङ) बालकविताका प्रमुख प्रतिभा र प्रवृत्ति प्रवृत्ति",
+      "§एकाइ दुई : पूर्ववर्ती चरणका आधुनिक नेपाली कविता (अङ्क २४, पाठ्यघण्टा",
+      "३८ )",
+      "अ. विशिष्ट उद्देश्य",
+      "• पूर्ववर्ती चरणका निर्धारित कविको काव्ययात्रा र काव्यप्रवृत्ति ठम्याई लेख्न ।",
+      "• पूर्ववर्ती चरणका निर्धारित कविताको विषयवस्तु पहिचान गरी निर्धारित कवितांशको व्याख्या गर्न ।",
+      "आ. पाठ्यविषय",
+      "१. लेखनाथ पौड्याल र उनको कालमहिमा कविता",
+      "२. बालकृष्ण सम र उनको कविताको व्याप्ति कविता",
+      "३. लक्ष्मीप्रसाद देवकोटा र उनको हामी नेपाली कविता",
+      "४. सिद्धिचरण श्रेष्ठ र उनको राष्ट्रिय गीत कविता",
+      "५. माधव घिमिरे र उनको कालीगण्डकी कविता",
+      "६. गोपालप्रसाद रिमाल र उनको प्रति कविता",
+      "७. भूपी शेरचन र उनको मैनबत्तीको शिखा कविता ठ. पारिजात र उनको बैँसालु वर्तमान कविता",
+      "९. युद्धप्रसाद मिश्र र उनको प्रजलन कविता",
+      "१०. मोहन कोइराला र उनको सडकमा हुस्से कविता",
+      "११. वैरागी काइँला र उनको मातेको मान्छेको भाषण मध्यरातपछिको सडकसित कविता ।",
+      "§एकाइ तीन : उत्तरवर्ती चरणका आधुनिक नेपाली कविता : निर्धारित कविताका विशिष्ट पङ्क्तिको व्याख्यासमेत । (अङ्क १६, पाठ्यघण्टा २६)",
+      "अ. विशिष्ट उद्देश्य",
+      "• उत्तरवर्ती चरणका निर्धारित कविको काव्ययात्रा र काव्यप्रवृत्ति ठम्याई लेख्न ।",
+      "• उत्तरवर्ती चरणका निर्धारित कविताको विषयवस्तु पहिचान गरी निर्धारित कवितांशको व्याख्या गर्न ।",
+      "आ. पाठ्यविषय",
+      "१. बानिरा गिरी र उनको पशुगायत्री कविता",
+      "२. घनश्याम कँडेल र उनको खोजेको छ अँध्यारोले कविता",
+      "३. गोविन्दराज विनोदी र उनको घाम कविता",
+      "४. बुँद राना र उनको काँडामा टेकी... गजल",
+      "५. कृष्णहरि बराल र उनको कर्म गरौँ गीत",
+      "६१. अमर गिरी र उनको घाम छेक्ने पहाड कविता",
+      "७. श्रवण मुकारुङ र उनको देश खोन्दै जाँदा कविता ठ. मञ्जु तिवारी र उनको काँचुलीको .रङ्गमञ्चको पछाडि अगाडि कविता",
+      "§प्रकरण: ख",
+      "§एकाइ चार : खण्डकाव्यसिद्धान्त, नेपाली खण्डकाव्यको विकासक्रम र प्रतिनिधि नेपाली खण्डकाव्य/ लामो कविता (अङ्क २४, पाठ्यघण्टा ३८)",
+      "अ. विशिष्ट उद्देश्य",
+      "• खण्डकाव्यसिद्धान्तको वर्णन गरी विश्लेषणमा त्यसको प्रयोग गर्न र त्यसका आधारमा नेपाली खण्डकाव्यको विवेचना गर्न ।",
+      "• आधुनिक नेपाली खण्डकाव्यको विकासक्रम तथा प्रमुख मोड पहिचान गर्न र त्यसका आधारमा नेपाली खण्डकाव्यहरुको विवेचना गर्न ।",
+      "• प्रतिनिधि नेपाली खण्डकाव्यकारको काव्ययात्रा र प्रवृत्ति पहिचान गर्न तथा त्यसका आधारमा छनोट गरिएका खण्डकाव्यको विवेचना गर्न ।",
+      "• निर्धारित खण्डकाव्यहरुको पठन, आस्वादन, विवेचना तथा विशिष्ट पङ्क्तिको विश्लेषण गर्न ।",
+      "आ. पाठ्यविषय १ खण्डकाव्यको सैद्धान्तिक स्वरुप (परिभाषा, तत्व, वर्गीकरण र लामोकविताका अभिलक्षणसमेत) २ नेपाली खण्डकाव्यको विकासप्रक्रिया र चरणगत प्रवृत्ति ३ प्रतिनिधि आधुनिक नेपाली खण्डकाव्य र लामोकविता",
+      "(क) खण्डकाव्यकार लेखनाथ पौड्याल र उनको क्रतुविचार खण्डकाव्य",
+      "(ख) खण्डकाव्यकार लक्ष्मीप्रसाद देवकोटा र उनको लुनी खण्डकाव्य",
+      "(ग) खण्डकाव्यकार माधव घिमिरे र उनको राष्ट्रनिर्माता खण्डकाव्य",
+      "(घ) कवि मोहन कोइराला र उनको र उनको नदी किनाराका माझी लामोकविता",
+      "(ङ) कवि तोया गुरुङ र उनको सूर्यदह लामोकविता",
+      "§प्रकरण: ग",
+      "§एकाइ पाँच : महाकाव्यसिद्धान्त, नेपाली महाकाव्यको विकासक्रम तथा प्रतिनिधि नेपाली महाकाव्य (अङ्क २६, फठ्यघण्टा ४२)",
+      "अ. विशिष्ट उद्देश्य",
+      "• महाकाव्यसिद्धान्तबारे जानकारी प्राप्त गरी त्यसका आधारमा नेपाली महाकाव्यको विवेचना गर्न ।",
+      "• आधुनिक नेपाली महाकाव्यको विकासक्रम तथा प्रमुख मोड र प्रवृत्तिको पहिचान गरी तिनको समीक्षा गर्न र निर्धारित खण्डकाव्यहरुको विवेचना गर्न ।",
+      "• प्रतिनिधि नेपाली महाकाव्यकारको महाकाव्ययात्रा र प्रवृत्ति पहिचान गरी समीक्षा गर्न ।",
+      "• निर्धारित महाकाव्यहरुको विवेचना तथा विशिष्ट पङ्क्तिको विश्लेषण गर्न ।",
+      "आ. पाठ्यविषय १ महाकाव्यको सैद्धान्तिक स्वरुप : परिभाषा, तत्व र वर्गीकरण (महाकाव्यका पौरस्त्य तथा पाश्चात्य मान्यताको तुलनासहित)",
+      "२. नेपाली महाकाव्यको विकासप्रक्रिया र चरणगत प्रवृत्ति",
+      "३. प्रतिनिधि आधुनिक नेपाली महाकाव्य",
+      "(क) महाकवि लक्ष्मीप्रसाद देवकोयका महाकाव्ययात्रा र प्रवृत्ति तथा उनको सलोचना महाकाव्य (सप्रसङ्ग व्याख्या ३-६ सर्ग)",
+      "(ख) महाकवि भानुभक्त पोखरेलको महाकाव्ययात्रा र प्रवृत्ति तथा उनका जागृतिराग महाकाव्य (सप्रसङ्ग व्याख्या ४-७ सर्ग)"
+     ]
+    },
+    {
+     "title": "४. शिक्षणविधि",
+     "paras": [
+      "कक्षागत व्याख्यान, प्रश्नोत्तर, छलफल, कक्षाकार्य, गृहकार्य, समूहकार्य, परियोजना आदि ।",
+      "५ मूल्याङकन विधि विद्यार्थीहरूको मूल्याङ्कन आन्तरिक र बाह्य परीक्षा गरी दुई तहमा गरिने छ ।",
+      "आन्तरिक मूल्याङ्कनको अङ्कभार २० पूर्णाङ्क हुने छ र बाह्य परीक्षाको अङ्कभार 5० पूर्णाङ्क हुने छ। आन्तिरिक मूल्याङ्कन तोकिएबमोजिम हुने छ।",
+      "बाह्य परीक्षा वा अन्तिम मूल्याङ्कन १०० पूर्णाङ्कमा लिइने छ । यसका लागि विशिष्टीकरण तालिका (ग्रिड लाई आधार बनाइने छ । यस्तो ढाँचा निर्माण गर्दा निर्धारित पाठ्यक्रमले अवलम्बन गरेको पद्धतिअनुरूप परीक्षार्थीको सीप वा दक्षता मूल्याङ्कन हुने र विभिन्न एकाइहरूका निम्ति छुट्याइएको अङ्कभारमा सन्तुलन कायम हुने विधि अवलम्बन गरिने छ।"
+     ]
+    },
+    {
+     "title": "पाठ्यपुस्तक",
+     "paras": [
+      "कृष्णहरि बराल, एक फूल अनेक पत्र, ललितपुर : साझा प्रकाशन ।",
+      "घटराज भट्टराई र शरच्चन्द्र भट्टराई (सम्पा), प्राचीन नेपाली एड लालितपुर : साझा प्रकाशन ।",
+      "प्रतापचन्द्र प्रधान (सम्पा, प्रतिनिधि आधुनिक नेपाली लायाकविता काठमाडौँ : नेपाल राजकीय प्रज्ञा-प्रतिष्ठान ।",
+      "बुँद राना, चल्दै छ जिन्दगी काठमाडौँ : अनाममण्डली भानुभक्त पोखरेल, जाग्रतिराण काठमाडौँ : लेखक स्वयम् माधव घिमिरे राष्ट्रनिर्वाता (खण्डकाव्य) ललितपुर : साझा प्रकाशन ।",
+      "मोहन कोइराला नदीकिनाराका माझी काठमाडौँ : हिमाली शिशु संस्थान ।",
+      "लक्ष्मणप्रसाद गौतम र नेत्र एटम (सम्पा), श्ज्ञा आधुनिक नेपाली कविता काठमाडौँ : नेपाल प्रज्ञा-प्रतिष्ठान ।",
+      "लक्ष्मणप्रसाद गौतम र अरु (सम्पा), प्रज्ञा यपकालीन प्रतिनिधि नेपाली कविता काठमाडौँ :",
+      "नेपाल प्रज्ञा-प्रतिष्ठान ।",
+      "लक्ष्मीप्रसाद देवकोटा, सुलोचना (महाकाव्य), ललितपुर : साझा प्रकाशन ।",
+      "लेखनाथ पौड्याल, क्रठुविचार (खण्डकाव्य), ललितपुर : साझा प्रकाशन ।",
+      "वासुदेव त्रिपाठी र अन्य (सम्पा), नेपाली कविता थाग २ ललितपुर : साझा प्रकाशन ।",
+      "सन्दर्भपुस्तक कुमारबहादुर जोशी, सहाकवि लक्ष्मीप्रसाद देवकोटा रउनका महाकाव्य ललितपुर : साझा प्रकाशन कृष्ण गौतम, देवकोटाका श्रबन्धकाव्यु ललितपुर : साझा प्रकाशन ।",
+      "खगेन्द्रप्रसाद लुइटेल, कविता सिद्धान्त र नेपाली कविताको इतिहास नेपाल राजकीय प्रज्ञा- प्रतिष्ठान महादेव अवस्थी, आधुनिक नेपाली यहाकाव्य र खण्डकाव्य विमर्श काठमाडौँ : इन्टेलेक्चुएल बुक प्यालेस ।",
+      "रामप्रसाद ज्ञवाली, महाकाव्य सिद्धान्त र नेपाली प्रयोग काठमाडौँ : ऐरावती प्रकाशन ।",
+      "लक्ष्मणप्रसाद गौतम, समकालीन नेपाली कविताका प्रवृत्ति काठमाडौँ : पैरवी प्रकाशन ।",
+      "लक्ष्मणप्रसाद गौतम, कविताको सैद्धान्तिक विमर्श, काठमाडौँ : पाठ्यसामग्री प्रकाशन ।",
+      "लेखप्रसाद निरौला, राष्ट्रकाविको खण्डकाव्यकारिता काठमाडौँ : सनराइज पब्लिकेसन ।",
+      "वासुदेव त्रिपाठी, सिहावलोकन ललितपुर : साझा प्रकाशन ।",
+      "हेमनाथ पौडेल, प्रगतिवादी द्रष्टिया कवि र कविता काठमाडौँ : पैरवी प्रकाशन ।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2-enep-402",
+   "title": "आधुनिक नेपाली नाटक तथा निबन्ध",
+   "codeBadge": "नेपा. ४०२",
+   "subtitle": "स्तर: शास्त्री | वर्ष: द्वितीय | पत्र: ऐच्छिक नेपाली चतुर्थ",
+   "full": [
+    {
+     "title": "१. पाठ्यांश परिचय",
+     "paras": [
+      "यो पाठ्यांश चार वर्षे शास्त्री तहमा ख वर्गअन्तर्गत नेपाली मूल विषय लिई अध्ययन गर्न चाहने विद्यार्थीहरुका लागि निर्माण गरिएको छ । यसमा आधुनिक नेपाली नाटक तथा निबन्ध गरी दुई भिन्न विषय क्षेत्रसँग सम्बन्धित पाठ्यांश समावेश गरिएको छ । आधुनिक नेपाली नाटकअन्तर्गत नाट्य सिद्धान्त र आधुनिक नेपाली नाटक (एकाङ्की/लघुनाटक) को उद्भवदेखि उत्तरवर्ती चरणसम्मको विकासक्रम र दुबै चरणका प्रमुख नाटककार तथा तिनका रचना समावेश गरिएका छन् भने आधुनिक नेपाली निबन्ध (नियात्रा, संस्मरण र आत्मजीवनी सहित) अन्तर्गत निबन्धसिद्धान्त र आधुनिक नेपाली निबन्धको प्रारम्भदेखि उत्तरवर्ती चरणसम्मको विकासक्रमका साथै प्रमुख निबन्धकार र तिनका रचना समावेश गरिएका छन् ।"
+     ]
+    },
+    {
+     "title": "२.पाठ्यांशको सामान्य उद्देश्य",
+     "paras": [
+      "यस पाठ्यांशको अध्ययनपछि विद्यार्थीहरु नाट्यसिद्धान्त (एकाङ्को वा लघु नाटकसहित) को ज्ञान प्राप्त गर्न, आधुनिक नेपाली नाटक (एकाङ्की वा लघु नाटकसहित) को विकासक्रम पहिल्याउन र विभिन्न चरणका प्रमुख नाटककार (एकाङ्की वा लघु नाटकसहित) का रचनाको आस्वादन गरी सैद्धान्तिक आधारसहित विवेचना गर्न एवम् निबन्ध सिद्धान्त (नियात्रा, संस्मरण आदिसहित) को जानकारी प्राप्त गर्न, आधुनिक नेपाली नाटक (एकाङ्की वा लघु नाटकसहित) को विकासक्रम पहिल्याउन र विभिन्न चरणका प्रमुख नाटककार (एकाङ्की वा लघु नाटकसहित) का रचनाको आस्वादन गरी सैद्धान्तिक आधारसहित विवेचना गर्न समर्थ हुने छन् ।"
+     ]
+    },
+    {
+     "title": "३. पाठ्यांशका विशिष्ट उद्देश्य र पाठ्यविषयको संयोजन",
+     "paras": [
+      "§प्रकरण (क) आधुनिक नेपाली नाटक",
+      "§एकाइ एक- नाट्यसिद्धान्त तथा नेपाली नाटकको विकासक्रम (अङ्क १५, पाठघण्या",
+      "२२)",
+      "अ. विशिष्ट उद्देश्य",
+      "• नारक (एकाङ्की वा लघुनाटकसमेत) को सिद्धान्तको परिचय दिन र तिनका आधारमा समीक्षा गर्न ।",
+      "• आधुनिक नाटक (एकाङ्की वा लघुनाटक) का प्रमुख धारा, प्रतिभा र प्रवृत्तिको विवेचना गर्न ।",
+      "आ. पाठ्यविषय",
+      "• नाटक (एकाङ्की वा लघुनाटकसमेत) को परिभाषा र तत्त्व (पौरस्त्य र पाश्चात्य नाट्यमान्यतासहित)",
+      "• नाटकका प्रकार : रूपक र उपरूपक, सुखान्त र दुःखान्त, स्वच्छन्दतावादी र यथार्थवादी, प्रयोगशील र उत्तरआधुनिक",
+      "• नास्यशिल्प : रङ्गमञ्च शिल्प, रेडियो नाट्यशिल्प, गीति नाट्यशिल्प, सडक नाट्यशिल्प, टेलिनाट्यशिल्प",
+      "• आधुनिक नेपाली नाटक (एकाङ्की वा लघुनाटक समेत) को प्रवर्तन तथा पूर्वार््धका प्रमुख धारा, प्रतिभा र प्रवृत्ति",
+      "• आधुनिक नेपाली नाटक (एकाङ्की वा लघुनाटक समेत) को उत्तराष््धका प्रमुख धारा, प्रतिभा र प्रवृत्ति",
+      "§एकाइ दुई- पूर्वार्धका प्रतिनिधि नेपाली नाटककार र तिनका नाट्यकृतिको विवेचना (अङ्क २०, पाठघण्य २०)",
+      "अ. विशिष्ट उद्देश्य",
+      "• आधुनिक नेपाली नाटकको पूर्वार््धका प्रमुख नाटककार र तिनका नाट्यप्रवृत्तिबारे जानकारी प्रदान गर्नु ।",
+      "• छनोट गरिएका नाट्यरचना (एकाङ्की वा लघुनारटकसमेत) को आस्वादन र विवेचनात्मक सिप विकास गर्नु ।",
+      "आ. पाठ्यविषय",
+      "• बालकृष्ण समको अन्धवेग (नाटक)",
+      "• भीमनिधि तिवारीको साँढे (लघुनाटक)",
+      "• गोपालप्रसाद रियालको मसान (नाटक)",
+      "• हृदयचन्द्रसिंह प्रधानको गङ्ग्रलालको चिता (लघुनाटक)",
+      "• गोविन्दबहादुर मल्ल गोठालेको क्रान्तिको एष्ठभूमि (लघुनाटक)",
+      "• विजय मल्लको सानिस र गुखुन्डो (नाटक)",
+      "§एकाइ तीन- उत्तराद्धका प्रतिनिधि नेपाली नाटककार तिनका नाट्यकृति (अङ्क १५, पाठघण्टा",
+      "२२)",
+      "अ. विशिष्ट उद्देश्य",
+      "• आधुनिक नेपाली नाटकको उत्तरार््धका प्रतिनिधि नाटककार र तिनका नाट्यप्रवृत्तिको समीक्षा गर्न ।",
+      "• छनोट गरिएका नास्यरचना (एकाङ्को वा लघुनाटकसमेत) को आस्वादन गरी विवेचना गर्न ।",
+      "आ. पाठ्यविषय",
+      "• माधव घिमिरेको देउको (गीतिनाटक) मोहनराज शर्माको जेमन्त (लघुनाटक)",
+      "• सरुभक्तको निमाकीय (नाटक)",
+      "• अभि सुवेदीको समय शरीर यात्रा (लघुनारटक)",
+      "• अशेष मल्लको हाम्री वसन्त खोजिरहेछौं (लघुनाटक)",
+      "• कृष्ण शाह यात्रीको फीडा आरोहण (लघुनाटक)",
+      "• प्रवीण पुमाको निनारस्मा (लघुनाटक)",
+      "§प्रकरण (ख) आधुनिक नेपाली निबन्ध",
+      "§एकाइ चारः निबन्ध सिद्धान्त र नेपाली निबन्धको विकासक्रम (अङ्क १५, पाठघण्टा २२)",
+      "अ. विशिष्ट उद्देश्य",
+      "• निबन्ध र अन्य आत्मपरक साहित्य (जीवनी, आत्मकथा, यात्रासाहित्य, संस्मरण आदि) को सैद्धान्तिक परिचय दिन ।",
+      "• निबन्ध र अन्य आत्मपरक साहित्यका प्रमुख धारा, प्रतिभा र प्रवृत्तिको ज्ञान गरी विवेचना गर्न ।",
+      "आ. पाठ्यविषय",
+      "• निबन्ध र अन्य आत्मपरक साहित्यका परिभाषा र तत्व",
+      "• निबन्ध र अन्य आत्मपरक साहित्यमा पाइने समानता र असमानता",
+      "• आधुनिक नेपाली निबन्ध र अन्य आत्मपरक साहित्यको प्रवर्तन",
+      "• आधुनिक नेपाली निबन्ध र अन्य आत्मपरक साहित्यको पूर्वार््धका प्रमुख धारा, प्रतिभा र प्रवृत्ति",
+      "• आधुनिक नेपाली निबन्ध र अन्य आत्मपरक साहित्यको उत्तरार््धका प्रमुख धारा, प्रतिभा र प्रवृत्ति",
+      "§एकाइ पाँच : पूर्वाद्धका प्रतिनिधि नेपाली निबन्धकार र तिनका निबन्ध (अङ्क १५, पाठघण्य",
+      "२२)",
+      "अ. विशिष्ट उद्देश्य",
+      "• आधुनिक नेपाली निबन्ध र अन्य आत्मपरक साहित्यको पूर्वार््धका प्रमुख निबन्धकार र तिनका निबन्धप्रवृत्तिबारे जानकारी प्राप्त गरी समीक्षा गर्न ।",
+      "• छनोट गरिएका निवन्ध र अन्य आत्मपरक रचनाको आस्वादन र विवेचनात्मक सिप विकास गर्नु ।",
+      "आ. पाठ्यविषय",
+      "• लक्ष्मीप्रसाद देवकोटाको शिक्षा (निबन्ध)",
+      "• केशवराज पिँडालीको खै खै (हास्यव्यङ्ग्य)",
+      "• श्यामप्रसाद शर्माको लोग्ने मानिस, स्वास्नीमानिस (पत्रसाहित्य)",
+      "• शङ्कर लामिछानेको जीवन एक प्राध्यापक (निबन्ध)",
+      "• भैरव अर्यालको साथी, साथी र साथी (हास्यव्यङ्ग्य निवन्ध)",
+      "• कृष्णचन्द्रसिंह प्रधानको साहित्य र हावापानी (निबन्ध)",
+      "• कमल दीक्षितको उखान मिलेन (यात्रा साहित्य)",
+      "• तारानाथ शर्माको बैकिनीका आँसुमा बग्छ बयलपाटा (यात्रा साहित्य)",
+      "§एकाइ पाँच : उत्तरा्धका प्रतिनिधि नेपाली निबन्धकार र तिनका निबन्ध (अङ्क २०, पाठ्घण्य २०)",
+      "अ. विशिष्ट उद्देश्य",
+      "• आधुनिक नेपाली निबन्ध र अन्य आत्मपरक साहित्यको पूर्वार््धका प्रमुख निबन्धकार र तिनका निबन्धप्रवृत्तिबारे जानकारी प्रदान गर्नु ।",
+      "• छनोट गरिएका निवन्ध र अन्य आत्मपरक रचनाको आस्वादन र विवेचनात्मक सिप विकास गर्नु ।",
+      "आ. पाठ्यविषय",
+      "• वीपी कोइरालाको आत्मवृत्तान्त (आत्मकथा) 3५?",
+      "• पारिजातको एउटा चित्रमय सुरुवात (आत्मकथा)",
+      "• राममणि रिसालको दुःख किन दुखगर्छ (निबन्ध)",
+      "• मोदनाथ प्रश्रितको मृत्युसँगको जम्काभेट (निबन्ध)",
+      "• किशोर नेपालको मृत्यु र मनस्थिति (निबन्ध)",
+      "• दुर्गाप्रसाद भण्डारीको श्लेषमान्तक वनभित्र (पत्रसाहित्य)",
+      "• राजेन्द्र सुवेदीको म हुँ औँला नकाटिएको एकलव्य (निबन्ध)",
+      "• मञ्जुलको शुभ प्रभात, शुभप्रभात भन्दै (संस्मरण)",
+      "• श्रीओम श्रेष्ठ रोदनको प्रारम्भ, पुनः प्रारम्भ (निबन्ध)",
+      "• दीनानाथ शर्माको सपनाको संसार (निबन्ध)",
+      "• सृजन लम्सालको रावण कहिल्यै मर्दैन (निबन्ध)",
+      "• जय छाङ्छाको गायकी बालुवाको साथमा (यात्रासाहित्य)",
+      "• रामप्रसाद पन्तको मेरो भाषा, मेरो गौरव : सिजा (यात्रासाहित्य)"
+     ]
+    },
+    {
+     "title": "४. शिक्षण विधि",
+     "paras": [
+      "व्याख्यान, प्रदर्शन, मानक वाचन, प्रश्नोत्तर, छलफल, गृहकार्य, परियोजना आदि ।"
+     ]
+    },
+    {
+     "title": "५. मूल्याङ्कन विधि",
+     "paras": [
+      "विद्यार्थीहरूको मूल्याङ्कन आन्तरिक र बाह्य परीक्षा गरी दुई तहमा गरिने छ ।",
+      "आन्तरिक मूल्याङ्कनको अङ्कभार २० पूर्णाङ्क हुने छ र बाह्य परीक्षाको अङ्कभार 5० पूर्णाङ्क हुने छ। आन्तिरिक मूल्याङ्कन तोकिएबमोजिम हुनेछ ।",
+      "बाह्य परीक्षा वा अन्तिम मूल्याङ्कन १०० पूर्णाङ्कमा लिइने छ । यसका लागि विशिष्टीकरण तालिका (ग्रिड लाई आधार बनाइने छ । यस्तो ढाँचा निर्माण गर्दा निर्धारित पाठ्यक्रमले अवलम्बन गरेको पद्धतिअनुरूप परीक्षार्थीको सिप वा दक्षता मूल्याङ्कन हुने र विभिन्न एकाइहरूका निम्ति छुट्याइएको अङ्कभारमा सन्तुलन कायम हुने विधि अवलम्बन गरिने छ।"
+     ]
+    },
+    {
+     "title": "पाठ्यपुस्तक (आधुनिक नेपाली नाटक)",
+     "paras": [
+      "अभि सुवेदी, समय शरीर यात्रा (लघुनाटक), चिरिएका साँझेहरू भृकुटी एकेडेमिक पब्लिकेसन्स, काठमाडौँ ।",
+      "कृष्ण शाह यात्री, पीडा आरोहण (लघुनाटक), अतिरिक्त यात्रा, डीकुरा पब्लिकेसन्स, काठमाडौँ गोपालप्रसाद रिमाल, मसान, साझा प्रकाशन, ललितपुर ।",
+      "प्रवीण पुमा, निनाम्मा (लघुनाटक) सुस्निमा-पारोहाङ विष्णु राई, काठमाडौँ ।",
+      "बालकृष्ण सम, अन्धबेग साझा प्रकाशन, ललितपुर ।",
+      "माधव घिमिरे, देउकी (गीतिनाटक), साझा प्रकाशन, ललितपुर ।",
+      "मोहनराज शर्मा, जेयन्त/यसा नेपाल राजकीय प्रज्ञा-प्रतिष्ठान : काठमाडौँ ।",
+      "ब्रतराज आचार्य (सम्पा.), आधुनिक नेपाली नाटक- धाग १, साझा प्रकाशन : ललितपुर ।",
+      "हृदयचन्द्रसिंह प्रधान, केही नेपाली नाटक, साझा प्रकाशन : ललितपुर ।",
+      "सन्दर्भ समग्री (आधुनिक नेपाली नाटक) अधिकारी, रामलाल, नेपाली एकाङ्की यात्रा, श्याम ब्रदर्श, दार्जिलिङ ।",
+      "आचार्य, ब्रतराज (सम्पा.), आशुनिक नेपाली नाटक- भाग २ साझा प्रकाशन : ललितपुर ।",
+      "उपाध्याय, केशवप्रसाद, नाटकको अध्ययन साझा प्रकाशन, ललितपुर ।",
+      "उपाध्याय, केशवप्रसाद, नेपाली नाटक र रङ्गमञ्च विद्यार्थी पुस्तक भण्डार, काठमाडौँ ।",
+      "उपाध्याय, केशवप्रसाद, नेपाली नाटक र नाटककार साझा प्रकाशन : ललितपुर ।",
+      "पराजुली, राजेन्द्र र विप्लख ढकाल (सम्पा.), नेपाली नाटक - समकालीन सन्दर्थ तन्नेरी प्रकाशन, काठमाडौँ ।",
+      "पोखरेल, रामचन्द्र, नेपाली नाटक : सिद्धान्त र समीक्षा विद्यार्थी पुस्तक भण्डार, काठमाडौँ ।",
+      "मल्ल, अशेष (सम्पा.), आधुनिक नेपाली नाटक, साझा प्रकाशन, ललितपुर ।",
+      "मल्ल, अशेष, सडक नाटक -: सिद्धान्त र सिर्जना, एकता प्रकाशन, काठमाडौं ।",
+      "शाह यात्री, कृष्ण (सम्पा.), प्रतिनिधि नेपाली नाटक, विवेक सिर्जनशील प्रकाशन, काठमाडौं ।",
+      "सुवेदी, देवीप्रसाद, नाट्यसिद्धान्त र युखान्त नाट्ययान्यता सत्याल पब्लिकेसन्स प्रा.लि., काठमाडौं ।",
+      "पाठ्यपुस्तक (आधुनिक नेपाली निबन्ध) रजनी ढकाल (सम्पा.), आधुनिक नेपाली निबन्ध यात्रा साहित्य र अन्य साहित्य साझा प्रकाशन, ललितपुर ।",
+      "रामप्रसाद पन्त, स्मृति गङ्गाको तिरैतिर दायित्व वाङ्मय प्रतिष्ठान काठमाडौँ , सृजन लम्साल, रावण कहिल्यै मर्दैन, ठत्य अधिकार तन्नेरी प्रकाशन, काठमाडौँ ।",
+      "सन्दर्भ सामग्री अर्याल, भैरब (सम्पा.), साझा निबन्ध, साझा प्रकाशन, ललितपुर ।",
+      "अधिकारी, रामलाल (सम्पा.), नेपाली निबन्ध खात्र नेपाली साहित्य सञ्चयिका, दार्जिलिङ ।",
+      "पौडेल, हेमनाथ (सम्पा.), प्रज्ञा निबन्धसङ्ग्रह नेपाल प्रज्ञा-प्रतिष्ठान, काठमाडौँ ।",
+      "प्रधान, प्रमोद, नेपाली निबन्धको इतिहार रलपुस्तक भण्डार, काठमाडौँ ।",
+      "प्रधान भिक्टर, नेपाली जीवनी र आत्मकथाको सैद्धान्तिक तथा ऐतिहासिक विवेचना, नेपाल राजकोय प्रज्ञाप्रतिष्ठान ।",
+      "सुबेदी, पुरुषोत्तम (सम्पा.), प्रज्ञा निबन्धसङ्ग्रह खण्ड २ नेपाल प्रज्ञा-प्रतिष्ठान, काठमाडौँ ।"
+     ]
+    }
+   ]
+  }
+ ],
+ "english": [
+  {
+   "id": "y2-ceng-402",
+   "title": "Reading and Writing across the Curriculum",
+   "codeBadge": "C.English. 402",
+   "subtitle": "Level: Shastree | Year: 2nd | Compulsory English",
+   "full": [
+    {
+     "title": "Course Information",
+     "paras": [
+      "Nepal Sanskrit University",
+      "Compulsory English Courses",
+      "Level: Shastri Second Year",
+      "Course Title: Reading and Writing across the Curriculum Code: Comp. Eng. 402 Full Marks: 100 Teaching Hours: 150 Pass Marks: 40"
+     ]
+    },
+    {
+     "title": "Course Description: The purpose of the course is to develop",
+     "paras": [
+      "reading and writing competence among the students. Students will familiarize themselves with discourses from different disciplines. Once the diverse texts are read, students will attempt to summarize, critique, analyze, synthesize, and reflect upon such readings. Through practice, students will also acquaint themselves with the fundamental principles of usage of English language. Finally, the course aims to prepare them for advanced level of reading and writing skills essential for academic and professional life."
+     ]
+    },
+    {
+     "title": "UNIT I: Usage, Composition, and Style 30",
+     "paras": [
+      "hrs.",
+      "Rules of Usage",
+      "Principles of Composition",
+      "Matters of Form",
+      "Words and Expressions Commonly Misused",
+      "An approach to Style"
+     ]
+    },
+    {
+     "title": "UNIT II: Reading and Writing Summaries and 30",
+     "paras": [
+      "Critiques Summary, Paraphrase, and hrs.",
+      "Quotation",
+      "Critical Reading and Critique",
+      "Introductions, Theses, and",
+      "Conclusions"
+     ]
+    },
+    {
+     "title": "UNIT III: Reading and Writing Syntheses and 30",
+     "paras": [
+      "Analyses hrs.",
+      "Explanatory Synthesis",
+      "Argument Synthesis",
+      "Analysis"
+     ]
+    },
+    {
+     "title": "UNIT IV: Economics, Environment/ Public Policy, 30",
+     "paras": [
+      "Sociology Readings: hrs.",
+      "Ursula Huws. “Fixed and Footloose Work and",
+      "Identity in the Twenty-First Century’",
+      "Thomas Friedman. “The Untouchable”",
+      "Lubber Mindy. “Balance Sheets and Climate Crisis: How American Business can Help”",
+      "Michael Totty. “The Case for and Against Nuclear Power”",
+      "Stephanie Coontz. “The Radical Idea of Marrying for Love”",
+      "Eric Bartels. “My Problem with Her Anger”"
+     ]
+    },
+    {
+     "title": "Unit V: Biology, Business, Fairy Tales, Psychology, 30 hrs.",
+     "paras": [
+      "Readings:",
+      "Paul Martin. “A Third of Life”",
+      "William C. Dement and Christopher",
+      "Vaughan. “Sleep Debt and the",
+      "Mortgaged Mind”",
+      "Courtland L. Bovee, et.el.. “Making the Pitch in Print Advertising”",
+      "Arthur Schlesinger Jr. “What Great Books do for Children”",
+      "StithThompson. “Universality of Folktale”",
+      "Erich Fromm. “Disobedience as a Psychological and Moral Problem”"
+     ]
+    },
+    {
+     "title": "Prescribed Texts",
+     "paras": [
+      "Behrens, Laurence and Leonard J. Rosen.",
+      "Writing and Reading Across the",
+      "Curriculum. (11th Edition). Pearson,",
+      "2011.",
+      "Strunk, William Jr. and E. B. White. The Element of Style. (4th Edition). Allyn and Bacon , 2000."
+     ]
+    },
+    {
+     "title": "Weightage",
+     "paras": [
+      "Writing and Reading Across the Curriculum 80%",
+      "The Element of Style. 20%"
+     ]
+    },
+    {
+     "title": "Evaluation System",
+     "paras": [
+      "Final Examination: 80 Internal",
+      "Examination 20 i. Internal Exam 10 ii. Attendance and Classroom Activities 5 iii. Project work and Presentation 5 ljifo – clgjfo{;+:s¯td\\ Kff7Øf+zgfd — ;+:s¯tjfª\\doklroM Kff7Øf+z;+s]tM – c=;+=$)! :t/M–zf:qL k\"0ff{ª\\sf M–!)) aif{M– låtLoM jflif{sM kf7Øef/M–!^) kf=3= kqd\\– k|ydd\\ ;fKtflxsM kf7Øef/M –^ !=Kf7Øf+zkl/roM k~r;' k|s/0f]if' ljeQm]fùo+ kf7Øf+zM . pQ/dWod:t/k/LIff+ tT;dsIffGok/LIff+ jf ;d'QLo{ zfl:q:t/]ùWo]t'sfdfgf+ 5fqf0ff+ ;+:s¯tjfª\\do:o j}lzi6ØljZn]if0ffo k|j]zåf/e\"tf]ùo+ kf7\\ofzf]ùl:t lgwf{l/tM . :t/Lo;+:s¯tefiffof ljz]if]0f k|of]ug}k'0oflfej[4o] kf7Øf+zf]ùo+ k/df]kof]uL . uxgtd;+:s¯tsfJofgfdWoogdq sk|s/0f] ljwLot] . tby+{+ af0fe6\\6k|0fLtfofM sfbDaof{M syfd'vdq lgwf{l/t+ ljBt] . k|ltkb+ lju|x;df;fnª\\sf/flbsdq kf7\\ot] . k|s0f:o k|f/De] ;+:s¯tuBsfJo:o k/Dk/fof+ jf0fe6\\6:o k|j[lQut+ j}lzi6Ø~rfq k|sfZot] . vk|s/0f] dxfsj]M sflnbf;:ofjbfg]g tbLok|j[lQutj}lzi6Ø]g r ;x}j ;df;lju|xko{fosf]ifflbk|bz{gk'/M;/+ JofVofgfo /3'jz+dxfszfJo:o t[tLo;uf]{ lgwf{l/tM . u k|s/0f] r gf6snIf0f1fgk'/M;/+"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2-eng-401",
+   "title": "Literary Criticism",
+   "codeBadge": "Eng. 401",
+   "subtitle": "Level: Shastree | Year: 2nd | Major English",
+   "full": [
+    {
+     "title": "Course Information",
+     "paras": [
+      "Nepal Sanskrit University",
+      "Level: Shastri, English Major, Full Marks: 100 Paper III Pass Marks :40 Year: Second Contact Hours: 150 Course Title: Literary Criticism Course Code: 402 LITERARY CRITICISM"
+     ]
+    },
+    {
+     "title": "Course Description: This course aims to familiarize the students with the evolution",
+     "paras": [
+      "of the art of criticism from the ancient Greco-Roman era to the present times. Each"
+     ]
+    },
+    {
+     "title": "unit is divided into two segments: the first part narrates the history of criticism,",
+     "paras": [
+      "focusing on the major critics, their observations and the various critical concepts developed in the process. The second segment has seminal essays by some prominent critics from each period. Through the blend of the narrative and the readings, students will sense the opinions and positions on the art of criticism of each era. This will support them while they critique or interpret any work of creative art.",
+      "HISTORY OF LITERARY CRITICISM"
+     ]
+    },
+    {
+     "title": "UNIT I: The Classical and the Middle Ages",
+     "paras": [
+      "The Classical Age",
+      "Plato",
+      "Aristotle",
+      "Horace",
+      "Longinus",
+      "Rhetoric: Cicero, Quintilian, Seneca, Petronius, Martianus Capella The Middle Ages Plotinus Augustine and Aquinas The Trivium (Dyscolus, Donatus, Servius, Macrobius, Priscianus, Porphyry)",
+      "The British Scene: Bede, Egbert, Alcuin,",
+      "Alfred, John of Salisbury",
+      "Style and Substance: Geoffrey de Vinsauf,",
+      "(Plutarch) Dante, Boccaccio",
+      "Readings:",
+      "Plato. The Allegory of the Cave (Book VII pg.64- 67, Norton)",
+      "Aristotle. fromPoetics (pg. 271-273, Longman)",
+      "Plotinus. Beauty (pg. 18-19, Longman)",
+      "Dante. fromIl Convivio(pg. 249-250, Norton)"
+     ]
+    },
+    {
+     "title": "UNIT II: The Renaissance and the Restoration",
+     "paras": [
+      "The Renaissance",
+      "The Complete Man: Elyot, Ascham",
+      "The Art of Poetry: Gascoigne, James VI, Puttenham, Webbe The Defence of Poetry: Gosson, Lodge, Sidney, Harington Classical or Native Versification: Kirke, Harvey, Drant, du Bellay, Chapman, Campion, Daniel, Bacon and Jonson The Seventeenth Century:Peachman to Dryden The Gentleman and the Christian: Peacham, Drayton, Reynolds, Milton Some Royalist Critics: Davenant, Hobbes, Cowley, Sprat The Debate about Drama: Flecknoe, Howard, Shadwell John Dryden (Rochester, Roscommon)",
+      "The Seventeenth Century II: Rymer to Dennis",
+      "The Standing of the Elizabethans: Rymer, Butler, Phillips, Langbaine The Ancients and the Moderns: Temple, Wotton (Fontenelle, Perrault)",
+      "The Moral Debate: Mulgrave, Wolseley, Blackmore, Collier, Vanbrugh, Congreve, John Dennis Readings:",
+      "Pierre De Ronsard. Of Poetry in General (298-299, Norton)",
+      "Francis Bacon. fromNovumOrganum(pg.103-105,",
+      "Norton)",
+      "John Dryden. fromPreface to Troilus and Cressida (pg. 383- 385, Norton)"
+     ]
+    },
+    {
+     "title": "UNIT III: The Eighteenth Century: Age of Addison and Pope",
+     "paras": [
+      "Age of Addison and Pope",
+      "Joseph Addison",
+      "The Battle of the Books: Swift, Farquhar",
+      "Poetry: Sacred Vocation and Disciplined Art: Watts, Shaftesbury, Trapp, Hughes Alexander Pope and his Victims: Welsted, Theobald Uniformity and Simplicity: Hutcheson, Spence, Thomson, Husbands, Blackwell, Henry Fielding Johnson and his Successors Dr Johnson The Rejection of Neoclassicism: J. Warton, Young, T. Warton, Hurd, Lowth, Blair, Whiter Theorists on Aesthetic Experience: Hume, Burke, Reynolds, Kames, Campbell, Beattie, Jones The Practitioners Speak: Goldsmith, Mackenzie, Cumberland Readings:",
+      "Joseph Addison. fromThe Spectator, No. 416.",
+      "Friday, June 27, 1712 (pg. 136-137, Longman)",
+      "Alexander Pope. fromAn Essay on Criticism (pg. 441-442 till line 51, Norton)",
+      "Samuel Johnson. fromPreface to Shakespeare (pg. 89-90, Longman)"
+     ]
+    },
+    {
+     "title": "UNIT IV: The Romantic and the Victorian Age",
+     "paras": [
+      "The Romantic Age",
+      "William Wordsworth, Samuel Taylor Coleridge",
+      "Romanticism at Bay: Peacock, Shelley, Blake, Keats Hazlitt and De Quincey Journalists and Reviewers: Leigh Hunt, Jeffrey, Gifford, Croker, Scott, Lockhart, Hogg, Wilson, Robinson The Victorian Age Aftermath of Romanticism: Carlyle, Mill, Keble, Smith, Ruskin, Matthew Arnold Victorian Reviewers: Lewes, Martineau, Bagehot, Hutton, Pattison, Stephen Laughter and Glory: Meredith, G. M. Hopkins Aestheticism: Pater, Swinburne, Wilde Le Fin de Siècle: Symons, Literary Biographers Readings:",
+      "Samuel Coleridge. fromBiographiaLiteraria, Chapter 13 (pg. 145-146, Longman)",
+      "Percy B. Shelley. fromA Defence ofPoetry (pg. 28-30, Longman)",
+      "Mathew Arnold. fromThe Function of Criticism at the Present Time (pg. 809[starts with It has long seemed to me …. a thorough interpretation of the world was necessarily denied to it, pg. 810, Norton)"
+     ]
+    },
+    {
+     "title": "UNIT V: The Twentieth Century: Early Decades to Post-war",
+     "paras": [
+      "The Early Decades",
+      "Henry James and Wells",
+      "The Modernist Movement: Yeats, Hulme, Pound, Ford Bloomsbury and Eastwood: Woolf, Forster, Lawrence, Murry T. S. Eliot Academic Criticism: Saintsbury, Grierson, Housman, Bradley, Granville Barker, Ker, Waddell Cambridge Influences: Richards, Empsom, Leavis Symbol and Myth: Barfield, Bodkin, Wilson Knight The Twentieth Century II: Post-war Developments C. S. Lewis and Northrop Frye 349 The 'New Criticism': Ransom, Penn Warren, Brooks, Wimsatt& Beardsley, Winters Formalism and Linguistic Criticism: Jakobson, Fowler Structuralism and Deconstruction: Barthes, Derrida, Culler, de Man Marxist Criticism: Caudwell, Knights, Brecht, Lukacz, Williams, Eagleton Feminist Criticism: de Beauvoir, Woolf, Donovan, Showalter, Cixous, (Fish) Meese Readings:",
+      "R.G. Collingwood. fromThe",
+      "Principles of Art (pg. 35-36, Longman)",
+      "Northrop Frye. fromThe Archetypes of Literature (pg.",
+      "1455, starts with--In the comic vision the human…to pg. 1457, Norton)",
+      "Elaine Showalter. fromA Literature of their Own (pg. 537- 541, Longman) Prescribed texts:",
+      "Blamires, Harry. History of Literary Criticism. Palgrave, 1991.",
+      "Leitch, Vincent. ed. The Norton Anthology of Theory and Criticism.",
+      "Norton, 2001.",
+      "Selden, Raman. ed. The Theory of Criticism. From Plato to the Present. Longman, 1988."
+     ]
+    },
+    {
+     "title": "Evaluation: Final Examination: 80",
+     "paras": [
+      "Internal Examination 20 i. Internal Exam 10 ii. Attendance and Classroom Activities 5 iii. Project work and Presentation 5 *******"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2-eng-402",
+   "title": "Poetry: Medieval to the Present",
+   "codeBadge": "Eng. 402",
+   "subtitle": "Level: Shastree | Year: 2nd | Major English",
+   "full": [
+    {
+     "title": "Course Information",
+     "paras": [
+      "Nepal Sanskrit University",
+      "Level: Shastri, English Major Full Marks: 100",
+      "Paper :IV Pass Marks 40",
+      "Year: Second Contact hours: 150",
+      "Course Title: Poetry: Medieval to the Present Course Code: 402 POETRY: MEDIEVAL TO THE PRESENT"
+     ]
+    },
+    {
+     "title": "Course Description: This course aims to engage the students with the art of reading",
+     "paras": [
+      "poems.",
+      "Initially they will familiarize themselves with the structures, patterns, and different poetic forms. With these foundations students will interact with poems from different ages, starting from the medieval to the present times. As they interpret, critique, reflect, and respond to poems they will identify themes, forms and structures of the poems at hand. Equally, they will observe how the periods, trends, and movements depicted in the poems are part of the historical and cultural settings."
+     ]
+    },
+    {
+     "title": "UNIT I: Elements of Poetry",
+     "paras": [
+      "Versification. (Norton Anthology of Poetry, pg. 2027—2051)",
+      "Form. (The Poetry Handbook, pg. 33—80)"
+     ]
+    },
+    {
+     "title": "UNIT II: Medieval to Renaissance",
+     "paras": [
+      "… “The Fight with Grendel” (from Beowulf)",
+      "… “The Unquiet Grave”",
+      "Edmund Spenser. “This World Theatre in which We Stay” (Sonnet 54)",
+      "Christopher Marlowe. “The Passionate Shepherd to His Love”",
+      "William Shakespeare. When I do Count the Clock that Tell the Time”",
+      "(Sonnet 12)",
+      "Thomas Nashe. “Spring, the Sweet Spring”; “Adieu, Farewell, Earth’s Bliss”",
+      "John Donne. “The Good-Morrow”",
+      "Ben Jonson. “To the Memory of My Beloved, the Author Mr. William Shakespeare”",
+      "John Milton. “When I Consider How My light is Spent”"
+     ]
+    },
+    {
+     "title": "UNIT III: Restoration to Romantic",
+     "paras": [
+      "Anne Bradstreet. “To My dear and Loving Husband”",
+      "Edward Taylor. “Upon a Spider Catching a Fly”",
+      "Alexander Pope. from “An Essay on Criticism”",
+      "Thomas Gray. “Elegy Written in a Country Churchyard”",
+      "Hannah More. “Inscription in a Beautiful Retreat called Fairy Bower”",
+      "William Blake. “Song”; “The Little Black Boy”; “The Sick Rose’ William Wordsworth. “The Tables Turned”; “The Solitary Reaper”",
+      "George G. Byron. “When We Two Parted”",
+      "Percy B. Shelley. “To a Skylark”",
+      "John Keats. “La Belle Dame Sans Merci”; “To Autumn”"
+     ]
+    },
+    {
+     "title": "UNIT IV: Victorian to Modern",
+     "paras": [
+      "Elizabeth Browning. “A Musical Instrument”",
+      "Edgar Allan Poe. “Annabel Lee”",
+      "Alfred Tennyson. “The Lady of Shallot”",
+      "Emily Bronte. No Coward Soul is Mine”",
+      "Matthew Arnold. “Dover Beach”",
+      "Emily Dickinson. “Hope is the thing with Feathers”",
+      "Christina Rossetti. Song (“When I am Dead My Dearest”); “Echo”",
+      "Thomas Hardy. “The Darkling Thrush”",
+      "Gerard M. Hopkins. “God’s Grandeur”",
+      "W. B. Yeats. “Leda and the Swan”"
+     ]
+    },
+    {
+     "title": "UNIT V: Modern to the Present",
+     "paras": [
+      "Stephen Crane. from “War is Kind”",
+      "Paul L. Dunbar. “Sympathy”",
+      "Walter De la Mare. “The Listeners”",
+      "Robert Frost. “The Road not Taken”",
+      "William Carlos William. “The Red Wheelbarrow”; “This is Just to Say”",
+      "T. S. Eliot. “Journey of the Magi”",
+      "Archibald MacLeish. “ArsPoetica”",
+      "R.S. Thomas. “A View from the Window”",
+      "Gwendolyn Brooks. “We Real Cool”",
+      "Elizabeth Jennings. “My Grandmother”"
+     ]
+    },
+    {
+     "title": "Prescribed texts",
+     "paras": [
+      "Ferguson, Margaret, Mary Jo Slater, and Jon Stallworthyeds. The Norton Anthology of Poetry. (5th Edition). Norton, 2005.",
+      "Lennard, John. The Poetry Handbook. A Guide to Reading Poetry for Pleasure and Practical Criticism.",
+      "(2nd Edition). Oxford University Press, 2005."
+     ]
+    },
+    {
+     "title": "Evaluation: Final Examination: 80",
+     "paras": [
+      "Internal Examination 20 iv. Internal Exam 10 v. Attendance and Classroom Activities 5 vi. Project work and Presentation 5 ******"
+     ]
+    }
+   ]
+  }
+ ],
+ "vyakaran": [
+  {
+   "id": "y2-nv-401",
+   "title": "पातञ्जलसिद्धान्तः नैयायिकाभिमतप्रमाणानि च",
+   "codeBadge": "न.व्या. ४०१",
+   "subtitle": "स्तरः शास्त्री | वर्षः द्वितीयः | पत्रम् तृतीयम्",
+   "full": [
+    {
+     "title": "१. पाठ्यांशपरिचय",
+     "paras": [
+      "पञ्चप्रकरणयुतो5यं पाठ्यांशः । अर्य नव्यव्याकरणविषयमाधृत्य शास्त्रीप्रथमखण्डं समुत्तीर्णानां छात्राणां कृते शास्टत्रिद्वितीयवर्षस्य तृतीयपत्रत्वेन निर्धारितो वततते ।",
+      "अत्र कखप्रकरणयो: पातञ्जलमहाभाष्यान्तर्गतप्रथमद्वितीयाहिकस्था विषया:ः सन्ति निर्धारिता: । पदसाधुत्वबोधने सारल्येन यादृशं व्यवस्थित स्वरूप पाणिनीयव्याकरणस्य विद्यते न तादृशमन्यस्य । अत एव सर्वदर्शनेबु अस्य वैशिष्ट्यमप्रतिमम् । तत्र पाणिनीयसूत्राणा व्याख्यायकः पतञ्जलि: । सूत्रक्रमानुसारिव्याख्यानं महाभाष्यम् । यतः सर्पो मणि विना स्वमहत्त्वाधायक जीवन धर्तु न समर्थ:, तद्वदेव-इदमपि सर्वोपकारक व्याकरणशास्त्र मणितुल्यं पातञ्जलमहाभाष्यव्याख्यानं विना नैवाउसदिग्धार्थस्वरूप बोधयितुमर्तति । अत एव पतञ्जलिप्रणीतस्य महाभाष्यस्य पस्पशाहिनकतः: प्रत्याहाराहिनकपर्यन्त॑ निरूपितानां विषयाणां समावेशो5 त्र विद्यते ।",
+      "तथेव गघङप्रकरणेषु न्यायसम्बद्धानामनुमानोपमानशब्दप्रमाणानां सलक्षणोदाहरणव्याख्यानेन प्रमाणनिरूपणमनत्र विधीयते । अनुमानप्रमाणे पूर्वपक्षसिद्धान्तव्याप्ति- हेत्वाभासस्य विशेषतो विवेचनीयविषयात्र सङग्रहो विद्यते ।"
+     ]
+    },
+    {
+     "title": "२. पाठ्यांशसामान्योदेश्यानि",
+     "paras": [
+      "अस्य पाठ्यांशस्याध्ययनेनच्छात्रा अधो5ङ्कितेषु विषयेषु प्रावीण्यं समर्जयिष्यन्ति-",
+      "• व्याकरणाध्ययनस्य मुख्यानुषङ्गिकप्रयोजनप्रतिपादने,",
+      "• अक्षरसमाम्नायस्थवर्णानामुपदेशप्रयोजनप्रतिपादने ।",
+      "• व्याकरणदर्शनस्यमूल भूतत््वानां शब्दनित्वानित्यत्वशब्दप्रयोगधर्मा धर्मशब्दस्वरूपस्फोटध्वन्यादि- परिचयसम्बद्धविषयाणामुपस्थापने ।",
+      "• समहाभाष्यकारस्य पतञ्जलेविषयविवेचनशैल्या वैशिष्ट्यख्यापने ।",
+      "• विपक्षमतनिरसनपूर्वक न्यायसिद्धान्तानुसारेणानुमानोपमानशनब्दप्रमाणाना विवेचने ।",
+      "• लक्षणपरिष्करणे, तत्राव्याप्त्यतिव्याप्त्यसम्भवदोषाणां निराकरणे च ।",
+      "§प्रकरणानि प्रकरणगतविशेष्येददेश्यानि पाठ्यांगविषयाः ।अङका: घण्टा:",
+      "क ।अस्य प्रकरणस्याध्ययनान्ते छात्रा | व्याकरणमहा भाष्यस्य २० | ३२ अधोञ्ििकतेषु विषयेष क्षमा पस्पशाहिनकस्था विषया:",
+      "भविष्यन्ति- व्याकरणाध्ययनस्य मुख्यानुषङ्गिकप्रयोजनप्रतिपादने, शब्दस्य नित्यानित्यत्वविवेचने, सिद्धे शब्दार्थसम्बन्धे इति वार्तिकव्याख्याने, व्याकरणपदार्थविवेचने, वर्णसमाम्नायस्य प्रयोजनप्रतिपादने, स्फोटध्वन्यादिपरिचयविषये पातञ्जलशैल्या: स्वरूपनिरूपणे च ।",
+      "अस्य प्रकरणस्याध्ययनान्ते छात्रा |व्याकरणमहा भाष्यस्य २० ३२ अधोञ्ङििकतेषु विषयेष क्षमा प्रत्याहाराहिनकस्था भविष्यन्ति- विषया:",
+      "वर्णसमाम्नायस्थस्याकारस्य विवृतोपदेशस्य प्रयोजनप्रतिपादने, वर्णसमाम्नाये जातिपक्षसिद्धान्तस्योपस्थापने, हकारस्य द्विरुपदेशप्रयोजननिरूपणे, सन्ध्यक्षरेपु अतपरत्वनि्णये, वर्णानामर्थवत्वा5नर्थकत्वविवेचने, अणिप्सूत्रयोर्णकारानुबन्धप्रयोजन- निरूपणे अक्षरसमाम्नायोपदेशप्रयोजनप्रतिपादने च।",
+      "ग अस्य प्रकरणस्याध्ययनान्ते छात्रा |न्यायसिद्धान्तमुक्तावल्या- | २० ३२ अधोञ्डिकतेपु विषयेष क्षमा |अनुमानखण्डस्य आरम्भतः भविष्यन्ति- अनुमितिनिरूपणे, सिद्धान्त- परामर्शस्वरूपरिचायने, व्याप्तिनिरूपणान्तर्गता परमतनिराकरण- विषयाः पूर्वकमनुमितिपरामर्शयो:",
+      "कार्यकारणभावस्थापने, पूर्वपक्षव्याप्ते: स्वरूपप्रदर्शने, सिद्धान्तपक्षव्याप्ते: स्वरूपनिरूपणे, सिद्धान्तव्याप्तिलक्षणघटकपदानां प्रयोजनप्रदर्शने च ।",
+      "अस्य प्रकरणस्याध्ययनान्ते छात्रा |न्यायसिद्धान्तमुक्तावल्याप | २० ३२ अधोञ्ङिकतेषु विषयेष क्षमा क्षता-हेत्वाभासोपमान- भविष्यन्ति-पक्षताया: स्वरूपनिरूपणे, | निरूपणान्तर्गता विषया:",
+      "सभेदं हेत्वाभासस्वरूपविश्लेषणे, हेत्वाभाषभेदप्रतिपादने, उपमानप्रमाणस्य सोदाहरणं विवेचने च ङ अस्य प्रकरणस्याध्ययनान्ते छात्रा 'न्यायसिद्धान्तमुक्ता- २० ३२ अधोञ्ििकतेषु विषयेष क्षमा ।वल्याशब्दखण्डस्था भविष्यन्ति- विषया:",
+      "शब्दशक्तिविषयकमतविश्लेषणे, सोदाहरणाना शक्तिग्राहकाणां परिचयोपस्थापने, जातिव्यक्तिवादीना मतसमीक्षणे, समतभे्दं सोदाहरणञ्च लक्षणाभेदनिरूपणे, शाब्दबोधप्रकारविवेचने, शाब्दबोधकाराणानां परिचयप्रदाने च ।"
+     ]
+    },
+    {
+     "title": "४. 'पाठ्यवस्तुविवरणम्",
+     "paras": [
+      "क प्रकरणे- पस्पशाहिनके- व्याकरणाध्ययनस्य साक्षात्प्रयोजनप्रतिपादनम्, शब्दस्य द्वैविध्यं प्रतिपाद्य गौरिति विज्ञाने प्रतिभासमानेषु वस्तुप्रक्रियादीन् निरस्य व्याकरणसिद्धान्ते शब्द: क इति विश्लेषणम्, ध्वनिस्वरूपम्, व्याकरणाध्ययनस्य रक्षोहागमलघ्वसन्देहाः प्रयोजनमित्यस्य व्याख्यानम्, तस्य आनुसङ्गिकानि प्रयोजनानि तेउसुरा इत्यादीनि, अपशब्दोपदेश निराकरणेन साधुशब्दोपदेशनिर्धारणम्, शाब्दप्रतिपत्ती उत्सर्गापवादभाव एव लाघवप्रतिपादनम्, शब्दनित्यत्वानित्यत्वविचार:, सिद्धे शब्दार्थसम्बन्ध इति वार्तिकव्याख्यानम्, शास्त्रस्य नैरर्थक्यनिराकरणम्, शास्त्राध्ययनेन धर्मोत्पत्तिनिरूपणम्, शब्दार्थज्ञाने धर्म: ? उत प्रयोगे वा ?",
+      "इति, शब्दस्य महान् प्रयोगविषय इति प्रदर्शनम् । क: व्याकरणपरदार्थः ? इति विवेचनम्, वर्णानामुपदेशप्रयोजनम्, वर्णषु जात्युपदेशनिरूपणञ्च ।",
+      "ख प्रकरणे- प्रत्याहाराहिके- अकारस्य विवृतोपदेशनिरूपणम्, वर्णसमाम्नाये जातिपक्षनिरूपणम्, लृकारोपदेशस्य प्रयोजनम्, सन्ध्यक्षरेपु अतपरत्वस्थापनम्, वर्णदेशग्रहणाग्रहणनिर्णय:, हकारस्य द्विरुपदेशप्रयोजनम्, रेफस्योपदेशस्य निर्णय:, अयोगवाहानां स्वरूप तटदुपदेशनिर्धारणञ्च, वर्णानामर्थवत्वानर्थकत्वविवेचनम्, प्रत्याहारेषु अनुबन्धानां ग्रहणाभावविचार:, अणिप्प्रत्याहारेबुणग्रहणस्य प्रमाणप्रदर्शनम्, अक्षरशब्दस्वरूपविवेचनम्, वर्णसमाम्नायोपदेशप्रयोजनम्, माहेश्वरसूत्राणा व्याख्यानञ्च ।",
+      "ग प्रकरणे- प्रत्यक्षनिरूपणानन्तरमनुमितिनिरूपणे सङ्गतिप्रदर्शनम् अनुमितिलक्षणविवेचनम्, व्याप्तिपरामर्शानुमितिषु क्रमव्युत्पादनम्, अनुमितिपरामर्शयो: कार्यकारणभावव्यवस्थापनम्, परार्थानुमाने पञ्चावयववाक्यस्य कारणत्वप्रदर्शनम् अनुमितौ ज्ञायमानलिङ्गस्य करणत्वस्वीकर्तु्मतखण्डनम्, परामर्शविषये मीमांसकमतमुदभाव्य तत्खण्डनम्, स्वमतस्थापनम्, पूर्वपक्षव्याप्तिलक्षणनिर्वचनम्, तत्रत्याना पदानां प्रयोजननिरूपणम्, तत्र दोषोद्भावनेन सिद्धान्तव्याप्तेरवतरणम्, सिद्धान्तव्याप्तेः: स्वरूपेण समन्वयात् घट: सत्तावान् जातेरित्यादौ पूर्वपक्षव्याप्तिलक्षणसङ्गमनदोषनिराकरणम्, चालनीयन्यायेना 5 भावमादाय सद्हेतावव्याप्तिप्रदर्शनम्, तद्वारणायावच्छेदकत्वानुसरणबीजोद्घाटनम्, एवमेव सिद्धान्तव्याप्तिलक्षणपरिष्कार:, सिद्धान्तव्याप्तिलक्षणघटकपदाना प्रयोजनप्रदर्शनञ्च ।",
+      "घ प्रकरणे- सिद्धान्तव्याप्ते: निरूपणनन्तर पक्षतानिरूपणे सङ्गतिप्रदर्शनपुरस्सर पक्षतास्वरूपविवेचनम्, पक्षतालक्षणस्य सपदकृत्यं परिष्कार:, पक्षताया अनन्त हेत्वाभासस्य निरूपणे सङ्गर्ति प्रदर् हेत्वाभासशब्दव्युत्पत्तिविचार:;, समभेर्द तस्य वर्णनम्, हेत्वाभासलक्षणघटकान्यपदप्रयोजनप्रदर्शनम्, तल्लक्षणघटकपदानामर्थनिरूपणम्, सोदाहरणं पञ्चविधानां हेत्वाभासानां स्वरूपविवेचनम्, हेत्वाभासविशेषेषु हेत्वाभासलक्षणसमन्वयप्रकार:, साधारणाउसाधारणानुपसंहारिभेदेन सव्यभिचारस्य भेदत्रयनिरूपणम् ।",
+      "विरुद्धाश्रयसिद्धिस्वरूपसिद्धिव्याप्यत्वासिद्धिसत्प्रतिपक्षबाधादिहेत्वाभासाना कारिकानुसारेण लक्षणोदाहरणप्रदर्शनञ्च ।",
+      "अनुमाननिरूपणोत्तरम्- उपमाननिरूपणे सङ्गतिप्रदर्शनम्, उपमानस्यातिरिक्तप्रमाणत्वव्यवस्थापनम्, उपमिते: स्वरूपनिर्वचनेन द्वैविध्यत्वप्रतिपादनम्, तस्य सोदाहरणं विवेचनञ्च ।",
+      "ङ प्रकरणे- उपमानान्तर शब्दनिरूपणे सङ्गतिनिरूपणेन सह शाब्दबोधस्य करणव्यापारादीनां प्रतिपादनम्, शक्ते: स्वरूपविचार:, शक्तिग्रहोपायवर्णनम्, वैयाकरणादीनां मतेन शक्त्याश्रयत्वं प्रतिपाध नैयायिकमतेन प्रत्याख्यानम्, जातिशक्तिवादिमतनिरसनपूर्वक व्यक्तिशक्तिवादिमतविवेचनम्, सिद्धान्तमतनिरूपणम्, पदस्य लक्षणम्, तस्य प्रकाराश्च, लक्षणाया भेदा:, तदुदाहरणञ्च, वाक्यलक्षणाखण्डनम् आसत्ति-योग्यता- आकाङ्क्षा- तात्पर्यज्ञानानां शाब्दबोधे कारणत्वनिरूपणम्, तात्पर्यज्ञानार्थमीश्वरसिद्धिविचाराश्च ।"
+     ]
+    },
+    {
+     "title": "५. शिक्षणविधिक्रियाकलापश्च",
+     "paras": [
+      "अस्य पाठ्यांशस्य शिक्षणे संस्कृते बहुप्रचलिता निगमागमव्याख्यानप्रवचनप्रश्नोत्तरात्मका: विधय एव आवश्यकतानुसारेण यथाययथं प्रयोक्तव्या: ।",
+      "कक्षायां शिक्षकेण सह छात्रानपि सक्रियान् विधाय विषयवस्तुबोधाय विषयविश्लेषणाय च छात्राः समुत्पेरणीयाः । यथायर्थ शिक्षणोपकरणाना प्रयोग विधाय शिक्षणप्रक्रियाया सारल्यमानेतव्यम् । आवश्यकतामाकलयू्य यथासमयं विश्वविद्यालयो दूरशिक्षणपद्धते: प्रयोगाय योजनामग्रेसारयितु शक्नोति । तस्य कृते वैद्युतोपकरणाना प्रयोगो पि समपेक्ष्यते ।"
+     ]
+    },
+    {
+     "title": "६. मूल्याङकनम्",
+     "paras": [
+      "पाठ्यक्रमममुमधीयानानां छात्राणा मूल्याङ्कन द्विविधया पद्धत्या विधीयते ।",
+      "विंशत्यङ्काना मूल्याङकनमान्तर निर्माणात्मक वा भविष्यति चेत्तहि असीत्यङ्कानां मूल्याङ्कन वार्षिकलेखपरीक्षामाध्यमेन विधास्यते । निर्माणात्मकमूल्याङ्कनस्य वार्षिकमूल्याङ्कनस्य च निर्देशिका परीक्षानियन्त्रणकार्यालयस्य समन्वयेन यथासमर्यं प्रकाशयिष्यते ।",
+      "(क) आन्तरिकमूल्याङ्कनयोजना- शीर्षकम् अङ्का:",
+      "प्रतिवेदनलेखनम्, परियोजनाकार्यञ्च",
+      "(ख) बाह्ममूल्याङ्कनयोजना- क्रस. प्रश्नप्रकाराः प्रष्ख्याः | समाधेयाः  अङ्कभारः अङ्काः प्रश्नाः प्रश्नाः",
+      "३. ।संङ्ष्क्षिप्तोत्तरापेक्षिणः ९ ६ ७2६ ४२ क रुन] [रू पाठ्यग्रन्थसूची",
+      "(क) पाठ्यग्रन्थौ",
+      "१. पतञ्जलि:, व्याकरणमहाभाष्यम् (पस्पशाहिनकप्रत्याहाराहिनके) दिल्ली : मोतीलाल वनारसीदास:, ई. १९६७ ।",
+      "२. विश्वनाथपञ्चाननभट्टाचार्य:) न्यायसिद्धान्तमुक्तावली, (अनुमानखण्डत:",
+      "शब्दखण्डपर्यन्तम्) पञ्चम संस्करणम्, वाराणसी : चौखम्भा संस्कृत संस्थानम्, संवत्",
+      "(ख) सन्दर्भग्रन्थाः",
+      "१. विश्वनाथपञ्चाननभट्टाचार्य:, न्यायसिद्धान्तमुक्तावली, अनुमानखण्डत:",
+      "शब्दखण्डपर्यन्तम्, पञ्चम संस्करणम्, वाराणसी : चौखम्भा संस्कृतसंस्थानम्, संवत् २०५२ ।",
+      "२. अन्नम्भट्ट:, तर्कसङग्रहः दीपिकाकिरणावलीन्यायबोधिनीपदकृत्यटिप्पण्यादिसहित:, वाराणसी : व्यासप्रकाशनम् ।",
+      "३. भट्टोजिदीक्षित:, वैयाकरणसिद्धान्तकीमुदी, बालमनोरमात !वबोधिनीसहिता, वाराणसी : मोतीलाल, वनारसीदास:, ई १९६५ ।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2-nv-402",
+   "title": "नागेशाभिमतवृत्त्यर्थादिकम्",
+   "codeBadge": "न.व्या. ४०२",
+   "subtitle": "स्तरः शास्त्री | वर्षः द्वितीयः | पत्रम् चतुर्थम्",
+   "full": [
+    {
+     "title": "१. पाठ्यांशपरिचय",
+     "paras": [
+      "लोकव्यवहारस्य शब्दाधीनत्वमेव विदित प्रेक्षावताम् । अत एवोच्यते- इदमन्धन्तमः कृत्स्न जायेत भुवनत्रयम् । यदि शब्दाह्व्य ज्योतिरासंसार न दीप्यते। इति। तत्रापि शब्दै इ्यं प्रकृतिरयं प्रत्यय इति विविच्य प्रकृतिप्रत्ययविभागपूर्वक तत्तदर्थस्य व्युत्पत्तिरविना व्याकरणेन न सम्भवति । अतोञर्थावबोधन पदपदार्थज्ञाननेव परिस्फुरति । यथा च प्रत्यक्षप्रमाणेन लोकव्यवहारे अर्थमधिगत्य तत्र हेयोपादेयविषयेषु ज्ञातेषु प्रवर्तति निवर्तते च व्यवहारिकपुरुष: परीक्षकश्च । तत्र यद्यपि प्रवृत्तिनिवृ !योर्मुख्यं कारण हेयोपादेयपदार्थस्याधिगतिरेव, तथापि सा शब्दशास्त्राधीनैव ।",
+      "शब्दशास्त्रमपि शक्तिव्यञ्जनादिना नियमबद्ध एव स्वार्थप्रत्यायने समर्थः । अत एव व्याकरणे5 र्थगतसिद्धान्तविवेचने प्रसिद्धाप्रसिद्धाशक्तिव्यञ्जनादिभि: सह शाब्दबोधसहकारिकारणबोधको नागेशभट्टविरचित: परमलघुमञ्जूषानामक: सम्पूर्णो ग्रन्थोतत्र पाठ्यांशरूपेण स्थापितो वततते ।"
+     ]
+    },
+    {
+     "title": "२. पाठ्यांशस्य सामान्योदेश्यम्",
+     "paras": [
+      "अस्य पाठ्यांशस्याध्ययनेनच्छात्रा अधो निर्दिष्टविषयेषु प्रावीण्यमेष्यन्ति ।",
+      "• रक्तिलक्षणाव्यञ्जनाविवेचने,",
+      "• स्फोटनिरूपणे,",
+      "• आकाङक्षादिशाब्दबोधकारणपरिचायने,",
+      "• धात्वर्थनिरूपणे,",
+      "• आकाङक्षादिशाब्दबोधकारणविवेचने,",
+      "• निपातादर्थनिरूपणे,",
+      "• दशलकारार्थव्याख्याने,",
+      "• नामार्थसमासवृ! यर्थनिरूपणे च ।"
+     ]
+    },
+    {
+     "title": "३. पाठ्यांशस्य विशिष्योदेश्यानि, पाठ्यविषयसंयोजनञ्च",
+     "paras": [
+      "§प्रकरणानि विशिष्येददेश्यानि पाठ्यविषयाः | अङ्काः | पाठघण्टा:",
+      "क परमलघुमञ्जूषाकारस्य परमलघुमञ्जूषायाः | २० ३२ नागेशभट्टस्य परिचयप्रदानम्, | शक्तिनिरूपणप्रकरण स्फोटभेदनिरूपणम्, स्था विषया: ।",
+      "वाक्यस्फोटस्य मुख्यत्वप्रतिपादनम्, शाब्दबोधे कार्यकारणभावप्रदर्शनम्, ताकिकमतेन शक्तिस्वरूपनिरूपणम्, ईश्वरसङकेतस्य शक्तित्वनिरसनम्, वैयाकरणमतेन शक्तिस्वरूपस्थापनम्, तादात्म्यस्वरूपप्रतिपादनम्, शब्दानां बौद्धार्थत्वप्रतिपादनम्, अपभ्रंशेषु शक्तिनिरूपणम्, ताकिकमतखण्डनप्रक्रियानिदर्शनम्, शक्तेस्त्रैविध्यप्रतिपादनम्, संयोगादीनां शक्तिनियामकत्वनिरूपणञ्च ।",
+      "ताकिकमतेन लक्षणास्वरूपप्रदर्शनम्, | परमलघुमञ्जूषायाः | २० ३२ तस्या द्वैविध्यप्रतिपादनम्, लक्षिणा व्यञ्नना कणायास्तात्थ्थ्यादिनिमित्तकत्व स्फोट-आकाङ्क्षा- ण __ नि नमा ॥यास्तात्स्थ्या त्तकत्व | योग्यता-आसत्ति- ण क्षणाया तात्परयानुपप्ते्बी जत्वप्रदर्शनम् किना तात्पर्य-प्रकरणस्था त्पर्यानुपपत्तेर्बीजत्वप्रदर्शनम्, विषया: ।",
+      "जहदजहल्लक्षणास्वरूपप्रतिपादनम्, मीमांसकमतेन लक्षणाया:",
+      "स्वरूपभेदप्रतिपादनम्, स्वमतेन लक्षणाप्रत्याख्यानविधिविवेचनम्, व्यञ्जनास्वरूपनिरूपणम्, वर्णस्फोखादिमीमांसकमतप्रत्याख्या नप्रकार-निरूपणम्, वाचश्चतुर्विधत्वप्रतिपादनम्, ध्वने्दरिविधत्वप्रदर्शनम् स्फोटस्य वाचकत्वप्रदर्शनम्, शाब्दबोधकारणाना स्वरूपनिरूपणञ्च ।",
+      "ग धाव्वर्थविचारे फललक्षणनिदर्शनम्, | परमलघुमञ्जूषायाः | २० ३२ व्यापारलक्षणनिरूपणम्, धात्वर्थनिरूपण- व्यापारमुख्यविशेष्यकशान्दबोधप्रदर्श | प्रकरणस्था विषयाः नम्, धात्वर्थविषये | ।",
+      "वैयाकरणमतप्रतिपादनम्, मीमांसकमतखण्डनप्रकारनिरूपणम्, सत्ताया: क्रियात्वनिरूपणम्, अस्त्यादिधात्वर्थविवेचनम्, सकर्मकत्वाञ्कर्मकत्वव्यवस्थापनम्, लकाराणा कृतौ शक्ति, इति ताकिकमतखण्डनप्रकार-प्रदर्शनम्, आचख्यातार्थ धात्वर्थस्य विशेषणत्वनिराकरणम्,ताकिकाभिम तप्रथमान्तार्थमुख्य- विशेष्यकशाब्दबोध- निराकरणप्रकारविवेचनम्, धात्वर्थव्यापारस्य प्राधान्यनिरूपणञ्च ।",
+      "उपसर्गाणा द्योतकत्वसमर्थनम्, परमलघुमञ्जूुबाया २० ३२ निपातोपसगर्थिविषयकनैयायिकमत | निपातार्थ- समीक्षणम्, उपसर्गाणा | दशलकारादेशार्थ- च्योतकत्वविषये प्रकरणस्था विषयाः:",
+      "ताकिकमतविवेचनम्, ।",
+      "इवार्थनिर्धारणम्, मतान्तरप्रत्याख्यानपूर्वक चन्द्रइव मुखमित्यादी स्वसदूृशी लक्षणेति विषयप्रतिपादनम्, इवशब्दस्योपमानद्योकत्वप्रदर्शनम्, नजो द्वैविध्यनिरूपणम्, एवशब्दार्थप्रदर्शनम्, नियमस्यान्यनिवृत्तिफलकत्वनिरूण म्. लादेशार्थस्य परिगणनम्, वर्तमानकालत्वविवेचनम्, लिङ्थस्य विवेचनम्, परोक्षत्वविवेचनम्, लुट्लुर्तिङर्थव्याख्यानम्, लेटलोट्लङामर्थनिर्धारणम्, मतभेदप्रदर्शनपूर्वक लिङ्थनिरूपणम्, लुङ्लुङोररर्थनिरूपणम्, लकारार्थनिरूपणे नैयायिकमतसमीक्षणञ्च ।",
+      "घड्विधत्वपरिगणनप्रकारनिरूपणम्, | कारकसमासादिवृत्य ताकिकमतनिराकरणपूर्वक ्थ- कर्तृत्वकर्मत्वलक्षणपरिष्करणम्, | निरूपणप्रकरणस्था विषया: ।",
+      "सकर्मकत्वाञ्कर्मकत्वनिर्वचनम्, साधकतमत्व-सम्प्रदानत्वनिरूपणम्, सभेदाधिकरणत्वनिर्वचनम्, चष्ट्यर्थनिरूपणम्, जातिशक्तिवादिमीमांसकमतोपन्यसन म्, मीमांसकमतप्रत्याख्यानम्, व्यक्तावपि शक्तिसमर्थनम्, लिङ्गस्य नामार्थत्वप्रतिपादनम्, संख्याया नामार्थत्वप्रतिपादनम्, अनुकार्यत्वानुकरणत्वयो:",
+      "स्वरूपनिर्वचनम्, समासवृत्यर्थनिरूपणम्, वृत्ते्दिविधत्वप्रदर्शनम्, व्यपेक्षावादिना नैयायिकमीमांसकाना मतसमीक्षणम्, व्यपेक्षापक्षे गौरवप्रदर्शनम्, एकार्थीभावपक्षस्यौीचित्यसमर्थनञ्च ।"
+     ]
+    },
+    {
+     "title": "४. पाठ्यवस्तुविवरणम्",
+     "paras": [
+      "क प्रकरणे- परमलघुमञ्जूषाकारस्य नागेशस्य परिचय:, अनुबन्धचतुष्टयनिरूपणपूर्वक परमलघुमञ्जूषाया मङ्गलपद्यम्, स्फोटभेदा:, वाक्यस्फोटस्य मुख्यत्वम्, वर्णदीनां काल्पनिकत्वम् आप्तलक्षणम्, वाक्यस्फोटस्य मुख्यत्वे प्रमाणत्वेन न्यायभाष्यकारस्य वचनोपन्यास:, शाब्दबोधे कार्यकारणभावप्रदर्शनम् वृत्तेस्त्रिविधत्वम्, ताकिकमतेन शक्तः स्वरूपम्, ताकिकमतव्याख्यानमू, नैयायिकमतखण्डनम् वैयाकरणमतेन शक्तिस्वरूपप्रतिपादनम्, शब्दार्थयोस्तादात्म्यम्, तादात्म्यस्वरूपम्, तादात्म्यस्य सम्बन्धत्वविषये हारिकारिकाप्रदर्शनम्, सम्बन्धस्याश्रत्वप्रतिपादनम्, तत्र प्रमाणत्वेन न्यायभाष्यकारवचनोपन्यास:, तादात्म्यस्याध्यासमूलकत्वे पातञ्जलभाष्योपन्यास:, ईश्वरसङकेतस्य शक्तित्वनिरास:, तत्रैव श्रुत्यादिप्रामाण्यप्रदर्शनम्, तादात्म्यस्वरूपप्रतिपादनम्, तत्रैव नैयायिकाक्षेपनिराकरणम्, शाब्दाना बौद्धार्थत्वप्रतिपादनम, अपभ्रंश शक्तिप्रतिपादनम् शक्तिग्राहकशिरोमणेर्व्यवहारस्य तुल्यत्वप्रदर्शनम् अपभ्रंशेषु शक्तिश्रमादबोध इति मतनिरसनम्, आर्यम्लेच्छाधिकरणम्, ताकिकमतखण्डनम्, शक्तेस्त्रेविध्यप्रतिपादनम्, संयोगादीनां शक्तिनियामकत्वनिरूपणञ्च ।",
+      "ख प्रकरणे- ताकिकमतेन लक्षणास्वरूपम्, लक्षणाया द्विविधत्वम्, प्रकारान्तेरणापि तस्या द्वैविध्यप्रतिपादनम्, लक्षणायास्तात्स्थ्यादिनिमित्तकत्वम्, लक्षणायां तात्पर्यानुपपत्तेर्बीजत्वप्रदर्शनम्, विभिन्नमतेन जहदजहल्लक्षणास्वरूपप्रतिपादनम्, मीमांसकमतेन लक्षणाया: स्वरूपभेदप्रतिपादनम्, स्वमतेन लक्षणाप्रत्याख्यानम्, व्यञ्जनायाः स्वरूपम्, तत्र ताकिकमतखण्डनम्, वर्णस्फोट- वादिमीमांसकमतप्रत्याख्यानम, तत्रैव तार्किकमतप्रत्याख्यानम् वाचश्चतुर्विधत्वम्, ध्वने्टेविध्यम्, स्फोटस्य वाचकत्वरीतिप्रदर्शनम्, आकाङ्क्षायाः स्वरूपप्रतिपादनम्, तस्या:",
+      "पुरुषनिष्ठत्वप्रतिपादनम्ू, तस्याः स्वविषये अर्थरोप:, प्रकारान्तेरणाकाङक्षानिरूपणम्, नैयायिकमतेन योग्यतायाः स्वरूपप्रदर्शनम् वैयाकरणमतेन ततप्रत्याख्यानम्, आसत्तिस्वरूपनिरूपणम्, तात्पर्यस्वरूपप्रतिपादनञ्च ।",
+      "ग प्रकरणे- धात्वर्थवचारे फललक्षणम्, तत्र व्यापारलक्षणम्, व्यापारमुख्यविशेष्यकबोधप्रदर्शनम्, धात्वर्थविषये स्वमतप्रतिपादनमू, तत्र मीमांसकमतखण्डनमू् क्रियालक्षणम्, भूषणकारा5भिमतसिद्धत्वसाध्यत्वयो: स्वरूपप्रदर्शनम्, तत्रैव नागेशमतप्रदर्शनम्, सत्ताया:",
+      "क्रियात्वबोधनम्, अस्त्यादिधात्वर्थविचार: सकर्मकत्वाञ्कर्मकत्वप्रतिपादनम्, ज्ञाधात्वर्थनिरूपणम्, तत्रैव भूषणकारमतखण्डनम्, इषधाव्वर्थप्रतिपादनम्, पतधातोः:",
+      "सकर्मकत्वसमर्थनम्, अर्थान्तरेउकर्मकत्वसमर्थनम्, कृधातव्वर्थत्वप्रतिपादनम्, लकाराणां कृतौ शक्तिरिति ताकिकमतखण्डनम्, आख्यातार्थ धात्वर्थस्य विशेषणत्वनिराकरणम्, ताकिकाभिमत- प्रथमान्तार्थमुख्यविशेष्यकबोधनिराकरणम्, धात्वर्थ व्यापारस्य प्राधान्यनिरूपणञ्च ।",
+      "घ प्रकरणे- उपसर्गाण द्योतकत्वसमर्थनम् निपातोपसगर्थिविषवयक नैयायिकमतम्, उपसर्गाणा च्योतकत्वविषये ताकिकमतखण्डनम्, निपातार्थप्रकरणे इवार्थविचार:, निपातार्थविषये भूषणकारमतम्, निपातानां द्योतकत्वे समापतितदोषोद्धार:, चन्द्रइव मुखमित्यादौ चन्द्रपदस्य स्वसदूश लक्षणेति प्रतिपादनम् मतान्ते लक्षणायाः प्रत्याख्यानम् स्वमतेन इवशब्दस्योपमानताद्योकत्वप्रदर्शनम्, नज द्वैविध्यम्, तदर्थनिरूपणम्, एवशब्दार्थप्रदर्शनम्, एव शब्द विनापि नियमप्रतीतिः, तत्रैवालङकारिकमतप्रदर्शन भागवतोद्धरणञ्च, नियमस्यान्यनिवृत्तिफलकत्वनिरूणम्, लादेशतिङामर्थनिरूपणे हेतुप्रदर्शनम्, लादेशार्थस्य परिगणन॑ तदन्वयप्रदर्शनञ्च, वर्तमानकालत्वविवेचनम्, लिङ््थस्य तदन्वयस्य च प्रदर्शनम्, परोक्षत्वविवेचनम्, लुट्लुट्तिङर्थविचार:, लेट्लोर्लङामर्थविचार:;, लिङ्थविचारे मतभेदप्रदर्शनम्, प्रवर्तनात्वपरिष्करणम्, लुङ्लुङोरर्थनिर्णय:;, मतान्तरप्रदर्शनपुर:सर नैयायिकमतेन लकारार्थप्रदर्शनञ्च ।",
+      "ङ प्रकरणे- बट्कारकपरिगणनम्, क्रियानिमित्तत्वरूपकारकत्वस्य निराकरणम्, ताकिकाभिमतकर्तृत्वदूषणम्, कर्मत्वलक्षणपरिष्कार:, ताकिकाभिमतकर्मत्वलक्षणप्रत्याख्यानम्, सकर्मकत्वा5कर्मकत्वयोनिर्वचनम् साधकतमत्वनिरूपणम्, सम्प्रदानत्वविचार:, सम्प्रदानचतुर्थयर्थविवेक:, अधिकरणत्वनिर्वचनम् अधिकरणस्य त्रिविधत्वम्, सप्तम्या अर्थनिर्वचनम्, घष्ठ्या अर्थनिरूपणम् ।",
+      "नामार्थप्रकरणे जातिशक्तिवादिमीमांसकमतोपन्यास:, मीमांसकमतप्रत्याख्यानम्, व्यक्तावपि शक्तिसमर्थनम्, लिङ्गस्य नामार्थत्वम्, संख्याया नामार्थत्वम्, कारकस्य प्रातिपादिका र्थत्वम्, शाब्दबोधे शब्दभानस्य समर्थनम्, अनुकार्यत्वानुकरणत्वयो: स्वरूपनिर्वचनम्, वृत्तेर्टविध्यम्, समयलक्षणमतभेदनिरसनम्, समासादिवृत्यर्थनिरूपणम्, वृत्तेष्ट्रिविधत्वम् व्यपेक्षावादिना नैयायिकमीमांसकमतखण्डनम्, व्यपेक्षापक्षे गौरवप्रदर्शनम्, एकार्थी भावपक्षस्य लाघवप्रदर्शनमूलक समर्थनञ्च ।"
+     ]
+    },
+    {
+     "title": "५. शिक्षणविधिक्रियाकलापश्च",
+     "paras": [
+      "अस्य पाठ्यांशस्य शिक्षणे संस्कृत बहुप्रचलिता निगमागमव्याख्यानप्रवचनप्रश्नोत्तरात्मका: विधय एव आवश्यकतानुसारेण यथायथं प्रयोक्तव्या: ।",
+      "कक्षायां शिक्षकेण सह छात्रानपि सक्रियान् विधाय विषयवस्तुबोधाय विषयविश्लेषणाय च छात्राः समुत्पेरणीयाः । यथायर्थ शिक्षणोपकरणाना प्रयोग विधाय शिक्षणप्रक्रियायां सारल्यमानेतव्यम् । आवश्यकतामाकलयू्य यथासमयं विश्वविद्यालयो दूरशिक्षणपद्धते: प्रयोगाय योजनामग्रेसारयितु शक्नोति । तस्य कृते वैद्युतोपकरणाना प्रयोगो पि समपेक्ष्यते ।"
+     ]
+    },
+    {
+     "title": "६. मूल्याङकनम्",
+     "paras": [
+      "पाठ्यक्रमममुमधीयानानां छात्राणा मूल्याङकन द्विविधया पद्धत्या विधीयते ।",
+      "विंशत्यङ्काना मूल्याङकनमान्तर निर्माणात्मक वा भविष्यति चेत्तहि असीत्यङ्कानां मूल्याङ्कन वार्षिकलेखपरीक्षामाध्यमेन विधास्यते । निर्माणात्मकमूल्याङ्कनस्य वार्षिकमूल्याङ्कनस्य च निर्देशिका परीक्षानियन्त्रणकार्यालयस्य समन्वयेन यथासमर्यं प्रकाशयिष्यते ।",
+      "आन्तरिकमूल्याङकयोजना- शीर्षकम् अङ्का:",
+      "प्रतिवेदनलेखनम्, परियोजनाकार्यञ्च जनता परा बाह्ममूल्याङ्कनयोजना- क्रस प्रश्नप्रकाराः प्रष्टव्याः , समाधेयाः अङ्कभारः | अङ्काः दि प्रश्नः | प्रश्नाः का [ना]"
+     ]
+    },
+    {
+     "title": "७. पाठ्यग्रन्थसूची",
+     "paras": [
+      "(क) पाठ्यग्रन्थः",
+      "१. नागेशभट्ट:, परमलघुमञ्जूषा, वाराणसी : कृष्णदास आकादमी, संवत् २०४१ ।",
+      "(ख) सन्दर्भग्रन्थः",
+      "१. नागेशभट्ट:, वैयाकरणसिद्धान्त-परमलघुमञ्जूषा, (व्याख्या.) लोकमणिदाहाल:, किरणावलीसंस्कृत-हिन्दी-व्याख्योपेता, वाराणसी : चौखम्बा-सुरभारती-प्रकाशनम्, सन् २०११ ।",
+      "२. नागेशभट्ट:, वैयाकरणसिद्धान्तलघुमञ्जूषा, वाराणसी : सं.सं.वि.वि., वि.सं. २०४७ ।",
+      "३ भट्टोजिदीक्षित:, वैयाकरणसिद्धान्तकोमुदी, बालामनोरमात!वबोधिनीसहिता, वाराणसी :",
+      "वासुदेव मोतीलाल वनारसीदास:, ई. १९६५ ।",
+      "४. भर्तृहरि, वाक्यपदीयम् तृतीयं संस्करणम् वाराणसी :",
+      "सम्पूर्णानन्दसंस्कृतविश्वविद्यालय:, संवत् २०४५",
+      "५. विश्वनाथपञ्चाननभट्टाचार्य:, न्यायसिद्धान्तमुक्तावली किरणावलीव्याख्यासहिता, पञ्चम संस्करणम्, वाराणसी : चौखम्भा संस्कृत संस्थानम्, संवत् २०५२ ।",
+      "६. कौण्डम्भट्ट:, वैयाकरणभूषणसार:, वाराणसी : चौखम्भा संस्कृत संस्थानम्, ई. २०६४ ।"
+     ]
+    }
+   ]
+  }
+ ],
+ "jyotish": [
+  {
+   "id": "y2-phjyo-401",
+   "title": "ससामुद्रिकं प्रश्नशास्त्रम्",
+   "codeBadge": "फ.ज्यो. ४०१",
+   "subtitle": "स्तरः शास्त्री | वर्षः द्वितीयः | पत्रम् तृतीयम्",
+   "full": [
+    {
+     "title": "१. पाठ्यांशपरिचय",
+     "paras": [
+      "शास्त्रद्ितीय वर्ष फलितज्यौतिषविषयस्याध्यापनार्थ पाठ्यक्रमोष्य निर्घारितोषस्ति ।",
+      "तृतीयपत्रस्य कृते निर्धारितोषयं पाठ्यांश: पञ्चस् प्रकरणेष् विभक्तो५स्ति । पत्रेपस्मिन् ससामुद्रिक प्रश्नशास्त्र पाठ्यविषयत्वेन निर्धारितमस्ति ।",
+      "फलितज्योतिषस्य होरातन्त्रमहार्णवष्तरणे ससामुद्रिक प्रश्नशास्त्रसमीक्षणे च समुत्सुकाना छात्राणा कृतै निर्धारितग्रन्या उपयुक्ता भवन्तीति प्रश्नशास्त्रेण सामृुद्रिकशस्त्रेण च समलङ्कृत एष पाठ्यांश: ।",
+      "अस्य पाठ्यांशस्याध्ययनेनच्छात्रा अधोनिर्दिष्टविषयेष् समर्था भविष्यन्ति -",
+      "क- पृथुयशोमतेन नानाविधप्रश्नोत्तरविधिपरिज्ञाने ।",
+      "ख- केरलमतेन विधिप्रशनानामभ्यासे समाधाने च ।",
+      "ग - ताजिकोक्तप्रश्नफलादेशे ।",
+      "घ- जातकस्य शरीराङ्गलक्षणाधार शुभाशुभफलविवेचने ।",
+      "ङ- जातकस्य हस्तपादाङ्गितरेखाचिहनाधारे शुभाशुभफलकथने ।"
+     ]
+    },
+    {
+     "title": "२. पाठ्यांशस्य सामान्योददेश्यानि",
+     "paras": [
+      "• पृथुयशोमतेन विविधषश्नोत्तरे ।",
+      "• केरलमतेन नानाविधप्रश्नोत्तरणे ।",
+      "• ताजिकमतेन नानाविधप्रश्नोत्तरणे ।",
+      "• सामृद्रिकशास्त्रसम्बद्धविषयाणा परिज्ञाने ।",
+      "• जातकस्य शरीराङ्गधारे शुभाशुभफलकथने ।",
+      "• जातकस्य शीर्षहस्तपादादिस्थानस्थितविविध चिहनपरिज्ञाने तेषा फलवर्णने च छात्रा:",
+      "सामर्थ्यमघिगच्छन्ति ।"
+     ]
+    },
+    {
+     "title": "३. पाठ्यांशस्य विशिष्टोदेश्यानि पाठ्यविषयाश्च",
+     "paras": [
+      "§प्रकरणानि [ प्रकरणगतविशिष्टोददेश्यानि पाठ्यविषया: अङ्गा: | पाठघण्टा:",
+      "क पृथुयशोमतेन केन्द्राद विचारणीया २० | २२ विविधप्रश्नोत्तरणविधिपरिज्ञानम् । | विषयादारभ्य तस्करस्य वयोरुपज्ञानपर्यन्त निर्धारिता विषया: ।",
+      "केरलमतेन षश्नलग्न- २० । २२ नानाविधप्रश्नोत्तरणपरिज्ञानम् । । प्रश्नाक्षराङ्गनामाधारे नानाविधफलवर्णनम् ।",
+      "ग ताजिकमतेन प्रश्नतन्त्रसम्बद्धाश: २० | २२ नानाविधप्रश्नोत्तरणम् ।",
+      "रि सामृुद्रिकशास्त्रोक्तस्य जातकस्य | सामृद्रिकशास्त्रस्यादितः | २० | ३२ शरीराङ्गलक्षणाधारे शरीराधिकारान्तो भाग:",
+      "शुभाशुभफलविवेचनम् ।",
+      "ङ जातकस्य हस्तपादाङ्गिताना | सामुद्रिकशास्त्रस्य २० ।| ३२ विविधानां चिहनानामाधारे | आवर्ताधिकारादवशिष्टो शुभाशुभफलकथनम् । भाग:"
+     ]
+    },
+    {
+     "title": "४. पाठ्यवस्तुविवरणम्",
+     "paras": [
+      "क प्रकरणे - प्रश्नशास्त्रविमर्शः षटपञ्चाशिकोक्तमङ्गलाचरणवर्णनम्, प्रश्नशास्त्रपरयोजनञ्च, प्रश्नलग्नात् केन्द्रवशेन विचारणीयविषया:, तन्वादिद्वादशभावाना शुभाशुभत्वज्ञानोपाय:, प्रश्नलग्नाधारे कार्यस्य सिद्धयसिद्धिज्ञानम, नष्टस्य वस्तुनो लाभज्ञानोपायवर्णनम् अपहतस्य वस्तुनो धातुमूलजीवज्ञानोपाय:, प्रश्नलगनाद गमागमजीवितमरणरोगशान्तिपराभिभवपरिज्ञानम्, शत्रोसर्गनिवृत्तिज्ञानम, शत्रुणा पराजयपलायनविमर्श:,, यायिना शुभाशुभत्ववर्णनम्, शत्रोगमागमविचार:;, सविशेर्ष शकत्रुनिवृत्तिज्ञानोपायवर्णनम्, शत्रोरागमनप्रकारविवेचनम्, यातुर्निवृत्तिकालनिदर्शनम्, जयपराजयविषयकप्रश्नोत्तरणम्, पौरयायिनोर्मध्ये कस्य विजयो भवतीति वर्णनम्, सन्धिविरोधज्ञानार्थ योगान्तरसमीक्षणम्, सेना१5गमनज्ञानम्, प्रश्नलग्नात् सर्वार्थसिद्धियोगान्तरवर्णनम, रोगनिपीडिताना शृूभाशुभत्वपरिज्ञानम् सप्रकारान्तर दूरगता१५गमननष्टप्राप्तियोगविवेचनम्, प्रवासिनामागमनकालिकनिदर्शनम्, प्रश्नलग्नाच्चौरज्ञानप्रकार:, अपहतवस्तुन: स्थानदिगध्वपरिज्ञानम्, गर्भस्थपृत्रपुत्रीज्ञान वरस्य कन्यालाभज्ञानञ्च, विवाहप्रश्ने विवाहज्ञानम्, वृष्टिवर्णनम्, गर्भिणीनां किञ्जायत इति ज्ञानम्, प्रष्ट: कीद्शी स्त्री-पुरुषो वा चेतसि वर्ततै इति ज्ञानम्, पृच्छकस्य कीद्शी चिन्ता वर्तत इति ज्ञानम् । प्रवासचिन्तावर्णनम्, कीदृश्या: स्त्रिया सह मे संयोगो जात इति ज्ञानम्, रोगार्तस्य परदेशस्थितिवर्णनम्, पितुरन्यदेशगमनागमनविषयकप्रश्नोत्तरणम्, नष्टार्थस्य स्वरूप तस्करकालदिग्देशज्ञानं तस्करस्य वयोरूपनिदर्शनञ्च ।",
+      "ख) प्रकरणे - केरलपद्धत्या प्रश्नानुरूपोत्तरणप्रकार:",
+      "केरलतत्त्वप्रश्नसङग्रहमङ्गलाचरणवर्णनम्, प्रश्नप्रयोजनम्, प्रश्नकरणे योग्यायोग्यपुरुषा:, प्रच्छकनियमाः , प्रष्दुर्दिङनियम:, प्रश्नससमये शुभशकूनाः , अधष्टविधप्रश्नाना नामलक्षणफलानि , इष्टाङ्ग-दिक-शरीराङ्गस्पर्शाङ्गाक्षरोप-्यङ्गलीनिधानादिविधिना प्रश्नानुरूपोत्तरणम्, पिण्डार्थ ध्रृवकाङ्साधनम्, लाभालाभ-जयपराजय-सुखदु:ःख-गमन- जीवन-मरण-ती थंयात्रा-वर्षा-गर्भ-पुत्रपुत्री-विवाहादिप्रश्नानां केरलोक्तप्रकारेण समुचितोत्तरणम्, अस्यां गर्भा्स्ति नवेति प्रश्नस्योत्तरणम्, धृतो गर्भो ममान्यस्येति प्रश्नोततरणम् रुग्णस्यायूर्विषवयकप्रश्नस्य समाधानमा अश्वादिप्राप्ति-द्रव्यप्राप्ति- द्रव्यप्रमाणकथनादिषश्नाना समृत्तरणम्, चलिताचलितदूत-पथिक-मनुष्यमेलन- मित्रचौरादिमेलन-नष्टजातक-सिद्धय-सिद्धिविषयक-प्रश्नाना समाधानम्, ध्वजाद्यायनामानि तत्साधनप्रकारश्च, ध्वजाद्यायवशेन कार्याकार्य-मनोविचारितकार्य-लाभालाभ- नष्टवस्तुप्राप्ति-चौरजाति-नष्टवस्तुदिकस्थान-प्रवासिकृशल-चरस्थिर-गमनागमन- धातुमूलजीवज्ञान-मृष्टिगतवस्तुज्ञान-कन्यापुत्रजन्मायु-प्रमाण -जयपराजय-विषयकप्रश्नानां समृचितोत्तरणम्, शत्रोरागमन-वृष्टिदिनज्ञान-स्त्रीलाभ-व्यवहार-राज्यप्राप्ति- नौकाधिकारप्राप्ति-ग्रामप्राप्ति-कार्यसिद्धि-वन्दिमोक्ष-देवपूजा-दान-कार्यसिद्धिकाल- ज्ञानविषयकषश्नानां केरलमतेन समुचितोत्तरणम्, नारदोक्ताङ्गविद्या-वर्णनम्, प्रश्नाक्षराएपधारे लग्नज्ञानम् ।",
+      "ग) प्रकरणे - ताजिकोक्तप्रश्नविमर्शः इष्टस्थानीयपञ्चाङ्गाधारेण प्रश्नलगनसाधनम्, प्रश्नलग्नविचार,, प्रश्नप्रयोजन, अथोत्तमफलितज्ञज्योतिज्ञेलक्षणम्, योग्यायोज्प्रष्टुर्शानम्, ग्रहाणामस्थातत्फलञ्च, सूर्यादिग्रहाणा स्वरूपज्ञानम्, लग्नादिद्वादशभावाद विचरणीया विषया:, कार्यसिद्धियोगाना न्यूनाधिकत्वपरिज्ञानम्, अनिष्टयोगकथनम्, लग्नादिद्वादशभावफलनिरूपणम्, पथिकागमनकाल:, दूरगतो जीवति न वेति इत्यस्य समाधानम्, रोगिण: शुभाशुभविचार:, देवदोषज्ञानम्, सन्तानप्रश्न:, बद्धमोक्षपरश्न:, मनुष्याणा जन्मलग्नात् प्रतिवर्ष शुभाशुभज्ानम्, इत्थशालादियोगविचार: ।",
+      "घ) प्रकरणे - सामुद्रिकशास्त्रस्यादित: शरीराधिकारान्तो भाग:",
+      "सामृद्रिकशास्त्रस्य निर्विघ्नपरिसमाप्त्यर्थ ग्रन्यकारकृतमङ्गलाचरणवर्णनम्, शुभाशुभलक्षणाना फले वैशिष्ट्यम् सामृुद्विकशास्त्रस्योत्पत्तिकारणवर्णनम्, सामुद्रिक शास्त्रस्य संक्षिप्तेतिहासकथनपूर्व क स्वकीयग्रन्थरचनाया: प्रयोजनम्, देहलक्षणशास्त्रस्य सामुद्रिकशास्त्रकथने औचित्यदर्शनम्, नुदेहेषष्टाङ्गीपाङ्गनामानि, पूर्वजन्मकर्मफलानुसारेण लक्षणानामुत्पति:, बाह्याभ्यन्तरभेदेन लक्षणानां द्विभेदा:, पुरुषस्त्रिणामावतायचष्टलक्षणानि, शरीरलक्षणशास्त्रै पठितानामवश्यज्ञातव्यभूताना पदादिकंशान्तानामङ्गोपाङ्गाना नामानि, पादतगतरेखाणामाधारे शृभाशुभत्ववर्णनम्, पादाङ्गलीभिः पादनखैश्च फलादेशप्रकार:, चरणपृष्ठ-गुल्फ-पाष्णि-जङ्गा-देह-रोम-जान्रु-कटि-स्फिक्-मुष्क-वस्तिनाभि-कृक्षि- पार्श्व-जठर-बलि-वक्ष:-स्तनस्कन्ध-कक्षा-बाहुना लक्षणाधार शृभाशुभफलवर्णनम्, करमूलस्थरेखात्रयकलम, करमूलकरपृष्ठकरतललक्षणफलविवेचनम्, सामुद्रिकशास्त्रात् कररेखाभिर्नारीणा वामहस्तेन पुरुषाणा दक्षिणहस्तेन फलकथने आऔचित्यदर्शनम्, मीनद्वयाङ्गितिपाणितलफलम्, रक्तपीतादिकरेखाफलानि, गोत्रद्वव्यायुर्दायरेखाणा लक्षणफलकथनम्, मणिबन्धात्प्रदेशिनीगतरेखाफलम, कनिष्ठिकातो ज्येष्ठोल्लङ्घित- रेखाफलम्, जीवित-रेखाधार आयुर्निधारणम् मणिबन्धादङ्गष्ठायङ्गलिगत-रेखाफलम्, धनरेखास्थकाकपदफलकथनम्, पाणिस्थयवमालापरिशीलनम्, आयुर्दायरेखात आयू:साधनम्, कनिष्ठिकायुर्मध्यरेखाधारे पुरुषस्य स्त्रीसंख्यायास्त्रियाश्च पुरुषसंख्यायाः परिज्ञानम्, सन्ततिरेखात: सन्ततिज्ञानम्, भातृरेखातो भातृभगिन्यादिज्ञानम्, पाणिस्थमीनमकरादिफलम्, करतलस्थ-पर्वत-रथ-पोत-वापी-करवालस्वस्तिक-पताका-च्छत्र-चामर-यूप-यवादीनां फलसमीक्षणम, हस्तरेखाणा-मङ्गलीनाञ्च लक्षणाधार फलकथनम्, पृण्यापुण्यवता नखपृष्ठभाग-ग्रीवा-चिवुक-कूर्च-श्मश्रु-गण्डस्थल-कपोल-वदनोष्ठवर्णनम्, दन्त-रसना- तालु-हास्य-नासिका-छिक्का-नेत्रदृष्टि-पक्ष्मादिवशन नराणा शुभाशुभफलकथनम्, त्रिपञ्चनिमिषवतामायुर्दायादिकथनम्, रोदनाश्रृ-भ्रू-कर्ण-भाल-भालरेखाणामाधारे पुरुषस्यायु:परिमाणादिवर्णनम, भ्ूयुग्मोपगतरेखावशेनायःसाधनम, धनिना सुखिनां भाग्यवताञ्च मस्तककेशादिवर्णनम्, अङ्गलक्षणफलकथनात् पूर्वमायुर्दायज्ञान औचित्यदर्शनम्, शरीरसंरचने परमकारणभूताना संहत्यादीनां नामानि, संहतिसारानूक-स्नेहोन्मान-मान- क्षेत्र-प्रकृतिवशेन फलसमीक्षणम्, मिश्रकलक्षणाधारे फलविवेचनञ्च ।",
+      "ङ) प्रकरणे- सामुद्रिकशास्त्रस्य आवर्ताधिकारादवशिष्टो भाग:",
+      "आवर्त-गतिच्छाया-स्वर-गन्ध-वर्ण-सत्वलक्षणाधारे पुरुषाणा सुखदु:खादिवर्णनम् , स्त्रीणामष्टलक्षर्णा, पादतलाङ्गष्ठाङ्गलीनखपादपृष्ठगुल्फपाष्णिजङ्घाजान्रुकटिनितम्बस्फिक- वस्तीनामाधार स्त्रीमा सौभाग्यदौभाग्यवर्णनम, नाभि-कृक्षि-पार््वोदर-बलि- रोमराजिहृदयोर:स्थल-स्तन-वंश-कक्षावशोन वनितानां शुभाशुभत्ववर्णनम्, कराङ्गष्ठ- नखपृष्टि-कृकटिका-चिवक-हन्-कपोलोष्टबिम्बदशन-जिह्वा-तालु-घण्टी-हास्य-नासा- क्षताक्षियुगल-पक्ष्म-भू-कर्ण-लक्षणै: स्त्रीणा फलसमीक्षणम्, ललाट-सीमन्त-शीर्ष-केश व्यञ्जन-मशक-तिलक-प्रकृति-मिश्रकलक्षणफलेन स्त्रीणा माङ्गल्यामाङ्गल्य निरूपणम्, गन्धावर्त-सत्व-स्वर-गतिच्छायाधारेण योषितां शुभाशुभत्वविश्लेषणम्, सामृुद्रिकशास्त्रनिर्मात्कविवृतान्तवर्णनञ्च ।"
+     ]
+    },
+    {
+     "title": "५. शिक्षणविधय: शैक्षिकसामग्री च",
+     "paras": [
+      "फलितज्यौतिषशिक्षणविधौ शिक्षणक्रमे)घिकाधिकरूपेण छात्राणा सहभागिता भवतीत्यत्र समायोजनीया । तदनु सामूहिकविचारविमर्श-संवाद-प्रश्नोत्तरादिमाध्यमेन छात्रा:",
+      "प्रेरणीया: । अध्ययनस्य सहजीकरण सामृूहिके वैयक्तिके चाभ्यास आशितो भवति ।",
+      "पाठ्यक्रमस्योदेश्यानां परिपूर्तयेष्धोलिखिता अध्ययन सहजीकरणप्रक्रिया उपयुक्ता भविष्यति",
+      "१) शिक्षकेण वार्षिकीमर्धवार्षिकी मासिकीमर्धमासिकी साप्ताहिकी दैनिकीञ्च शिक्षणयोजनामेवमेव पाठ्यांश- शिक्षण-योजनां दैनिकी पाठयोजना च निर्माय तदनुसारेण शिक्षणकार्य करणीयम् ।",
+      "२) शिक्षण विशेषरूपेण छात्रकेन्द्रितशक्षणपद्धतिरवलम्बनीया ।",
+      "३) छात्राणा विषयवस्तुगतामभिरुचिमुत्प्रेरणाञ्च जागरयितुमुपयुक्तवातावरण निर्माय विषयशिक्षण कार्यम् ।",
+      "४) शिक्षार्थिना स्तर वयोभिरुचि च ज्ञात्वाध्यापनीयम् ।",
+      "५) विषयानुसारेण समुचितानां विविधानां श्रव्यदृश्यशैक्षिकसामग्रीणां प्रयोगप्रसङ्गै कक्षागतपाठानुसारेण पूर्वमेव सङ्गणकयन्त्रै श्रव्यात्मक दृश्यात्मक वा पाठयसामग्री निर्माय प्रोजेक्टरमाध्यमेन तत्तत्सामग्रीजात प्रदर्श्य च स्वविषयाध्यापर्न सम्यक् क्त शक्यते । आवश्यकतानुसारेण प्रयोगात्मककक्षाया व्यवस्था अपि कार्या ।",
+      "शिक्षकप्रशिक्षणव्यवस्थापि तत्रापेक्षति । अत्र कतिपयसामग्रीणा व्यवस्था सम्बद्धशिक्षकेण विभागेन विद्यापीठेन वा विधेया । तदर्थ विश्वविद्यालयेन विद्यापीठेन वा सक्रियता अवलम्बनीया ।",
+      "६) मूल्याङ्गनविधि:",
+      "मूल्याङ्गने निर्माणात्मक निर्णयात्मकञ्चेति प्रक्रियाद्वेयमवलम्ब्यते ।",
+      "(क) निर्माणात्मकमूल्याङ्नम् कक्षाकार्य-गृहकार्य-कक्षासहभागिता-प्रकरणपरीक्षा- पाक्षिकपरीक्षा-मासिकपरीक्षामाध्यमेन शिक्षार्थिना योग्यताभिवृद्धये प्रयासो विधीयतै ।",
+      "एवमेव शिक्षणक्रमे शिक्षणदुर्बलशिक्षार्थिना स्तरोन्नतये शिक्षणकार्यस्य सहजीकरणाय चोपयुक्तवातावरणनिर्माण क्रियतै । तत्क्रमे स्तरानुगतयोग्यताभिवृद्धय॒सामृहिकविमर्शनन मौखिकपरीक्षा-लिखितपरीक्षा- विशेषयोग्यताप्रदर्शन-प्रश्नोत्तरण-कक्षाकार्यपरीक्षणप्रभृतिकावैनिर्माणात्मक मूल्याङ्गन विधीयते । माध्यमेनानेन शिक्षार्थिना योग्यतावृद्धिभवेत् ।",
+      "निर्माणात्मकमूल्याङ्गनमेवान्तरिक मूल्याङ्गनमस्य कृतै प्रतिशत विंशत्यङ्गा निर्धारिता: ।",
+      "आन्तरमूल्याङ्गन विद्यापीठस्य विभागेन सम्बद्धशिक्षकस्य सम्मतौ विधेयम् शिक्षणक्रम औपचारिकरूपेणानौपचारिकरूपेण च शिक्षणोपलब्धि: परिमापणीया ।",
+      "शिक्षणसहजीकरणस्य क्रमे शिक्षार्थिभिरधिगताना प्रदर्शितानाञ्च यथायथाज्ञानशिल्पप्रयोगदक्षतादीनामाधारेणैवान्तरमूल्याङ्गन कर्तव्यम तस्य कृतैषधोनिर्दिष्टतालिकानुसारेणाङ्गसंयोजन कर्त शक्यतै ।",
+      "क्र.सं ।क्षेत्रम अङ्भार:",
+      "द्रष्टव्यम्- आन्तरमूल्याङ्गनस्याधाराणां विस्तृत विवरण विभागनि्मितान्तरमूल्याङ्गनकार्यविध्यनुसारेणावगन्तव्यम् ।",
+      "(ख) निर्णयात्मकमूल्याङ्गनम् पाठ्यक्रमस्योददेश्यानुरूपं ज्ञान शिक्षार्थिभि: घाप्तं नवेति स्पष्टीकरणार्थमावधिकरूपेण मूल्याङ्गन कृत्वा छात्राणा योग्यतानिर्धारण क्रियते । कक्षोन्नतये शैक्षिकसत्रस्यान्तै निर्णयात्मकमूल्याङ्गनमन्तिमपरीक्षाया माध्यमेन विधीयते । निर्णयात्मकमूल्याङ्गनमेव बाह्यमूल्याङ्गगम् । प्रश्नपत्र बाह्यपरीक्षायाः पूर्णाङ्गः शतमेव भवन्ति परन्तु नियमितच्छात्राणा कृतै परीक्षाफलप्रकाशनात्पूर्व सम्बद्धविद्यापीठिन प्रेषितानाम् आन्तरिकमूल्याङ्गनस्याङ्गाना ने.सं.वि.परीक्षानियन्त्रणकार्यालयेनानुपातपद्धत्या संयोजन विधास्यते । बास्यपरीक्षायां मूल्याङ्गनायाङ्गवतरणेन सहैवाधोनिर्दिष्टा: प्रश्नप्रकारा निर्धारिता:",
+      "सन्ति । सामान्यतया बास्यपरीक्षा लेखात्मिकैव भवति ।"
+     ]
+    },
+    {
+     "title": "(क) पाठ्यग्रन्था",
+     "paras": [
+      "१) पृथुयशोरचिता षट्पञ्चाशिका, (व्याख्याकार) आचार्य गुरुषसाद गौड, चौखम्बा संस्कृत प्रतिष्ठान, वाराणसी, वि.सं २०५७ ।",
+      "२) केरलतत्त्वप्रश्नसंग्रह,: (व्याख्याकार) आचार्य, चन्द्रमापाण्डेयः वाराणसी, वाराणसेय-संस्कृत-संस्थानम् ।",
+      "३) श्रीनीलकण्ठदैवज्ञविरचिता ताजिकनीलकण्ठी, सम्पादक डा.रामचन्द्र पाठक, चौखम्भा संस्कृत भवन वाराणसी , वि.सं. २०५५ । (प्रश्नतन्त्रसम्बद्धाश:)",
+      "४) समुद्रकृतम् सामृद्रिकशास्त्रम, खेमराज श्रीकृष्णदास प्रकाशन बम्बई सम्वत्",
+      "(ख) सन्दर्भग्रन्था:",
+      "१) २) दैवज्ञश्रीजीवनाथविरचितम् प्रश्नभूषणम्, डा. रामचन्द्र पाठक: टीकोपेतम्, चौखम्भा संस्कृत संस्थान वाराणसी, वि.सं. २०४५ ।",
+      "३) हस्तसञ्जीवनम् सम्पादको गणेशदत्त पाठक: डा.हरिशङ्गर पाठक:, भारतीय विद्या संस्थान, वाराणसी ई.सं. १९९२ ।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y2-phjyo-402",
+   "title": "व्यवहारोपयोगिमुहूर्तविषयकज्ञानं वास्तुशास्त्रस्याध्ययनञ्च",
+   "codeBadge": "फ.ज्यो. ४०२",
+   "subtitle": "स्तरः शास्त्री | वर्षः द्वितीयः | पत्रम् चतुर्थम्",
+   "full": [
+    {
+     "title": "१. पाठ्यांशपरिचय",
+     "paras": [
+      "फलितज्योतिषशास्त्र ग्रहाणां कालावस्थागत्यादिजनितशुभाशुभफलनिर्देशन कर्मसम्पादननिमित्तक मुहर्तकथनेन च व्यवहारकर्मण जनान् प्रत्यक्षमेव लाभ जनयति ।",
+      "अतो हि शास्त्रस्यास्य महत्त्वमययतने५पि प्रतिक्षण वर्धमानमस्ति । न केवल मानवानामपि तु समेषां प्राणिना कृतै गृह परमावश्यक भवति परन्त् शुभस्थाने शुभमुहर्त वास्तुशास्त्रोदितविधिना विरचितमेव गृह धनधान्यसुखशान्तिसमृद्धिद भवति । एवमेव सुलग्ने शुभमुहर्ते च विहित संस्कारादिक विविधव्यावहारिकक्रियाकलापश्च सफलो भवति ।",
+      "धनधान्यैश्वर्ययशोदगृहनिरमाणाय तथान्येषामपि व्यवहार्यमाणानां व्यापारकृषिसेवादिकार्याणां समुन्नत्यै फलवेदिनं ज्योतिविद समुपगम्य जना एतद्विषयक प्रश्न पृच्छन्ति समुचित समाधानञ्च वबान्छन्ति तदा फलवेदिभि: शास्त्रदूशा प्रश्नाना समुचितमुत्तर दातव्यमेव भवति । अत: फलवेदिभिरवश्यमेव ज्ञातव्यं मुहृर्तशास्त्र वास्तुशास्त्रञ्च संगृह्य एष पाठ्यांशो विरचित: ।"
+     ]
+    },
+    {
+     "title": "२. पाठ्यांशस्य सामान्योदेश्यानि",
+     "paras": [
+      "अस्य पाठ्यांशस्याध्ययनेन च्छात्रा अधोलिखितविषयेष् समर्था भविष्यन्ति ।",
+      "• शुभकर्माण त्याज्यविषयनिरुपणे तथा नक्षत्रसज्ञाविचारणे ।",
+      "• कर्तव्यसंस्काराणां गृहप्रवेशयात्रादिविषयाणाञ्च मुहुर्तनिर्धारणे ।",
+      "• रगोचरफलवर्णने संञ्चन्तिविषयकपुण्यकालनिर्धारणे ।",
+      "• प्रशस्तभूचयने तथा गृहनिर्माणविधिबोधि ।",
+      "• दकार्गल-वृक्षायुवेदविधिविषयविवेचने ।",
+      "• वापी- कृप-तडाग-देवप्रासादादिनिर्माणविधिविवेचने ।"
+     ]
+    },
+    {
+     "title": "३. पाठ्यांशस्य प्रकरणगतविशिष्टोददेश्यानि पाठ्यविषयसंयोजनञ्च",
+     "paras": [
+      "एतत्पकरणगतपाठ्यांशस्याध्ययनेन च्छात्रा अधोङ्गितिष् विषयेष् समर्था भविष्यन्ति ।",
+      "§प्रकरणानि | प्रकरणगतानि विशिष्टोहदेश्यानि पाठ्यविषया: अङ्ग: | पाठ घण्टा:",
+      "क. १. शुभकर्मणि शुभकर्मणि २० ३२ त्याज्यविषयावबोधने नक्षत्राणां त्याज्यविषयवर्णनादज्ञात स्वामि- स्थिरादिसंज्ञा- जन्मनक्षत्रस्य दिवारात्रिमुहर्तविवेचने । नामाद्यक्षरात्",
+      "२. सामान्यलग्नबलवर्णने नजान विधि र्न गर्भाधानादिप्रमुखसंस्काराणां टान निमा ।",
+      "मृहर्तप्रदाने ।",
+      "३. सष्रयोजन गुरुशुक्रयोर्बाल्यवार्धक्यास्तोदयलक्ष णवर्णने ।",
+      "४.विवाहे वर्णाच्चष्टकूटवशाद्वधूवरयो:",
+      "शुभाशुभत्वनिर्धारणे लग्नाधारेणेष्टघट्यादिसाधने चा।",
+      "५. विवाहविषयेषत्यावश्यकानां विविधधर्मशास्त्रीयविषयाणा परिशीलने ।",
+      "६.विवाहविषयकविविधसिद्धान्तपरि वर्णने ।",
+      "७. वधूषवेश- द्विरागमनमुहर्तविवेचने प्रथमाषाढादी कन्याया:",
+      "पत्यादिगृहवासफलकथने च ।",
+      "१. अग्न्याधान-गृहारम्भ-गृहप्रवेश- | अग्न्याधानलग्नमुहर्तादिनि [२० ३२ यात्रा-राजाभिषेक- सुरस्थापन- । धरिणात् कृषि- मृहर्तमार्तण्डस्थविषयाणा पशुकर्मविविधद्रव्यप्रयो गादी ना मङ्गीकरणे कारणसन्दर्शन॑ शुभमुहर्तनिर्धारणे । यावन्नि्दिष्टविषया: ।",
+      "२. काकिणीविचारणे, वर्ण-गन्ध- प्लवत्वाधारेण भूमे:",
+      "शुभाशुभत्वविवेचने",
+      "३. गृहारम्भविधौ गृहप्रवेशे च वृषवास्तन- कलशचक्रवामरवि- लक्षणफलवर्णने स्थलसाधन-शङ्क- शिला-सूत्रन्यासादीनामनुशीलने ।",
+      "४. यात्राया शुभसमयनिर्धारणे, वारनक्षत्रतिथिदिक्शूलानामयनवार योरडल-विडल- लालाटिक- परिघदण्डानां लक्षणफलविचारणे ।",
+      "५. सापवार्द सम्मुखशुक्रदोषपरिवर्णने, शुभाशुभशक्नविषयनिर्देशने ।",
+      "द. गुरुशुक्रयोरस्तापवादस्थलनिदेशने, अध्येयानध्येयविषयनिणयै, पल्लीसरटयो:",
+      "पतनारोहणफलवर्णने ।",
+      "७. रोचरफलवर्णने, सङ्क्रान्तिपुण्यकालनिर्धारणे, अधिमासक्षयमासलक्षणकथने ।",
+      "मुहर्तमार्तण्डस्य वैशिष्ट्यप्रकाशने ग १ वास्तृशास्त्रस्पैतिह्यविवेचने वास्तुशास्त्रस्पेतिधह्यविवेच | २० | ३२ गृहारम्भविधिबोधने च । नादारभ्य २ सप्रयोजन नामराशिवशेन गृहनिमाणे तिथि-वार- गरुडादिवर्ग-काकिणी-वर्ण- नक्षत्र -योग-लग्नानां प्लवत्वाकृतिवशेन च वासस्थानस्य | साधन॑ शुभाशुभत्वविवेचने । यावन्निर्दिष्टविषया:।",
+      "३ जागृतादिभूमीनां लक्षणफलवर्णने, तडागादिखननमुहर्तविचारणे ।",
+      "१:",
+      "विश्वकर्मप्रकाशवास्गुरत्नादिग्रन्थाध रिण भूमिसंशोधनप्रकारविवेचने ।",
+      "५ गृहनिर्माणभूमौ शङ्शिलान्यासस्तम्भोच्छायविधिबो धै सफल शल्यनिष्कासनप्रकारवर्णने च ।",
+      "६. दिक्साधने मेंगनाथह्यालुगि- सुधाकरमतेन गृहपिण्डानयने च ।",
+      "७. गृहस्य आय-वारांश- द्रव्यादिसाधने, राशि-गृहनक्षत्र- योनि-ग्रहमैत्री- नाडीनां गृहारम्भे मेलापकादौ विचारणे ।",
+      "ठ. गृह-देवप्रासाद- 'जलाशयनिर्माणविधौ राहमुखविचारणे ।",
+      "॥ १. गृहारम्भकालिकग्रहस्थितिवशेन | गृहारम्भविधौ २० | ३२ शुभाशुभत्वविचारणे । ग्रहस्थितिवशेन",
+      "२. वृषवास्तुचक्र- जायमानशुभाशुभत्वफल र वबण याजन वास्तुपुरुषास्थिति-कूर्मचक- तगनात सत्रयाजन . क वृक्षारोपणमुहर्तपर्यन्त मण्डलेश- निर्दिष्टविषया ___ : ।",
+      "अजिरानयनप्रकारविवेचने तत्फलविमर्शने च ।",
+      "३. द्वारस्थापने प्रशस्ततिथि-वार- नक्षत्र-योग-लग्नानां विवेचने नूपादिब्राहमणान्ताना पञ्चपञ्चगृहाणा प्रमाणनिर्देशने ।",
+      "४. त्रिविधगृहप्रवेशने प्रशस्ततिथिवारनक्षत्रादीनां चयने प्रवेशकालिकग्रहस्थितिवशेन गृहस्वामिन: शुभाशुभत्ववणने ।",
+      "५. सप्रयोजन वामसूर्य- कलशचक्रलक्षणफलवर्णने ।",
+      "६. जीर्णगृहप्रवेशने यात्रानिवृत्तस्य गृहप्रवेशे च मृहर्तनिर्धारणे ।",
+      "७. गजाश्वदिपशूना गृहनिमाणि चरणीसाधने ।",
+      "टू. वापीकृपतडागजलाशयवाटिकानिम णिमाहात्म्यव्णने वृक्षारोपणमुहर्तप्रदाने च ।",
+      "ङ् १. दकार्गलवैशिष्ट्यपरकाशने । जलाशयमाहात्म्यवर्णनादा २० ।२२",
+      "२. मरुदेशे जाङ्गलदेशे च रभ्य देवप्रतिष्ठायां शिराज्ञानप्रकारबोधे । दर्तमुख। पर्वशने पारिन परम कपा गन मसग दिङ्नियमपरिज्ञानपर्यन्तं",
+      "२. कूपादिदिगविभागेन मुख्यगृहस्य । निर्दिष्टविषया: ।",
+      "शुभाशुभत्वविवेचने ।",
+      "४. वापीकूपतडागादीनां मृहर्तप्रदाने ।",
+      "५. वृक्षारोपणविधिबोधे तन्महत्त्वप्रतिपादने चा",
+      "६. रोपितवृक्षाणा रोगज्ञानपूर्वक तच्चिकित्साकरणे ।",
+      "७. सष्रयोजन देवालयविधानविधिनिर्देशने ।",
+      "टू. जलाशयारामदेवप्रतिष्ठामुहर्तप्रदाने",
+      "९. देवप्रतिष्ठायां देवमुखोपवेशने दिङ्नियमविचारणे ।"
+     ]
+    },
+    {
+     "title": "४.पाठ्यवस्तुविवरणम्",
+     "paras": [
+      "(क) षकरणे",
+      "१ .शुभकर्मण त्याज्यविषया:",
+      "२. नक्षत्रस्वामिनो देवा नक्षत्राणां स्थिरादिसंज्ञा च ।",
+      "३. दिनरात्रिमुहर्ता:",
+      "४ प्रथमरजोदर्शने शुभमुहुर्त:",
+      "५. सामान्यलग्नबलवर्णनम्",
+      "६. रर्भाधानमुहर्त:",
+      "७. पुंसवन-सीमन्तोन्नयनमुहतौं ठ. जातकर्म-नामकरणमुहततौ",
+      "९. दोलारोहण-भूम्युपवेशन-दुग्धघपान-निष्क्रमणमूहर्ता:",
+      "१०. कण्विधमूहर्त:",
+      "११. अन्तप्राशनमूुहुर्त:",
+      "१२. अन्नतप्राशने लग्नबलविचार:",
+      "१३. गुरुशुक्रयोरस्तादिकेष् वज्यावज्यकर्माणि",
+      "१४. गुरुशुक्रयोर्बाल्ये वार्धक्ये च त्याज्यदिनप्रमाणम्",
+      "१५. चूडाकर्मण ग्राह्यलग्नबले शृभमुहर्तश्च",
+      "१६. चूडायां जनन्यातवै निषिधकथनम्",
+      "१७. वर्णक्रमाच्चौले ग्राह्यवारतिथिनक्षत्रलग्नाना चयनम्",
+      "१८. व्यक्तिविशेषाणां कौौरनिर्णय:",
+      "१९. सीमन्तोध्व पत्युर्मुण्डननिषेधकथनम्",
+      "२०. क्षौरदिनविचार:",
+      "२१. क्षौराक्षरारम्भमृहतौं",
+      "२२. ब्राह्मण-क्षत्रिय-वैश्य-जातीनामुपनयनकालवर्णनम्",
+      "२३. उपनयनादौ गुरुशुद्धिप्रकार:,गुरोवैधविचारश्च",
+      "२४. उपनयने ग्राह्यमासनक्षत्राणि वेदाधिपा ग्रहशुद्धिश्च",
+      "२५. उपनयने लग्नभङ्गयोग:",
+      "२६.केशान्त-मौञ्जीमोक्ष-च्छुरिकाबन्धनमूहर्ता:",
+      "२७.वधूवरयोर्मलापके गुणक्रमवर्णनम् रे.वर्ण-वश्य-तारा-योनि-योनिवैर-राशीश-ग्रहमैत्री-गण-भकूट-ग्राह्यभकूट-नाड्याधारेण वधूवरयो:",
+      "शुभाशुभत्वम् २९ वर्णदीनामाधारेण गुणसंख्या५५नयनम्",
+      "३०.वधृवरयोविवाहसमयवर्णनम्",
+      "३१.सवेधानि विवाहग्राह्यनक्षत्राणि",
+      "३२.विवाहेतरकर्मविशेषे वेधनिर्णयप्रकार:",
+      "३३.वेधभङ्गो लत्तादोषश्च",
+      "३४.विवाहे दोषान्तरकथनम्",
+      "३५.सन्धिदोषादिवर्णनं भद्राज्ञानञ्च",
+      "३६.त्रिविधगण्डान्त-चण्डायुधैकार्गल-यामार्ध-कूलिक-काल-कण्टक-यमघण्ट-दुर्मृहूर्त- क्रान्तिसाम्य- मृत्युयोगानां लक्षणफलवर्णनम्",
+      "३७. नक्षत्राणा मध्यमविषघटीप्रमाणम् ३ठ.विषघटीस्पष्टीकरण तत्परिहारश्च",
+      "३९.विवाहे लग्नशृद्धिस्तदपवादश्च",
+      "४०.ग्रहदोषपरिहारवर्णनम्",
+      "४१.ससन्धिद्रादशभावसाधनम्",
+      "४२.सापवार्द कर्तरीलक्षणम्",
+      "४३.पञ्चकदोषस्तत्परिहारश्च",
+      "४४. विवाहे लग्ननवांशशृद्धिस्तदपवादश्च ४४ विवाह लग्ननवमांशसाधने विशेषविचारणीयविषया:",
+      "४५.उदयास्तशृद्धिहोरासाधनञ्च",
+      "४६.जामित्रदोषस्य लक्षणफलवर्णनम्",
+      "४७ .ग्रहदृष्टिविचार:",
+      "४८.षड्वर्गनामानि ४९ अभीष्टदिने सूर्येष्टकालयोरानयनम्",
+      "५०.लग्नादिष्टकालसाधनेविशेषविचारणीयविषया:",
+      "५१.घटीयन्त्रस्थापनाप्रकार:",
+      "५२.गोधुलीलग्नपरिज्ञानम्",
+      "५३.विवाहवेदीनि्माणविधि:",
+      "५४ विवाहाङ्गकर्मण शुभमुहर्ता:",
+      "५५.वधुप्रवेशमहर्तः",
+      "५६.प्रथमाषाढादी कन्याया-पत्यादिगृहे निवासफलानि",
+      "५७. पुनर्भूवावाहमुहर्ती रूद्रपट्टशृद्धिश्च",
+      "५८.विवाहविषयेपत्यावश्यकानां विविधधर्मशास्त्रीयसिद्धान्तानामनुशीलनम् ५९ धर्मपत्नीरहितर्जनैर्धरमाथ्थि धारणीया.स्त्रीय:",
+      "३०.विषकन्यायोगौ",
+      "६१.मूलाश्लेषाज्येष्ठानक्षत्रजातानां कन्यकानां फलानि ६१२.विवाहविषयकविविधसिद्धान्तवर्णनम्",
+      "६३.निश्चितेपपि विवाहे सृूतकषाप्तौ कर्तव्यकर्मनिरूपणम् ६४ भ्रात्रादिमरणे विवाहकर्मनिरूपणम् १५ अनारब्धेष्पि विवाहकर्मण जननाशौचे क्वचिद् विवाहकर्मकरणे विधिदर्शनम्",
+      "१६.सिंहस्थगुरी विवाहव्यवस्थावर्णनम् १७ नामराशिजन्मराश्यो:प्रयोगस्थलवर्णनम्",
+      "६८.अज्ञातजन्मरक्षस्य नामायक्षरान्नक्षत्रज्ञानम्",
+      "(ख) षकरणे",
+      "१. अग्न्याधानै लग्नमुहर्तादिनिर्धारणम्",
+      "२. नामराशितो ग्रामस्य शुभाशुभत्वविचार:",
+      "३. काकिणीविचारणे भूमे: शुभाशुभत्वम् ४ श्वेतादिवर्णवशाद् गन्धवशाच्च विषादीनां कृतै भूमे: शुभाशुभत्वम्",
+      "५. वर्णपरत्वेन भूप्लवत्व भूमौ शल्यज्ञानञ्च",
+      "६. भूमे: शुभाशुभत्वज्ञानोपाय:",
+      "७. दिकसाधनप्रकार:",
+      "ठ. गृहारम्भे त्याज्यतिथिवारनक्षज्ञाणि",
+      "९. वृषवास्तुचक्रम्",
+      "१०. गृहद्वारकरणम्",
+      "११. गृहायज्ञान तद्रशादद्वारविधानम्",
+      "१२. राशिवशेन गृहद्वारकरणम्",
+      "१३. गृहमुखवेधपरिज्ञान तत्परिहारवर्णनञ्च",
+      "१३. गृहनक्षत्राधारेण तदव्ययज्ञानम्",
+      "१४.गृहनक्षत्रत: तद्राशिज्ञानेन गृहस्य शुभाशुभत्वकथन धुवादिबोडशनामकरणरीतिश्च",
+      "१५. गृहनामाक्षरसंख्यापरिज्ञानम्",
+      "१६. गृहांशाधारेण तच्छुभाशुभवर्णनम्",
+      "१७. गृहनिर्माणाय स्थलसाधनप्रकार:",
+      "१८. गे सुत्रन्यासप्रकारो वास्तुस्थितिदर्शनश्च",
+      "१९. शङ्गशिलान्यासप्रकारवर्णनम्",
+      "२०. पूर्वादिदिक्ष द्वारस्थापनपरिमाणवर्णनम्",
+      "२१. स्तम्भस्थापनपद्धति:",
+      "२२. गृहौच्च्यपरिमाणम्",
+      "२३. मुख्यगृहादपकरणगृहाणां दिग्व्यवस्था",
+      "२४. कृत्र गृह आयादिकं नैव विचार्यमित्यस्य वर्णनम्",
+      "२५. गृहप्रवेशमुहर्ता गृहप्रवेशस्य त्रैविध्यदर्शनम्",
+      "२६. कलशचक्रवर्णनम्",
+      "२७. गृहप्रवेशे लग्नशृद्धिदर्शन वामरविविचारश्च",
+      "२८. यात्राया: शुभसमयवर्णनम्",
+      "२९. पूर्वादिदिक्ष वारनक्षत्रतिथिशूलानां निर्दर्शनम्",
+      "३०. दिर्द्वारिनक्षत्राणि परिघदण्डश्च",
+      "३१. सर्वदिग्गमननक्षत्राणि",
+      "३२. यात्रायां लग्नवैशिष्ट्यम्",
+      "३३. यात्रायां कालभेदेन निन्यनक्षत्राणि अभिजिन्मान तद्वैशिष्ट्यञ्च",
+      "३४. अयनपरत्वेन वारपरत्वेन च यात्रायां शुभत्वदर्शनम्",
+      "३५. अडलविडलयोगाधारे यात्रायां शुभत्ववर्णनम्",
+      "३६. दिगवार-शूलानां दोहदज्ञानम्",
+      "३७. यात्रालग्ने त्याज्यविषया दिगीशज्ञानोपायश्च ३ठ. दिगीशे ललाटगे यात्रानिषेधपरिवर्णन ललाटगतग्रहलक्षणञ्च",
+      "३९. यात्राहानिकरयोगवर्णनम्",
+      "४०. ग्रहाणां जन्मनक्षत्राणि तत्प्रयोजनञ्च",
+      "४१. यात्रालग्ने शुभयोग:",
+      "४२. यात्रालग्ने शुभाशुभग्रहा:",
+      "४३. सम्मुखबुधशुक्रापवाद:",
+      "४४ सम्मुखशुक्रस्य परिहारान्तरवर्णनम्",
+      "४५. यात्रानियमा:",
+      "४६. यात्रायां त्याज्यविषयवर्णनम्",
+      "४७. यात्राया शुभाशुभशक्नानि",
+      "४८. कार्यवशाद् विपरीतशकनानां शुभत्वदर्शनम्",
+      "४९. अपशकने दृष्टे इतिकर्तव्यतावर्णनम्",
+      "५०. राजाभिषेकसुरस्थापनमुहरतौ",
+      "५१. वस्त्रधारणवस्त्रप्रक्षालनमुहतौ दग्धादिवस्त्रपरीक्षा च",
+      "५२. पुरुषाणामाभूषणधारणमूहर्त: क्रयविक्रयमुहर्तश्च",
+      "५३. धनिष्ठादिपञ्चकवर्ज्यविषया:",
+      "५४. सेवासंन्यासमुहर्तौो",
+      "५५. कृषिकर्मीण शुभमुहुर्त:",
+      "५६. कृषिकर्मण लाङ्गलचक्र बीजवपन फणिचक्रञ्च",
+      "५७. मेथिस्थापन-नवान्नभक्षण-नृत्य-संगीतमुहर्ता:",
+      "५८. पशुकर्मीण शुभमुहुर्त:",
+      "५९. आश्वीक्रियाया-शुभमुहुर्त:",
+      "१०. सापवादमभ्यङ्गै निषिद्धसमयवर्णनम्",
+      "६१. आमलकस्ताने निषिद्वसमयकथनम् ६१२. प्रसृतिस्नान शुभमुहुर्तश्च",
+      "६३. वैद्यकर्मण शुभसमयवर्णनम्",
+      "६४. रोगोत्पन्ननक्षत्राधारेण रोगावधिज्ञानम्",
+      "६५. रोगमुक्तस्य स्नानमूहर्त:",
+      "६६. द्रव्यप्रयोगमुहर्तः",
+      "१७. नष्टद्रव्यप्राप्ति-द्रव्यनिक्षेप-मन्त्रग्रहण-तरुरोपणमूहुर्ता:",
+      "६८. जलाशयारम्भ-राजदर्शन-शान्तिक-पौष्टिककर्मणां श्भमहर्ता:",
+      "६९, दिव्यकर्मण शुभसमय:",
+      "७०. गुरुशुक्रास्तापवादस्थलानि",
+      "७१. तीर्थयात्रानिबिधसमय:",
+      "७२. वर्षाधिकलम्बितप्रेतकर्मण प्रशस्यकाला:",
+      "७३. अनध्यायदिनानि",
+      "७४. अनध्यायनिर्णयस्तत्राध्येयानध्येयविषयवर्णनम्",
+      "७५. नैमितिकानध्याया:",
+      "७६. प्रदोषानध्याया:",
+      "७७. पल्लीसरटयो-पतनारोहणफलानि",
+      "७८. जन्मराशेरग्रहाणा शुभाशुभत्ववर्णनं ताराबलज्ञानञ्च",
+      "७९. ग्रहवेधज्ञानप्रकार:",
+      "८5०. सङ्घक्रान्ते:शुभाशुभत्ववर्णन तत्पुण्यकालनिर्धारणञ्च",
+      "८१. अधिमासक्षयमासयोर्लक्षणे",
+      "८२. क्षयमासे जातस्य मृतस्य च तिथिनिर्णयप्रकार:",
+      "८३. महर्तमार्तण्डग्रन्थकर्तुनारायणदैवज्ञस्य परिचय:"
+     ]
+    },
+    {
+     "title": "४. मुहुर्तमार्तण्डग्रन्थाध्ययनफल तद्ग्रन्थसंख्या च",
+     "paras": [
+      "८५. मृहर्तमार्तण्डग्रन्यरचनाकालस्तदग्रन्थाशीर्वादश्च ८६९. मुहतमार्तण्डग्रन्यस्थविषयाणामङ्गीकरणे कारणसंदर्शनञ्च",
+      "(ग) प्रकरणे",
+      "१. वास्तुपुरुषस्यैतिह्यस्वरूपकथनम्",
+      "२. गृहनिर्माणकारणदर्शन तत्फलदर्शनञ्च",
+      "३. वापीकृपभवनादीना जीर्णोद्वारफलम्",
+      "४. परगृहनिवासफलवर्णनम्",
+      "५. गृहारम्भविधि:",
+      "६. ग्रामनिवासाय नराकारचक्रेण फलवर्णनम्",
+      "७. ग्रामनिवासार्थ शुभाशुभज्ञानाय शिवावलिप्रकार:",
+      "ठ. सप्रयोजन नामाक्षरवशेन गरुडादिवर्गज्ञानम्",
+      "९. काकिणीविचार:",
+      "१०. राशिवशेन ग्रामवासविचार:",
+      "११. अष्टोत्तरीयदिग्दशाज्ञानं तत्फलविवेचनञ्च",
+      "१२. वशिष्ठनारदादिमतेन वर्णपरत्वेन भमिलक्षणानि",
+      "१३. मतान्तरसहित भूमेरष्टदिक्लवत्वकलकथनम्",
+      "१४. वराहमतैन प्रशस्तभूमिलक्षणम्",
+      "१५. भूमिदोषवर्णनम्",
+      "१६. गजपृष्ठ-कूर्मपृष्ठ-दैत्यपृष्ठ-नागपृष्ठभूमीनां लक्षणफलानि",
+      "१७. आयतचतुरसवृत्तायाकारयुक्तभूमिनिवासफलम्",
+      "१८. वासयोग्या भूमि:",
+      "१९. जागृतादिभूमीनां लक्षणफलानि",
+      "२०. तडागादिखननमुहर्त:",
+      "२१. जीवितादिभूमिलक्षण तत्फलवर्णनम्",
+      "२२. प्रश्नाज्जीवितादिभमिज्ञानम्",
+      "२३. भुखननाच्छल्यनिष्कासनप्रकार:",
+      "२४. रामदैवज्ञमतेन भूखननप्रकार:",
+      "२५. विश्वकर्मप्रकाशवास्तुरत्नमृहतंमार्तण्डग्रन्याधारेण भूमिसंशोधनप्रकार:",
+      "२६. खातमध्ये पाषाणादिप्राप्तिफलम्",
+      "२७. भूमिपूजनविधि:",
+      "२८. भित्तिनिमाणप्रकार:",
+      "२९. गृहनिर्माणार्थ विजयादीष्टिकाना लक्षणफलवर्णनम्",
+      "३०. इष्टकाचक्रवर्णनम्",
+      "३१. इष्टकोपरि वहिनदीपनचक्रज्ञानम्",
+      "३२. शिलान्यासविधि:",
+      "२३. शाङ्ग्रानुसारेण स्तम्भस्थापनप्रकार:",
+      "२४. स्तम्भस्थापनै कश्यपमतम्",
+      "३५. स्तम्भोच्छायविधि:",
+      "२६. नृतनगृहे ग्राह्याग्राह्यकाष्ठानि",
+      "३७. काष्ठचयने नारद-वराहमतवर्णनम् ३ेठ. गृहनिमाणि वृक्षच्छेदनम्हर्त:",
+      "३९. वृुक्षच्छेदने भूतादीना प्रार्थना",
+      "४०. खाते निक्षेपवस्तृुनि",
+      "४१. वास्तुकृत्यवर्णनम्",
+      "४२. वराहमते स्तम्भनामानि",
+      "४३. वराहमतेन गृहोच्चतापरिमिति:",
+      "४४. पूर्वादिदिक्ष गृहस्योच्चनीचत्वफलम्",
+      "४५. मुख्यगृहात् कार्यवशेन निर्मेयगुहाणां दिग्व्यवस्था",
+      "४६. भूमिशोधनाय सूत्रव्यवस्थाकथनम्",
+      "४७. महाज्योतिनिबन्धवास्तुराजवल्लभोक्त दिशा शल्यनिष्कासनप्रकार:",
+      "४८. अहिबलचक्रनिर्माणविधिस्तदाधारेण शुभाशुभफलकथनञ्च",
+      "४९. दिकसाधनप्रकार:",
+      "५०. गृहस्थलसाधनप्रकार:",
+      "५१. मंगनाथ-ह्यालुगि-सृुधाकरमतेन गृहस्य पिण्डानयनप्रकार:",
+      "५२. गृहस्य आय-वारांश-द्रव्यादिसाधनप्रकार:",
+      "५३. आयसाधन तत्फलवर्णनञ्च",
+      "५४. आयानां स्वरूपाणि",
+      "५५. जातिराशिवशेन आयविचार:",
+      "५९. वारवशेन आयानां शुभाशुभत्वम्",
+      "५७. वशिष्ठच्यवनमताभ्यामायविचार:",
+      "५८. मेलापकादौ नामराशे:प्राधान्यदर्शनम्",
+      "५९. गृहमेलनादौ राशिनिर्धारणप्रकार:",
+      "६०. गृहनक्षत्रविचार:",
+      "६१. योनि-ग्रहमैत्री-नाडीविचार",
+      "६२. गृहारम्भे गृहमेलनादिविचार:",
+      "६३. गृहारम्भे एकनाडीप्राशस्त्यम्",
+      "१४. कीद्शेष् गृहेष् आयादिक नैव विचार्यम् ?इत्यस्य वर्णनम्",
+      "६५. तृणादिगेहेष् शिलान्यासनिषेधवर्णनम्",
+      "६५. ग्रहाणामंशेशसाधनम्",
+      "६६. पिण्डाद् द्रव्यर्ण-नक्षत्र-तारा-तिथियोगाय्:साधन तत्फलविवेचनञ्च",
+      "१७. गृहविनाशकारणविचार:",
+      "६८. गृहपिण्डानुसारेण मण्डलज्ञानम्",
+      "६९. शालाधुवाङ्गनयनप्रकार:गृहबोडशनामानि च",
+      "७०. वास्तुनिवेशनप्रकार:",
+      "७१. गृहनिर्माणे कालशृद्धिविचार:",
+      "७२. गृहनिमाणि मासशृद्धि:",
+      "७३. गृहनिमणि ग्राह्यमासा:",
+      "७४, देवालयादिनिमाणि राहमुखविचार:",
+      "७५. जीर्णगृहनिमाणि मासादिविचार:",
+      "७६. गृहारम्भे तिथिवारनक्षत्रयोगलग्नशुद्धिविचार:",
+      "घ) प्रकरणे",
+      "१. गृहारम्भकालिकग्रहस्थितिवशेन गृहेशस्य शुभाशुभत्ववर्णनम्",
+      "२. गृहप्रवेश गृहनिमाणि च सप्तसकारमहत्ववर्णनम्",
+      "३. गृहायुष्यविचार:",
+      "४.गृहारम्भकालिकग्रहस्थित्याधारेण चिरलक्ष्मीयुक्त-श्रीहीन-वर्षान्तरालपरहस्तगत-सुखपुत्रद- रक्षोभूतादियुक्त-धनधान्यदगृहाणां लक्षणानि",
+      "५. गृहपिण्डप्राप्तनक्षत्र-चन्द्रनक्षत्रयोराधारेण गृहस्य शुभाशुभत्ववर्णनम्",
+      "६. सप्तशलाकाचक्रतो गृहस्य शुभाशुभत्वकथनम्",
+      "७. गृहारम्भे वज्जाद्चा अष्टौ निषिद्योगा:",
+      "ठ. सप्रयोजन वृषवास्तुचक्रवर्णनम् ९ वास्तुपुरुषस्य स्थितिज्ञानं तत्फलवर्णनञ्च",
+      "१०. लल्लमतेन शङ्कन्यासप्रकार:",
+      "११. सफल कूर्मचक्रवर्णनम्",
+      "१२. शङ्गलक्षणनिर्देश:",
+      "१३. मण्डलेशानयनविचारस्तत्फलविमर्शश्च",
+      "१४. अजिरानयनप्रकारस्तत्फलविमर्शश्च",
+      "१५. द्वारनिर्णय:",
+      "१६. सापवार्द द्वारवेधघफलम्",
+      "१७. द्वारस्थापनप्रकार:",
+      "१८. चतुर्दिक्ष स्थिताना द्वाव्रिशदद्वाराणा पृथक् पृथक् फलानि",
+      "१९. द्वारनिर्णयाय द्वारचक्रवर्णनम्",
+      "२०. द्वारस्थापने शुभफलप्रदायकानां तिथिवारनक्षत्रयोगलग्नानां वर्णनम्",
+      "२१. नुपादिब्राहमणान्तानां पञ्चपञ्चगृहाणां प्रमाणानि",
+      "२२. गृहप्रवेशस्य त्रैविध्यषदर्शनम्",
+      "२३. गृहप्रवेशे सामान्यसमयनिर्देश:",
+      "२४. गृहप्रवेश तिथिवारनक्षत्रलग्नाना शृद्धिविचार:",
+      "२५. गृहप्रवेशकालिकलग्नवशेन ग्रहस्थित्या च गृहस्वामिन:शुभाशुभत्ववर्णनम्",
+      "२६. वामरविलक्षण गृहप्रवेशे तदवैशिष्ट्यवर्णनम्",
+      "२७. सप्रयोजन कलशचनक्रवर्णनम्",
+      "२८. गृहप्रवेशे निषेधविषया:",
+      "२९. गृहप्रवेशे गृहपतिकर्तव्यम्",
+      "३०. जीर्णगृहप्रवेशमुहर्त:",
+      "३२. यात्रानिवृत्तस्य गृहप्रवेशम्हर्त:",
+      "३३. वास्तुप्रदीपानुसारेण गृहप्रवेशविचार:",
+      "३४. पशुगृहनिमाणि चरणिविचार:",
+      "३५. अश्वशालानिर्माणविधि:",
+      "३६. अश्वबन्धनस्थानविचार:",
+      "२७. उच्छितिवशेन अश्वानां साधु-श्रीवत्सादिसंज्ञाकरणम् ३ेठ. गजगृहनिर्माणप्रकार:",
+      "३९. उच्छितिवशेन गजानां सङ्घीर्ण-मन्द-मुग-भद्रसंज्ञाकरणम्",
+      "४०. आलेख्यकर्मीण निषिद्वा-पशुपक्षिण:",
+      "४१. गृहसमीपे मन्दिरमीपे च शुभाशुभफलषरदायकाना वृक्षाणा नामानि",
+      "४२. वराहोक्तशुभाशुभफलदवृक्षाणा नामानि",
+      "४३. वाटिका-कूप-तडागनिर्माणमाहात्म्यवर्णनम्",
+      "४४. दिग्भेदेन वृक्षाणा शुभाशुभत्ववर्णनम्",
+      "४५. वृक्षरोपणात् स्वर्गप्राप्तिकथनम्",
+      "४६. दिगिविभागेन वृक्षारोपणप्रकारनिदर्शनम्",
+      "४७. गृहारामनिर्माणप्रकार:",
+      "४८. वृक्षरोपणकूपनिमाणियो:फलम्",
+      "४९. राजवाटिकानिर्माणविधि:",
+      "५०. राजोचितजलयन्त्रनिर्माणप्रकार:",
+      "५१. जलयन्त्रसमीपे रोपणीया: पुष्पवृक्षा:",
+      "५२. क्रत्वनुरूपविहाराय मण्डपनिर्माणविधि:",
+      "५३. वृक्षरोपणमूहुर्त:",
+      "५४. वृक्षरोपणे बृहस्पतिमतवर्णनम्",
+      "५५. शक्तियामलोक्तवृक्षचक्रम्",
+      "५६. प्रकारान्तरेण वृक्षरोपणफलनिदर्शनम्",
+      "ङ) प्रकरणे",
+      "१. जलाशयमाहात्म्यवर्णनम्.",
+      "२. वराहवर्णित दकार्गलवैशिष्ट्यम्",
+      "३. पूर्वादिदिशां स्वामिन:शिरानामानि च",
+      "४. स्थानविशेषेण शिराचिहननिर्देशनप्रकारा:",
+      "५. मरुदेशे शिराज्ञानोपाया:",
+      "६. जाङ्गलदेशे शिराज्ञानविधि:",
+      "७. अनूपदेशे शिराज्ञानोपाया:",
+      "ठ. दिग्विभागेन कूपस्य शुभाशुभत्वम्",
+      "९. मन्क्तप्रकारेण दकार्गलनिरूपणम्",
+      "१०. भूमीनां वर्णमृत्तिकादिवशेन जलस्थितिनिर्देश:",
+      "११. रामदैवज्ञमतेन कूपदिग्विभागेन मृुख्यगृहस्य शुभाशुभत्वविवेचनम्",
+      "१२. कृपचक्र तत्फलवर्णनञ्च",
+      "१३. कृपारम्भमुहर्त:",
+      "१४. तडागचक्र तत्फलविवेचनञ्च",
+      "१५. तडागारम्भमुहर्त:",
+      "१६. वाप्याराममूहर्त:",
+      "१७. निर्वारचक्र तत्फलनिदर्शनञ्च",
+      "१८. सामान्यतो वापीकूपतडागारम्भे शुभमुहर्तः",
+      "१९. वृक्षारोपणप्रयोजनम्",
+      "२०. वृक्षारोपणाय भूम्या मृदृत्वकरण तत्प्राशस्त्यवर्णनञ्च",
+      "२१. प्रथमरोपणीयवृक्षा:",
+      "२२. वृक्षरोपणे काण्डरोप्यमूलरोप्यविधि:",
+      "२३. कालानुसारिवृक्षरोपणनियमा:",
+      "२४. वृक्षाणामुत्खातप्रतिरोपणविधि:",
+      "२५. वृक्षारोपणविधि:",
+      "२६. रोपितवृक्षाणा सेचनविधि:",
+      "२७. अनूपदेशजवृक्षसेचनप्रकाराः",
+      "२८. वृक्षरोपणे मध्यान्तरविचार:",
+      "२९. वृक्षाणा रोगविचार:",
+      "३०. रोपितवृक्षाणा रोगोत्पत्तौ चिकित्साविधि:",
+      "३१. फलनाशचिकित्सावर्णनम्",
+      "३२. बीजवपनविधानम्",
+      "२३. तिन्तिडी-कपित्थ-श्लेष्मान्तकबीजरोपणविधानम्",
+      "३४. सामान्यवृक्षरोपणप्रकार:",
+      "३५. वृक्षरोपणनक्षत्राणि",
+      "३६. देवमन्दिरनिर्माणप्रयोजनम्",
+      "३७. देवतानुरागस्थलानि ३ेठ. मन्दिरोचितभूमिनिर्देश:",
+      "३९. देवालयोक्तवास्तुपुरुषलक्षण द्वारविभागश्च",
+      "४०. देपालयनिरमाणविधि:",
+      "४१. मेरुमन्दरादिविशतिषासादनामानि तैषां लक्षणानि च",
+      "४२. मयविश्वकर्मणोमतेन भूमिमानवर्णनम्",
+      "४३. प्लवत्वाधारेण भूमे:फलवर्णनम्",
+      "४४. जलाशयारामदेवप्रतिष्ठामुहर्त:",
+      "४५. मासानुसारेण प्रतिष्ठाफलकथनम्",
+      "४६. उग्रप्रकृतिवता देवानां स्थापनाप्रकार:",
+      "४७. देवविशेषस्थापने प्रशस्यमासा:",
+      "४८. देवस्थापनायां पक्षविचार:",
+      "४९ वसिष्ठबृहस्पतिमताभ्यां देवस्थापने वारनक्षत्रफलानि",
+      "५०. देवताना स्थापने वर्णपरत्वेन शुभनक्षत्राणि शुभराशयश्च",
+      "५१. देवप्रतिष्ठाया शुभसमयविचार:",
+      "५२. वसिष्ठमतेन प्रतिष्ठामृहर्तविचार:",
+      "५३. शुभकर्मण त्याज्यानि वैनाशिकनक्षत्राणि",
+      "५४. देवप्रतिष्ठायां वसिष्ठनारदमतेन लग्नशृद्धि:",
+      "५५. वसिष्ठमतेन देवप्रतिष्ठायां दृष्टलग्नपरिहार:",
+      "५६. देवप्रतिष्ठाया दोषा:",
+      "५७. देवप्रतिष्ठायां देवमुखोपवेशने दिङ्नियमाश्च"
+     ]
+    },
+    {
+     "title": "५. शिक्षणविधि: शैक्षणकसामग्री च",
+     "paras": [
+      "पाठ्यांशस्यास्य शिक्षण यथावश्यक व्याख्यानप्रश्नोत्तरविश्लेषणतुलनात्मकागमन- निगमनाब्या: शिक्षणविधय: प्रयोक्तृ शक्यन्ते । शिक्षकैस्तदितरा: प्राक्कल्पनादय: छात्रकेन्द्रिता विधयो१पि विषयक्षेत्रगताध्ययनसहजीकरणायाबलम्बनीया: । समृुचिताना प्रतिपायविषयाणामवबोधने श्रव्यदुश्यसामग्रीणां प्रयोगो विधेय: ।",
+      "विशेषावस्थायामन्तर्जालादिमाध्यमेन द्रशिक्षणमपि सम्बद्धशिक्षकेण विभागेन विद्यापीठेन वा कर्तव्यम् । मूलतो मुहुर्तविषयकशिक्षणक्रमे नेपाले प्रकाशितानां पञ्चाङ्गपत्राणा प्रयोगस्तथा वास्तुविषवयकशिक्षणक्रमे तद्विषयसम्बद्धाना चित्रपटादीनां प्रदर्शन कर्तव्यम् । भूमे:",
+      "शुभाशुभत्वपरिज्ञान गृहनिमाणि च दिशानिर्देशिकायन्त्रस्य ((,0111]195) प्रयोगो विधेय: ।"
+     ]
+    },
+    {
+     "title": "६.मूल्याङ्नविधि",
+     "paras": [
+      "मूल्याङ्गने निर्माणात्मक निर्णयात्मकञ्चेति प्रक्रिया्वयमवलम्ब्यते ।",
+      "(क) निर्माणात्मकमूल्याङ्नम् कक्षाकार्य-गृहकार्य-कक्षासहभागिता-प्रकरणपरीक्षा-पाक्षिकपरी क्षा-मासिकपरीक्षामाध्यमेन शिक्षार्थिना योग्यताभिवृद्धये प्रयासो विधीयते । एवमेव शिक्षणक्रमे शिक्षणदुर्बलशिक्षार्थिना स्तरोन्नत्यै शिक्षणकार्यस्य सहजीकरणाय चोपयुक्तवातावरणस्य निर्माण क्रियतै । तत्क्रमे स्तरानुगतयोग्यताभिवृद्धये वैयक्तिक-सामूहिकविमर्शन-मौखिकपरीक्षा-लिखितपरीक्षा- विशेषयोग्यताप्रदर्शन-प्रश्नोत्तरण-कक्षाकार्यपरीक्षणप्रभृतिकायैनिर्माणात्मक मूल्याङ्गन विधीयते । माध्यमेनानेन शिक्षार्थिना योग्यतावृद्धिभवेत् । निर्माणात्मकमूल्याङ्गनमेवान्तरिक मूल्याङ्गनमस्य कृतै प्रतिशर्त पञ्चविंशत्यङ्गा निर्धारिताःसन्ति । आन्तरिकमूल्याङ्गन विद्यायीठस्य विभागेन सम्बद्शिक्षकसम्मतो विधेयम् । शिक्षणक्रमे औपचारिकरूपेणानौपचारिकरूपेण च शिक्षणोपलब्धि: परिमापणीया । शिक्षणसहजीकरणक्रमे शिक्षार्थभिरधिगताना ज्ञानानामाधारेणान्तरिकमूल्याङ्नग कर्तव्यम् । तस्य कृतैषधोनि्दिष्टतालिकानुसारेणाङ्गसंयोजन विधेयम् ।",
+      "क्षेत्रम् अङ्गभार:",
+      "क्र.सं ]",
+      "(ख) निर्णयात्मक मूल्याङ्नम् पाठ्यक्रमानुरूपं ज्ञान विद्यार्थिभि:षराप्त नवेति स्पष्टीकरणार्थमावधिकरूपेण मूल्याङ्कन विधाय छात्राणां योग्यतानिर्धारण क्रियतै । कक्षोन्ततये शैक्षिकसत्रस्यान्ते निर्णयात्मकमूल्याङ्गनमन्तिमपरीक्षाया माध्यमेन कर्तव्यम् । निर्णयात्मकमूल्याङ्गनमेव वाह्यमूल्याङ्गनम् । प्रश्नपत्रै वाह्यपरीक्षाया-पूर्णाङ्ग/शतमेव भवति । परन्तु नियमितच्छात्राणां कृतै परीक्षाफलप्रकाशनात्पूर्व सम्बद्धविद्यापीठेन प्रेषितानामङ्गनामाधारेण ने.सं.वि.परीक्षानियन्त्रणकार्यालयेनानुपातपद्धत्या संयोजन विधास्यत । बाह्यपरीक्षायां मूल्याङ्गनायाङ्गवतरणेन ससहैवाधोनिर्दिष्टा:प्रश्नप्रकारा निर्धारिता-सन्ति । सामान्यतया बाह्यपरीक्षा लेखात्मिकैव भवति ।",
+      "वार्षिकपरीक्षाषश्नपत्रनिमाणसरणी",
+      "§प्रकरणानि प्रश्नप्रकारा: प्रश्नसंख्या: अङ्ग:",
+      "घरष्टव्या: समाधेया:",
+      "क विवेचनात्मका: २५/८१२-२४ घ ङ"
+     ]
+    },
+    {
+     "title": "७. पाठ्यग्रन्थसूची",
+     "paras": [
+      "क. स्रोतग्रन्थौ ( 0 ०3 मृहतमार्तण्डः -नारायणदेवज्ञविरचित:",
+      "बृहदवास्तुमाला -श्रीरामनिहोरद्विवेदिसंगृहिता",
+      "(ख) सहायकमग्रन्था:",
+      "मुहूर्त चन्तामणि: -रामदैवज्ञकृत:",
+      "मृहर्ततणपतिः -गणपतिकृत:",
+      "गृहरत्नविभूषणम्-मातृकाप्रसादपाण्डेयविरचितम् बृहत्संहिता -वराहमिहिराचार्यप्रणीता गृहवास्तुषदीपः -अज्ञातकर्तृक:"
+     ]
+    }
+   ]
+  }
+ ]
+}
