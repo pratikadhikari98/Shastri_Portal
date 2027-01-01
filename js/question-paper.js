@@ -271,7 +271,7 @@ const qpDigits = year => `<span class="qp-digits" aria-hidden="true">${[...qpNp(
 function qpYearPicker(papers, id, years, year) {
   const box = document.getElementById('qpYearBox');
   if (!box) return;
-  box.innerHTML = `<button type="button" class="qp-yr-btn" aria-label="साल ${qpNp(year)} — साल छान्नुहोस्" aria-expanded="false">${qpDigits(year)}</button>
+  box.innerHTML = `<button type="button" class="qp-yr-btn" aria-label="साल ${qpNp(year)} — साल छान्नुहोस्" aria-expanded="false">${qpDigits(year)}<b>${qpNp(year)}</b></button>
     <div class="qp-yr-list" hidden>${years.map(y =>
       `<button type="button" class="${y === year ? 'active' : ''}" data-year="${y}"><span>${qpNp(y)}</span><span>${y === year ? '✓' : ''}</span></button>`).join('')}</div>`;
   box.hidden = false;
