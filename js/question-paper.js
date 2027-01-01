@@ -1,4 +1,4 @@
-// ── प्रश्नपत्रसंग्रह: विषय र साल एउटै मेन्यूबाट छानेर प्रश्नपत्र हेर्ने ──
+// ── प्रश्नपत्रसंग्रह: किताबको प्रश्नपत्र हेर्ने, साल छान्ने ──
 // नयाँ साल थप्न: data/papers/<साल>/<विषय-id>.html राख्ने र data/papers/index.json मा सूचीकृत गर्ने।
 let qpIndexCache = null;
 let qpYear = null;     // प्रयोगकर्ताले रोजेको साल
@@ -17,6 +17,8 @@ function qpClear() {
   qpSeq++;
   const host = document.getElementById('sylQP');
   if (host) host.style.display = 'none';
+  const yb = document.getElementById('qpYearBox');
+  if (yb) { yb.hidden = true; yb.innerHTML = ''; }
 }
 
 /* papers = [{id, title, codeBadge}] — सबैमा कम्तीमा एउटा सालको प्रश्नपत्र छ */
@@ -37,30 +39,27 @@ async function qpRender(papers, paperId) {
   if (seq !== qpSeq) return;
   host.dataset.paper = paper.id;
   root.innerHTML = `<link rel="stylesheet" href="./css/question-paper.css">
-    <div class="qp-bar">
-      <span class="qp-pick-t">${sylRich(paper.title)}<small>साल ${qpNp(year)}</small></span>
-      <button type="button" class="qp-pick" aria-label="विषय र साल छान्नुहोस्" aria-expanded="false">⋮</button>
-      <div class="qp-panel">
-        <div class="qp-h">साल</div>
-        <div class="qp-years">${years.map(y =>
-          `<button type="button" class="qp-year ${y === year ? 'active' : ''}" data-year="${y}">${qpNp(y)}</button>`).join('')}</div>
-        <div class="qp-h">विषय</div>
-        <div class="qp-subs">${papers.map(p =>
-          `<button type="button" class="qp-sub ${p.id === paper.id ? 'active' : ''}" data-id="${sylEsc(p.id)}">
-             <span>${sylRich(p.title)}<small>${sylEsc(p.codeBadge)}</small></span><span class="qp-tick">${p.id === paper.id ? '✓' : ''}</span></button>`).join('')}</div>
-      </div>
-    </div>
     <div class="paper" lang="ne">${html || '<div class="qp-msg">प्रश्नपत्र खुल्न सकेन। इन्टरनेट जाँच्नुहोस्।</div>'}</div>`;
   host.style.display = '';
-  const bar = root.querySelector('.qp-bar');
-  bar.onclick = e => {
-    const sub = e.target.closest('.qp-sub'), yr = e.target.closest('.qp-year');
-    if (sub || yr) {
-      if (yr) qpYear = yr.dataset.year;
-      document.getElementById('sylPage').scrollTop = 0;
-      qpRender(papers, sub ? sub.dataset.id : paper.id);
-      return;
-    }
-    if (e.target.closest('.qp-pick')) bar.querySelector('.qp-pick').setAttribute('aria-expanded', bar.classList.toggle('open'));
+  document.getElementById('sylTitle').innerHTML = sylRich(paper.title);
+  qpYearPicker(papers, paper.id, years, year);
+}
+
+const QP_CAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>';
+
+/* विषयको नामको छेउमा साल छान्ने बटन */
+function qpYearPicker(papers, id, years, year) {
+  const box = document.getElementById('qpYearBox');
+  if (!box) return;
+  box.innerHTML = `<button type="button" class="qp-yr-btn" aria-label="साल छान्नुहोस्" aria-expanded="false">${QP_CAL}<span>${qpNp(year)}</span></button>
+    <div class="qp-yr-list" hidden>${years.map(y =>
+      `<button type="button" class="${y === year ? 'active' : ''}" data-year="${y}"><span>${qpNp(y)}</span><span>${y === year ? '✓' : ''}</span></button>`).join('')}</div>`;
+  box.hidden = false;
+  const btn = box.querySelector('.qp-yr-btn'), list = box.querySelector('.qp-yr-list');
+  box.onclick = e => {
+    const yr = e.target.closest('[data-year]');
+    if (yr) { qpYear = yr.dataset.year; qpRender(papers, id); return; }
+    list.hidden = !list.hidden;
+    btn.setAttribute('aria-expanded', !list.hidden);
   };
 }
