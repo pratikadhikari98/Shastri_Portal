@@ -3121,7 +3121,7 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .syl-headrow .syl-head { flex: 1; min-width: 0; }
 #qpYearBox { position: relative; flex-shrink: 0; margin-right: 10px; }
 #qpYearBox[hidden], .qp-yr-list[hidden] { display: none; }
-.qp-yr-btn { display: flex; align-items: center; gap: 7px; color: var(--text-1); padding: 4px; border: 0; background: transparent; font: inherit; font-size: 15px; cursor: pointer; }
+.qp-yr-btn { display: flex; align-items: center; gap: 7px; color: var(--text-1); padding: 7px 11px; border: 1px solid rgba(101,124,196,.35); border-radius: 12px; background: var(--surface-b); box-shadow: 0 4px 10px rgba(64,64,64,.1); font: inherit; font-size: 15px; cursor: pointer; }
 .qp-digits { display: grid; grid-template-columns: repeat(2, 18px); grid-auto-rows: 20px; gap: 1px; }
 .qp-digits i { display: flex; align-items: center; justify-content: center; border: 1.5px solid #657cc4; border-radius: 5px; font-style: normal; font-size: 13px; font-weight: 700; line-height: 1; color: var(--text-1); animation: qpBounce .55s ease-out both; }
 @keyframes qpBounce { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-2px); } 75% { transform: translateY(.5px); } }
