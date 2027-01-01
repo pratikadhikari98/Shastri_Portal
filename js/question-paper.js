@@ -265,7 +265,7 @@ async function qpEdit(papers, id, year) {
 }
 
 /* सालका चार अंक २×२ खानामा */
-const qpDigits = year => `<span class="qp-digits" aria-hidden="true">${[...qpNp(year)].map(d => `<i>${d}</i>`).join('')}</span>`;
+const qpDigits = year => `<span class="qp-digits" aria-hidden="true">${[...qpNp(year)].map((d, n) => `<i style="animation-delay:${n * 0.08}s">${d}</i>`).join('')}</span>`;
 
 /* विषयको नामको छेउमा साल छान्ने बटन */
 function qpYearPicker(papers, id, years, year) {
