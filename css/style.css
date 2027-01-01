@@ -3154,3 +3154,18 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .lp-nav { max-width: 760px; margin: 0 auto; padding: 0 12px calc(24px + env(safe-area-inset-bottom, 0px)); }
 .book-ch-panel.lp-panel { padding: 0; border: 0; background: none; box-shadow: none; max-height: none; overflow: visible; }
 .lp-panel .syl-menu { margin: 8px 0 0; }
+
+/* ── लोगोका तीन लाइन: खुल्दा र छुँदा पालैपालो खुम्चिने/तन्किने ── */
+.logo-line { transform-box: fill-box; transform-origin: center; }
+.logo-ico.ln-play .logo-line-1 { animation: logoLn1 .3s ease-in-out; }
+.logo-ico.ln-play .logo-line-2 { animation: logoLn2 .3s ease-in-out .1s; }
+.logo-ico.ln-play .logo-line-3 { animation: logoLn3 .3s ease-in-out .2s; }
+@keyframes logoLn1 { 50% { transform: scaleX(.8); } }
+@keyframes logoLn2 { 50% { transform: scaleX(1.2); } }
+@keyframes logoLn3 { 50% { transform: scaleX(.9); } }
+/* कमजोर फोनको lite मोडमा पनि यी साना तीन लाइन चल्ने (Reduce motion भए होइन) */
+@media (prefers-reduced-motion: no-preference) {
+  html.lite .logo-ico.ln-play .logo-line { animation-duration: .3s !important; }
+  html.lite .logo-ico.ln-play .logo-line-2 { animation-delay: .1s !important; }
+  html.lite .logo-ico.ln-play .logo-line-3 { animation-delay: .2s !important; }
+}

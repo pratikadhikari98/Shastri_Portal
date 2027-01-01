@@ -68,7 +68,8 @@ const APP_BUILD_DATE  = '2026-10-27'; // YYYY-MM-DD — कोड जहिल�
    BOOT
    ════════════════════════════════════ */
 document.addEventListener('DOMContentLoaded', async () => {
-  initLogoAnimation();          // सबैभन्दा पहिले — ताकि पछिको भारी काम (data render, canvas) ले यसलाई jank नगरोस्
+  initLogoAnimation();
+  initLogoLines();          // सबैभन्दा पहिले — ताकि पछिको भारी काम (data render, canvas) ले यसलाई jank नगरोस्
   applyTheme(App.theme, false);
   applyFontSize(App.fontSize, false);
   applyFont();
@@ -432,6 +433,20 @@ function initDotsMenu() {
    (एप पूर्ण close भई फेरि खोलेपछि मात्र फेरि देखिने,
     किनकि sessionStorage ट्याब/एप बन्द हुँदा आफै हराउँछ)
    ════════════════════════════════════ */
+function initLogoLines() {
+  const pill = document.getElementById('logoPill');
+  const ico  = document.getElementById('logoIco');
+  if (!pill || !ico) return;
+  const play = () => {
+    ico.classList.remove('ln-play');
+    void ico.offsetWidth;            // animation फेरि सुरुदेखि चलाउन
+    ico.classList.add('ln-play');
+  };
+  pill.addEventListener('pointerdown', play);
+  pill.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') play(); });
+  setTimeout(play, 600);             // खुल्दा — आइकन देखिइसकेपछि
+}
+
 function initLogoAnimation() {
   const ico  = document.getElementById('logoIco');
   const text = document.getElementById('logoText');
