@@ -41,6 +41,10 @@ async function qpRender(papers, paperId) {
   host.dataset.paper = paper.id;
   root.innerHTML = `<link rel="stylesheet" href="./css/question-paper.css">
     <div class="paper" lang="ne">${html || '<div class="qp-msg">प्रश्नपत्र खुल्न सकेन। इन्टरनेट जाँच्नुहोस्।</div>'}</div>`;
+  // CSS लोड नभएसम्म पत्र लुकाउने — नत्र खुल्दा एक झलक बेढंगको अक्षर देखिन्छ
+  const css = root.querySelector('link'), sheet = root.querySelector('.paper');
+  sheet.style.visibility = 'hidden';
+  css.onload = css.onerror = () => { sheet.style.visibility = ''; };
   host.style.display = '';
   document.getElementById('sylTitle').innerHTML = sylRich(paper.title);
   qpYearPicker(papers, paper.id, years, year);
