@@ -57,7 +57,7 @@ async function qpRender(papers, paperId) {
   if (seq !== qpSeq) return;
   host.dataset.paper = paper.id;
   // नयाँ पत्र तयार भएपछि मात्र पुरानो साट्ने
-  body.innerHTML = `${App.isAdmin && html ? `<div class="qp-pen-row"><button type="button" class="qp-pen" aria-label="प्रश्नपत्र सम्पादन">${PEN_SVG}</button></div>` : ''}
+  body.innerHTML = `${App.isAdmin && html ? `<button type="button" class="qp-pen" aria-label="प्रश्नपत्र सम्पादन">${PEN_SVG}</button>` : ''}
     <div class="paper" lang="ne">${html || '<div class="qp-msg">प्रश्नपत्र खुल्न सकेन। इन्टरनेट जाँच्नुहोस्।</div>'}</div>`;
   const pen = body.querySelector('.qp-pen');
   if (pen) pen.onclick = () => qpEdit(papers, paper.id, year);

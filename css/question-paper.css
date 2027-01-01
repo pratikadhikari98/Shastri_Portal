@@ -337,9 +337,9 @@
   }
 
 /* सम्पादन */
-.qp-pen-row { display: flex; justify-content: flex-end; margin-bottom: 8px; }
-.qp-pen { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #d1d5db; border-radius: 12px; background: #fff; color: #374151; cursor: pointer; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); }
-.qp-pen svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.qp-body { position: relative; }
+.qp-pen { position: absolute; top: 20px; right: 20px; z-index: 2; display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid #d1d5db; border-radius: 10px; background: #fff; color: #374151; cursor: pointer; }
+.qp-pen svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .qp-tools { position: sticky; top: 0; z-index: 8; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 8px; margin-bottom: 8px; background: #fff; border: 1px solid #d1d5db; border-radius: 12px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14); font-size: 13px; }
 .qp-tools button { font: inherit; display: flex; flex-direction: column; align-items: center; min-width: 44px; padding: 4px 6px; border: 0; border-radius: 8px; background: none; color: #111; cursor: pointer; }
 .qp-tools button:active { background: #eef2ff; }
@@ -349,3 +349,6 @@
 .qp-tools .qp-save { padding: 8px 14px; background: #0b3f91; color: #fff; font-weight: 700; }
 .qp-tools button:disabled { opacity: 0.5; }
 .qp-editing { outline: 2px dashed #657cc4; outline-offset: -4px; -webkit-user-select: text; user-select: text; }
+@media (min-width: 821px) {
+  .qp-pen { top: 62px; right: 62px; }
+}
