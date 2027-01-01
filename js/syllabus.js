@@ -56,7 +56,7 @@ const SYL_MARKS = [['square', 'orange'], ['octagon', 'purple'], ['triangle', 'gr
   ['shield', 'brown'], ['bookmark', 'magenta'], ['bolt', 'amber']];
 const sylMark = i => { const [n, c] = SYL_MARKS[i % SYL_MARKS.length]; return sylIcon(n, c); };
 
-/* विषयको किताबमाथि देखिने कार्ड */
+/* विषयको किताबमाथि देखिने प्रश्नपत्रसंग्रह बटन */
 async function renderSyllabusBox(yearId, key) {
   const box = document.getElementById('yearSyllabus');
   if (!box) return;
@@ -64,10 +64,8 @@ async function renderSyllabusBox(yearId, key) {
   box.innerHTML = '';
   const papers = (await sylLoad(yearId))[key] || [];
   if (box.dataset.for !== yearId + ':' + key || !papers.length) return;
-  box.innerHTML = `<div class="syl-menu"><div class="syl-menu-h">पाठ्यक्रम</div>${papers.map((p, i) => {
-    return `<button class="syl-row" onclick="openSyllabus(${yearId},'${key}',${i})">${sylMark(i)}
-      <span class="syl-row-t">${sylEsc(p.title)}<small>${sylEsc(p.codeBadge)}</small></span>${sylIcon('chevron', 'end')}</button>`;
-  }).join('')}</div>
+  // पाठ्यक्रमको सूची अहिले लुकाइएको छ (डाटा data/syllabus/ मा सुरक्षित छ)
+  box.innerHTML = `
     <div class="syl-menu"><button class="syl-row" onclick="openQPList(${yearId},'${key}')">${sylIcon('file', 'purple')}
       <span class="syl-row-t">प्रश्नपत्रसंग्रह</span>${sylIcon('chevron', 'end')}</button></div>`;
 }
