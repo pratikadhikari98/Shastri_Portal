@@ -3127,3 +3127,25 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .qp-yr-list button { display: flex; justify-content: space-between; gap: 14px; width: 100%; padding: 10px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--text-1); font: inherit; cursor: pointer; }
 .qp-yr-list button.active { background: var(--bg); color: #657cc4; font-weight: 700; }
 #sylHero.qp-sticky { position: sticky; top: 0; z-index: 7; background: linear-gradient(var(--surface-b), var(--surface-b)), var(--bg); border-top-left-radius: 0; border-top-right-radius: 0; }
+
+/* ── पाठ-पेज (नयाँ डिजाइन) ── */
+.lp { position: fixed; inset: 0; z-index: 1000; overflow-y: auto; background: var(--bg); color: var(--text-1); }
+.lp button { font: inherit; color: var(--text-1); border: 0; cursor: pointer; background: var(--surface-b); border-radius: 10px; }
+.lp button:disabled { opacity: .35; cursor: default; }
+.lp button.on { background: #657cc4; color: #fff; }
+.lp-top { position: sticky; top: 0; z-index: 2; padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px; background: var(--bg); box-shadow: 0 8px 18px rgba(64,64,64,.12); }
+.lp-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.lp-back { display: inline-flex; padding: 7px; }
+.lp-back svg { width: 20px; height: 20px; }
+.lp-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-bottom: 8px; }
+.lp-chips button { flex: 0 0 auto; padding: 6px 14px; font-size: .85rem; }
+.lp-modes, .lp-nav { display: flex; gap: 8px; }
+.lp-modes button, .lp-nav button { flex: 1; padding: 8px; }
+.lp-body { max-width: 760px; margin: 14px auto; padding: 18px 16px; line-height: 1.8; background: var(--surface-b); border-radius: 14px; }
+.lp-body h1 { font-size: 1.3rem; line-height: 1.35; margin-bottom: 14px; }
+.lp-body h2 { font-size: 1.08rem; color: #657cc4; margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--divider); }
+.lp-body h3 { font-size: .98rem; margin: 16px 0 6px; }
+.lp-body p { margin-bottom: 10px; text-align: justify; hyphens: auto; }
+.lp-body .ex-opt { margin-left: 22px; }
+.lp-body .before-read-box, .lp-body .exercise-box, .lp-body .project-box { margin: 14px 0; padding: 12px 14px; background: var(--bg); border-radius: 12px; border-left: 4px solid #657cc4; }
+.lp-nav { max-width: 760px; margin: 0 auto; padding: 0 12px calc(24px + env(safe-area-inset-bottom, 0px)); }
