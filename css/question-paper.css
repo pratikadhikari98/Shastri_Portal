@@ -325,3 +325,13 @@
     padding-left: 8px;
   }
 }
+
+.excerpt-note {
+  background-color: #f9fafb;
+  border-left: 3px solid #9ca3af;
+  padding: 6px 12px;
+  color: #4b5563;
+  font-style: italic;
+  font-size: 13.5px;
+  margin: 2px 0;
+  }
