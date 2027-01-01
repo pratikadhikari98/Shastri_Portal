@@ -1,0 +1,334 @@
+/* प्रश्नपत्रको डिजाईन — shadow DOM भित्र मात्र लागू हुन्छ (एपको CSS सँग मिसिँदैन) */
+:host {
+  all: initial;
+  display: block;
+  margin-top: 22px;
+  font-family: 'Noto Serif Devanagari', 'Kokila', 'Mangal', 'Kohinoor Devanagari', serif;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* साल छान्ने पट्टी */
+.qp-bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px 8px 14px; margin-bottom: 8px; background: #fff; border: 1px solid #d1d5db; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14); font-size: 15px; font-weight: 700; }
+.menu-container { position: relative; }
+.dot-menu-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid #d1d5db; background: #fff; color: #111; font-size: 22px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.dropdown-menu { display: none; position: absolute; top: 44px; right: 0; min-width: 200px; max-height: 300px; overflow-y: auto; background: #fff; border: 1px solid #d1d5db; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16); }
+.dropdown-menu.open { display: block; }
+.menu-header { padding: 8px 14px; font-size: 12px; color: #6b7280; background: #f9fafb; border-bottom: 1px solid #e5e7eb; }
+.menu-item { width: 100%; display: flex; justify-content: space-between; padding: 10px 14px; border: 0; background: none; color: #111; font: inherit; font-size: 14px; font-weight: 400; cursor: pointer; text-align: left; }
+.menu-item.active { background: #eef2ff; font-weight: 700; }
+.qp-msg { padding: 18px; background: #fff; text-align: center; font-size: 14px; }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Continuous single-sheet paper (no gap between pages) */
+.paper {
+  width: 100%;
+  padding: 16mm 18mm 20mm;
+  background-color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+  font-size: 15px;
+}
+
+/* Title */
+.exam-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.exam-title h1 {
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.exam-title .year {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Metadata section */
+.meta-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+  font-size: 15.5px;
+}
+
+.meta-table td {
+  padding: 2px 4px;
+  vertical-align: top;
+}
+
+.meta-label {
+  width: 11%;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.meta-sep {
+  width: 4%;
+  text-align: center;
+}
+
+.meta-value {
+  width: 45%;
+}
+
+.meta-right {
+  width: 40%;
+  text-align: left;
+  padding-left: 18px;
+  white-space: nowrap;
+}
+
+/* Instructions box */
+.instruction-box {
+  border: 4px double #111;
+  padding: 8px 14px;
+  margin-bottom: 16px;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.instruction-box table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.instruction-box td {
+  vertical-align: top;
+  padding: 1px 0;
+}
+
+.inst-num {
+  width: 34px;
+}
+
+/* Section headings */
+.section-heading {
+  text-align: center;
+  margin: 14px 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.section-heading span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Question rows */
+.question-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+.q-left {
+  display: flex;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.q-num {
+  width: 28px;
+  flex-shrink: 0;
+}
+
+.q-body {
+  flex: 1;
+}
+
+.q-mark {
+  width: 42px;
+  text-align: right;
+  flex-shrink: 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.q-mark-wide {
+  width: 75px;
+  text-align: right;
+  flex-shrink: 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.or-label {
+  text-align: center;
+  margin: 4px 0;
+  font-weight: 400;
+}
+
+.indent-text {
+  padding-left: 28px;
+  margin-bottom: 8px;
+}
+
+.verse {
+  margin-top: 3px;
+  line-height: 1.75;
+}
+
+.sub-items {
+  margin-top: 3px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Short questions */
+.short-q-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4px 0 8px 28px;
+  font-size: 15.5px;
+}
+
+.short-q-list {
+  margin-top: 4px;
+}
+
+.short-q-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.short-q-num {
+  width: 30px;
+  flex-shrink: 0;
+}
+
+.end-marker {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+
+.en-instructions {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 14.5px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.en-body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.en-section-heading {
+  text-align: center;
+  margin: 14px 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.en-section-heading span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.en-poem {
+  margin: 4px 0 2px 12px;
+  line-height: 1.55;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.en-attribution {
+  text-align: right;
+  font-style: italic;
+  margin-top: 2px;
+  margin-bottom: 8px;
+  padding-right: 12px;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.en-sub-list {
+  margin-left: 22px;
+  margin-top: 4px;
+}
+
+.en-sub-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.en-sub-label {
+  width: 28px;
+  flex-shrink: 0;
+}
+
+
+.en-group-heading {
+  text-align: center;
+  margin: 8px 0 4px;
+  font-size: 14.5px;
+  font-weight: 600;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.en-group-heading span {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+
+.group-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0 6px 28px;
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.two-col-questions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 22px;
+  margin-top: 6px;
+}
+
+@media (max-width: 640px) {
+  .two-col-questions {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.en-passage {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 14.5px;
+  line-height: 1.6;
+  text-align: justify;
+  text-indent: 24px;
+  margin: 6px 0 8px 18px;
+}
+
+@media (max-width: 820px) {
+  .paper {
+    padding: 18px 16px 24px;
+    font-size: 14px;
+  }
+
+  .meta-right {
+    padding-left: 8px;
+  }
+}

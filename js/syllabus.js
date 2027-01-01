@@ -137,6 +137,7 @@ function sylRender() {
   document.getElementById('sylTabs').style.display = tabs.length > 1 ? '' : 'none';   // एउटै मात्र भए ट्याब चाहिँदैन
   const body = document.getElementById('sylBody');
   body.innerHTML = SYL_TABS[sylView.tab][2](p);
+  qpRender(p.id);
   const pen = document.getElementById('sylHeadPen');
   if (pen) pen.innerHTML = p.full ? sylPen('sylEdit(-1)', 'शीर्षक सम्पादन') + sylPlus() : '';
   document.getElementById('sylPage').scrollTop = 0;
