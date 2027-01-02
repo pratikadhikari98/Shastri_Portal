@@ -3226,3 +3226,15 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 @media (min-width: 700px) {
   #p-year > .content, #p-subject > .content { max-width: none; width: 100%; box-sizing: border-box; padding-inline: 24px; }
 }
+
+/* अर्को वेबसाइटको पपअप */
+.promo { position: fixed; inset: 0; z-index: 900; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(8,16,34,0.55); animation: promoFade .25s ease; }
+.promo-card { position: relative; width: 100%; max-width: 360px; max-height: 100%; overflow: auto; border-radius: 24px; background: var(--surface-opaque, #fff); box-shadow: 0 20px 60px rgba(0,0,0,0.35); animation: promoUp .35s cubic-bezier(.34,1.3,.5,1); }
+.promo-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.promo-x { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border-radius: 50%; border: none; cursor: pointer; background: rgba(0,0,0,0.55); color: #fff; font-size: 1rem; }
+.promo-body { padding: 14px 18px 18px; text-align: center; }
+.promo-title { font-family: var(--font-s); font-size: 1.5rem; font-weight: 800; color: var(--accent); line-height: 1.3; }
+.promo-desc { font-size: 0.86rem; color: var(--text-3); margin: 4px 0 14px; }
+.promo-go { display: block; padding: 11px; border-radius: 14px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+@keyframes promoFade { from { opacity: 0; } }
+@keyframes promoUp { from { transform: translateY(24px) scale(.95); opacity: 0; } }
