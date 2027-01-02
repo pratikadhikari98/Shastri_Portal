@@ -3199,3 +3199,8 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
   #p-home .yc-body { padding-block: 6px; }
   #p-home .yc-title { font-size: 1.5rem; margin-bottom: 3px; }
 }
+
+/* ठूलो डेक्सटप: १३६६×७६८ मा जस्तै छेउमा थोरै मात्र ग्याप */
+@media (min-width: 1000px) and (min-height: 521px) {
+  #p-home { --np-h: max(140px, min(30.7vw, calc(100dvh - 59px - 290px))); }
+}
