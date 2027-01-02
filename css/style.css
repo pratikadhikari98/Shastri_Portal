@@ -3238,3 +3238,9 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .promo-go { display: block; padding: 11px; border-radius: 14px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
 @keyframes promoFade { from { opacity: 0; } }
 @keyframes promoUp { from { transform: translateY(24px) scale(.95); opacity: 0; } }
+
+/* पपअपको पृष्ठभूमि — प्रतीक साहित्य संग्रहको तलको नेभिगेसन जस्तै पारदर्शी सिसा */
+.promo { background: transparent; }
+.promo-card { background: rgba(255,255,255,0.18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border: 1px solid #c5dcf0; border-radius: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.12); }
+[data-theme="dark"] .promo-card { background: rgba(13,26,48,0.18); border-color: #1a3050; }
+.promo-desc { color: var(--text-1); }
