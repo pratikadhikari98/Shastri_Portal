@@ -3214,3 +3214,15 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
   #p-home { --np-h: min(30.7vw, calc(100dvh - 59px - 390px)); }
   #p-home > .content { zoom: 1.4; }
 }
+
+/* होम: चार कार्डबीच अलि खुला ठाउँ */
+@media (max-width: 699px) {
+  #p-home .years-stack { gap: 15px; }
+  #p-home .year-card { height: clamp(82px, calc((100dvh - 59px - var(--np-h) - 68px) / 4), 118px); }
+}
+@media (min-width: 700px) { #p-home .years-stack { gap: 24px; } }
+
+/* डेक्सटप: वर्ष र विषयको पेज पुरै चौडाइमा */
+@media (min-width: 700px) {
+  #p-year > .content, #p-subject > .content { max-width: none; width: 100%; box-sizing: border-box; padding-inline: 24px; }
+}
