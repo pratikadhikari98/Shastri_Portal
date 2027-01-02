@@ -42,28 +42,70 @@
     save();
   }
 
+  var RAW = 'https://raw.githubusercontent.com/pratikadhikari98/pratik-sahitya-sangrah-/main/';
+
+  function excerpt(c) {
+    var s = String(c || '').split('\n').map(function (l) { return l.trim(); }).filter(Boolean).slice(0, 4).join('\n');
+    return s.length > 240 ? s.slice(0, 240) + '…' : s;
+  }
+  function getJson(url, opt) {
+    return fetch(url, opt).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+  /* कविता सूची: पोर्टलमा राखिएको प्रति + साहित्य साइटको एडमिनले पछि थपेका/बदलेका */
+  function poems() {
+    return Promise.all([getJson('data/sahitya.json'), getJson(RAW + 'data/poems.json', { cache: 'no-cache' })])
+      .then(function (r) {
+        var list = r[0] || [], db = r[1] || {};
+        var hidden = db.hidden || [], ov = db.overrides || {}, have = {};
+        list = list.filter(function (p) { return hidden.indexOf(p.id) < 0; }).map(function (p) {
+          have[p.id] = 1;
+          var o = ov[p.id];
+          if (!o) return p;
+          return { id: p.id, emoji: p.emoji, img: p.img, title: o.title || p.title, text: o.content ? excerpt(o.content) : p.text };
+        });
+        (db.poems || []).forEach(function (p) {
+          if (have[p.id] || hidden.indexOf(p.id) >= 0 || p.category === 'lekh') return;
+          list.push({ id: p.id, title: p.title, text: excerpt(p.content), emoji: p.coverEmoji || '📖',
+            img: /^covers\/[\w.-]+$/.test(p.cover || '') ? RAW + p.cover : '' });
+        });
+        return list;
+      });
+  }
+
   function show() {
     busy = true;
-    var img = new Image();
-    img.src = 'images/promo/sahitya-' + (1 + Math.floor(Math.random() * 3)) + '.webp';
-    img.alt = '';
-    img.onerror = function () { busy = false; plan(); };
-    img.onload = function () {
+    poems().then(function (list) {
       busy = false;
-      if (!canShow()) return;          // अर्को पटकको जाँचमा फेरि प्रयास
+      if (!list.length || !canShow()) { if (!list.length) plan(); return; }
       busy = true;
+      // पालैपालो: अघिल्लो पटक देखाएको पछिको कविता
+      var i = list.map(function (p) { return p.id; }).indexOf(st.poem);
+      var poem = list[(i + 1) % list.length];
       var box = document.createElement('div');
       box.className = 'promo';
       box.innerHTML =
         '<div class="promo-card" role="dialog" aria-modal="true" aria-labelledby="promoTitle">' +
           '<button type="button" class="nav-fab-item promo-x" aria-label="बन्द गर्नुहोस्"><span class="nav-fab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span>बन्द</span></button>' +
+          '<div class="promo-cover"><span></span></div>' +
           '<div class="promo-body">' +
-            '<div class="promo-title" id="promoTitle">प्रतीक साहित्य संग्रह</div>' +
-            '<div class="promo-desc">नेपाली कविता, निबन्ध र गजलको डिजिटल संग्रह</div>' +
-            '<a class="promo-go" href="' + URL_ + '" target="_blank" rel="noopener">पढ्न जानुहोस्</a>' +
+            '<div class="promo-from">प्रतीक साहित्य संग्रह</div>' +
+            '<div class="promo-title" id="promoTitle"></div>' +
+            '<div class="promo-desc"></div>' +
+            '<a class="promo-go" target="_blank" rel="noopener">पूरा पढ्नुहोस्</a>' +
           '</div>' +
         '</div>';
-      box.firstChild.insertBefore(img, box.firstChild.lastChild);
+      var cover = box.querySelector('.promo-cover');
+      cover.firstChild.textContent = poem.emoji;
+      if (poem.img) {
+        var img = new Image();
+        img.alt = '';
+        img.onerror = function () { img.remove(); };
+        img.src = poem.img;
+        cover.appendChild(img);
+      }
+      box.querySelector('.promo-title').textContent = poem.title;
+      box.querySelector('.promo-desc').textContent = poem.text;
+      box.querySelector('.promo-go').href = URL_ + '?poem=' + encodeURIComponent(poem.id);
       function close() {
         box.remove();
         document.removeEventListener('keydown', esc);
@@ -78,8 +120,8 @@
       });
       document.addEventListener('keydown', esc);
       document.body.appendChild(box);
-      newDay(); st.n++; st.last = Date.now(); save();
-    };
+      newDay(); st.n++; st.last = Date.now(); st.poem = poem.id; save();
+    });
   }
 
   ['pointerdown', 'touchmove', 'keydown', 'wheel', 'scroll'].forEach(function (ev) {

@@ -3253,3 +3253,10 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .nav-fab-item.promo-x { width: auto; height: auto; padding: 5px 14px 5px 5px; border-radius: 16px; border: 1px solid var(--divider); color: var(--text-1); background: linear-gradient(135deg, var(--bg), var(--surface-high)); box-shadow: 1px 1px 2px 0 var(--shadow), 3px 3px 8px -1px var(--shadow), 8px 8px 16px -5px var(--shadow); animation: none; }
 .promo-x .nav-fab-ico { width: 30px; height: 30px; }
 .promo-x .nav-fab-ico svg { width: 17px; height: 17px; }
+
+/* पपअपमा पालैपालो कविता */
+.promo-cover { position: relative; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; font-size: 3.4rem; background: linear-gradient(135deg, #1e5aa8, #7db0ec); }
+.promo-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.promo-from { font-size: 0.72rem; font-weight: 700; color: var(--text-3); }
+.promo-desc { white-space: pre-line; line-height: 1.7; }
+.promo-x { z-index: 1; }
