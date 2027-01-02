@@ -3169,3 +3169,9 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
   html.lite .logo-ico.ln-play .logo-line-2 { animation-delay: .1s !important; }
   html.lite .logo-ico.ln-play .logo-line-3 { animation-delay: .2s !important; }
 }
+
+/* होम: स्क्रिन अग्लो भए पनि हिमाल/चरा/बादलको दृश्य सधैँ तलै टाँसिने */
+#p-home.on { display: flex; flex-direction: column; min-height: calc(100vh - 59px); min-height: calc(100dvh - 59px); margin-bottom: calc(-14px - env(safe-area-inset-bottom, 0px)); }
+#p-home > * { flex-shrink: 0; }
+#p-home > .content { width: 100%; }
+#p-home > .np-scene { margin-top: auto; order: 2; }
