@@ -3175,3 +3175,27 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 #p-home > * { flex-shrink: 0; }
 #p-home > .content { width: 100%; }
 #p-home > .np-scene { margin-top: auto; order: 2; }
+
+/* होम: हरेक स्क्रिनमा वर्ष-कार्ड र पुरै हिमाल/चरा/बादल (३:१, नकाटिने) एकै पर्दामा अटाउने */
+#p-home > .content:last-child { display: none; }
+#p-home { --np-h: min(33.333vw, 340px); }
+#p-home > .content { padding-block: 10px 0; }
+#p-home > .np-scene { width: calc(var(--np-h) * 3); max-width: 100%; margin: auto auto 0; padding-top: 0; }
+#p-home .np-img { height: var(--np-h); }
+@media (max-width: 699px) {
+  #p-home .years-stack { gap: 9px; }
+  #p-home .year-card { height: clamp(82px, calc((100dvh - 59px - var(--np-h) - 50px) / 4), 118px); }
+  #p-home .yc-body { padding-block: 6px; }
+  #p-home .yc-title { font-size: clamp(1.5rem, 3.6dvh, 2rem); margin-bottom: clamp(3px, 1dvh, 10px); }
+}
+@media (min-width: 700px) {
+  #p-home { --np-h: max(140px, min(33.333vw, 440px, calc(100dvh - 59px - 290px))); }
+  #p-home > .content { max-width: 900px; }
+  #p-home .years-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+}
+@media (min-width: 700px) and (max-height: 520px) {
+  #p-home { --np-h: max(110px, calc(100dvh - 59px - 200px)); }
+  #p-home .year-card { height: 82px; }
+  #p-home .yc-body { padding-block: 6px; }
+  #p-home .yc-title { font-size: 1.5rem; margin-bottom: 3px; }
+}
