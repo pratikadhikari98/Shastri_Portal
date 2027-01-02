@@ -3204,3 +3204,13 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 @media (min-width: 1000px) and (min-height: 521px) {
   #p-home { --np-h: max(140px, min(30.7vw, calc(100dvh - 59px - 290px))); }
 }
+
+/* ठूलो डेक्सटप: वर्ष-कार्ड पनि १३६६×७६८ मा जस्तै अनुपातमा ठूला */
+@media (min-width: 1600px) and (min-height: 850px) {
+  #p-home { --np-h: min(30.7vw, calc(100dvh - 59px - 350px)); }
+  #p-home > .content { zoom: 1.25; }
+}
+@media (min-width: 1600px) and (min-height: 1000px) {
+  #p-home { --np-h: min(30.7vw, calc(100dvh - 59px - 390px)); }
+  #p-home > .content { zoom: 1.4; }
+}
