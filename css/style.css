@@ -3260,3 +3260,10 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .promo-from { font-size: 0.72rem; font-weight: 700; color: var(--text-3); }
 .promo-desc { white-space: pre-line; line-height: 1.7; }
 .promo-x { z-index: 1; }
+
+/* पपअप: फोटो नभएको कविताको किताब-आवरण (साहित्य साइट जस्तै) */
+.promo-cover.is-book { background: transparent; padding-block: 14px; aspect-ratio: auto; }
+.promo-book { position: relative; width: 132px; aspect-ratio: 298 / 420; border-radius: 2.5px 5px 5px 2.5px; overflow: hidden; background-color: rgb(220,20,60); box-shadow: 0 6px 18px rgba(0,0,0,0.28); }
+.promo-book::after { content: ""; position: absolute; inset: 0; background: url("../images/promo/book-edge.webp") center / 100% 100% no-repeat; pointer-events: none; }
+.promo-book-frame { position: absolute; inset: 9% 9% 9% 15%; border: 1px solid rgba(255,255,255,0.5); display: flex; align-items: center; justify-content: center; padding: 6px; text-align: center; }
+.promo-book-frame span { color: #fff; font-size: 1.05rem; font-weight: 700; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.35); word-break: break-word; }

@@ -61,11 +61,11 @@
           have[p.id] = 1;
           var o = ov[p.id];
           if (!o) return p;
-          return { id: p.id, emoji: p.emoji, img: p.img, title: o.title || p.title, text: o.content ? excerpt(o.content) : p.text };
+          return { id: p.id, color: o.coverColor || p.color, img: o.cover === '' ? '' : p.img, title: o.title || p.title, text: o.content ? excerpt(o.content) : p.text };
         });
         (db.poems || []).forEach(function (p) {
           if (have[p.id] || hidden.indexOf(p.id) >= 0 || p.category === 'lekh') return;
-          list.push({ id: p.id, title: p.title, text: excerpt(p.content), emoji: p.coverEmoji || '📖',
+          list.push({ id: p.id, title: p.title, text: excerpt(p.content), color: p.coverColor,
             img: /^covers\/[\w.-]+$/.test(p.cover || '') ? RAW + p.cover : '' });
         });
         return list;
@@ -86,7 +86,7 @@
       box.innerHTML =
         '<div class="promo-card" role="dialog" aria-modal="true" aria-labelledby="promoTitle">' +
           '<button type="button" class="nav-fab-item promo-x" aria-label="बन्द गर्नुहोस्"><span class="nav-fab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span>बन्द</span></button>' +
-          '<div class="promo-cover"><span></span></div>' +
+          '<div class="promo-cover"></div>' +
           '<div class="promo-body">' +
             '<div class="promo-from">प्रतीक साहित्य संग्रह</div>' +
             '<div class="promo-title" id="promoTitle"></div>' +
@@ -94,15 +94,21 @@
             '<a class="promo-go" target="_blank" rel="noopener">पूरा पढ्नुहोस्</a>' +
           '</div>' +
         '</div>';
+      // फोटो नभए साहित्य साइटकै जस्तो किताब-आवरण
       var cover = box.querySelector('.promo-cover');
-      cover.firstChild.textContent = poem.emoji;
+      function book() {
+        cover.className = 'promo-cover is-book';
+        cover.innerHTML = '<div class="promo-book"><div class="promo-book-frame"><span></span></div></div>';
+        if (/^#[0-9a-f]{3,8}$/i.test(poem.color || '')) cover.firstChild.style.backgroundColor = poem.color;
+        cover.querySelector('span').textContent = poem.title;
+      }
       if (poem.img) {
         var img = new Image();
         img.alt = '';
-        img.onerror = function () { img.remove(); };
+        img.onerror = book;
         img.src = poem.img;
         cover.appendChild(img);
-      }
+      } else book();
       box.querySelector('.promo-title').textContent = poem.title;
       box.querySelector('.promo-desc').textContent = poem.text;
       box.querySelector('.promo-go').href = URL_ + '?poem=' + encodeURIComponent(poem.id);
