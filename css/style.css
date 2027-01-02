@@ -3267,3 +3267,5 @@ html .admin-inline .form-panel::before, html .admin-inline .form-panel::after { 
 .promo-book::after { content: ""; position: absolute; inset: 0; background: url("../images/promo/book-edge.webp") center / 100% 100% no-repeat; pointer-events: none; }
 .promo-book-frame { position: absolute; inset: 9% 9% 9% 15%; border: 1px solid rgba(255,255,255,0.5); display: flex; align-items: center; justify-content: center; padding: 6px; text-align: center; }
 .promo-book-frame span { color: #fff; font-size: 1.05rem; font-weight: 700; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.35); word-break: break-word; }
+
+.promo-title { margin-bottom: 12px; }

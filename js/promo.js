@@ -4,7 +4,7 @@
    2. त्यसपछि ३-६ मिनेटको अनियमित अन्तर; दिनभरि जति धेरै देखियो, अन्तर उति लामो (बढीमा ४५ मिनेट)।
    3. पेज फेर्दा (अन्तर पुगेको भए) ३०% सम्भावनाले चाँडै।
    4. लेख्दै/एडिट गर्दै, अर्को झ्याल खुला, अफलाइन वा ट्याब लुकेको बेला पर्खन्छ।
-   5. "पढ्न जानुहोस्" थिचेको भए २४ घण्टा आउँदैन। */
+   5. "जानुहोस्" थिचेको भए २४ घण्टा आउँदैन। */
 (function () {
   var URL_ = 'https://pratikadhikari98.com.np/';
   var KEY = 'promo-sahitya';
@@ -90,8 +90,7 @@
           '<div class="promo-body">' +
             '<div class="promo-from">प्रतीक साहित्य संग्रह</div>' +
             '<div class="promo-title" id="promoTitle"></div>' +
-            '<div class="promo-desc"></div>' +
-            '<a class="promo-go" target="_blank" rel="noopener">पूरा पढ्नुहोस्</a>' +
+            '<a class="promo-go" target="_blank" rel="noopener">जानुहोस्</a>' +
           '</div>' +
         '</div>';
       // फोटो नभए साहित्य साइटकै जस्तो किताब-आवरण
@@ -110,7 +109,6 @@
         cover.appendChild(img);
       } else book();
       box.querySelector('.promo-title').textContent = poem.title;
-      box.querySelector('.promo-desc').textContent = poem.text;
       box.querySelector('.promo-go').href = URL_ + '?poem=' + encodeURIComponent(poem.id);
       function close() {
         box.remove();
